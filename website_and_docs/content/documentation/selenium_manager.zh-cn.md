@@ -117,7 +117,7 @@ Selenium Manager 还允许下载旧版浏览器(对于 Chrome for Testing 而言
 
 ### Windows 中的 Edge
 
-在 Windows 系统中, Selenium Manager 对 Edge 的自动化边缘管理与其他浏览器有所不同. 
+在 Windows 系统中, Selenium Manager 对 Edge 的自动化管理与其他浏览器有所不同. 
 对于 Chrome 和 Firefox(以及 macOS 和 Linux 系统中的 Edge), 
 Selenium Manager 会自动将其下载到本地缓存( `~/.cache/selenium` ). 
 然而, 在 Windows 系统中, Edge 却无法实现同样的操作. 
@@ -134,7 +134,7 @@ edge can only be installed in Windows with administrator permissions
 并且 Edge 最终会被安装在通常的程序文件夹中(例如 `C:\Program Files (x86)\Microsoft\Edge` ). 
 
 ## 数据收集
-Selenium Manager会向 [Plausible](https://plausible.io/manager.selenium.dev) 报送匿名使用[统计数据](https://plausible.io/privacy-focused-web-analytics) 数据. 
+Selenium Manager会向 [Plausible](https://plausible.io/manager.selenium.dev) 报送匿名使用[统计数据](https://plausible.io/privacy-focused-web-analytics). 
 这能让 Selenium 团队更深入地了解 Selenium 的使用情况, 
 从而更好地集中我们的开发精力. 所收集的数据包括: 
 
@@ -219,7 +219,7 @@ $ ./selenium-manager --help
 - 驱动镜像. 遵循同样的模式, 我们可以在配置文件中使用  `chromedriver-mirror-url`, `geckodriver-mirror-url`,  `msedgedriver-mirror-url` 等, 在环境变量中使用 `SE_CHROMEDRIVER_MIRROR_URL`, `SE_GECKODRIVER_MIRROR_URL`, `SE_MSEDGEDRIVER_MIRROR_URL` 等. 
 - 浏览器镜像. 遵循同样的模式, 我们可以在配置文件中使用 `chrome-mirror-url`, `firefox-mirror-url`,  `edge-mirror-url` 等, 在环境变量中使用 `SE_CHROME_MIRROR_URL`, `SE_FIREFOX_MIRROR_URL`, `SE_EDGE_MIRROR_URL` 等. 
 
-### 从 Selenium 绑定进行配置
+### 从 Selenium 绑定进行配置 {#configuration-from-the-selenium-bindings}
 Selenium 绑定会使用以下命令行参数调用 Selenium Manager，这些参数取自
 用于启动会话的[浏览器选项](/documentation/webdriver/drivers/options/)：
 
@@ -246,7 +246,7 @@ Selenium 绑定会使用以下命令行参数调用 Selenium Manager，这些参
 {{< /tab >}}
 {{< /tabpane >}}
 
-### 使用镜像
+### 使用镜像 {#using-mirrors}
 镜像 URL（例如 `driver-mirror-url` 和 `browser-mirror-url`，或它们针对特定浏览器的变体，
 如 `chromedriver-mirror-url` 和 `firefox-mirror-url`）会替换 Selenium Manager 用于发现和
 下载驱动程序和浏览器的仓库基础 URL。Selenium Manager 会请求与向原始仓库请求相同的路径，
@@ -370,7 +370,7 @@ INFO  Driver path: C:\Users\boni\.cache\selenium\chromedriver\win64\140.0.7339.1
 INFO  Browser path: C:\Users\boni\.cache\selenium\chrome\win64\140.0.7339.16\chrome.exe
 ```
 
-### 从绑定中使用 Selenium Manager
+### 从绑定中使用 Selenium Manager {#using-selenium-manager-from-the-bindings}
 
 所有 Selenium 绑定语言（Java、JavaScript、Python、.Net、Ruby）都在内部使用 Selenium Manager 来管理驱动程序和浏览器。自动管理流程会在启动新的 Selenium 会话之前开始，也就是说，每当 Selenium 脚本实例化驱动程序对象（例如 `ChromeDriver`、`FirefoxDriver` 等）时就会启动。以下代码片段展示了传统的手动管理驱动程序方式与 Selenium Manager 提供的内置自动化机制之间的差异。
 
@@ -426,7 +426,7 @@ $ ./selenium-manager --grid
 ## 已知的限制
 
 ### 连接问题
-Selenium Manager会请求远程端点(例如 Chrome 测试版(CfT)等)
+Selenium Manager会请求远程端点(例如 Chrome for Testing (CfT) 等)
 从在线存储库中发现并下载驱动程序和浏览器. 
 当在具有代理或防火墙的企业环境中执行此操作时, 可能会导致以下连接问题: 
 
@@ -449,7 +449,7 @@ error trying to connect: An existing connection was forcibly closed by the remot
 
 ### 自定义包管理器
 如果您正在使用需要特定驱动程序的 Linux 软件包管理器(如 Anaconda、snap 等)来运行您的浏览器, 
-您可能需要指定[driver location](https://www.selenium.dev/documentation/webdriver/drivers/service/#driver-location)、[browser location](https://www.selenium.dev/documentation/webdriver/browsers/chrome/#start-browser-in-a-specified-location), 
+您可能需要指定[驱动程序位置](https://www.selenium.dev/documentation/webdriver/drivers/service/#driver-location)、[浏览器位置](https://www.selenium.dev/documentation/webdriver/browsers/chrome/#start-browser-in-a-specified-location), 
 或者两者都需要, 具体取决于管理器的要求. 
 
 
@@ -540,7 +540,7 @@ sudo apt-get install libatk-bridge2.0-0
 7. 现在 Selenium 将使用构建好的 Selenium Manager 在 PATH 中定位手动下载的驱动程序
 
 Selenium Manager 无法下载浏览器厂商未为您平台发布的浏览器或驱动程序，
-即使它在这些平台上运行也是如此。这就是需要第 6 步的原因。
+即使它在该平台上运行也是如此。这就是需要第 6 步的原因。
 
 ## 路线图
 您可以在 [Selenium Manager 项目看板](https://github.com/orgs/SeleniumHQ/projects/5) 中追踪正在进行的工作. 
