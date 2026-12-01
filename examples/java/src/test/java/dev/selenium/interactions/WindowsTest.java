@@ -77,7 +77,7 @@ public class WindowsTest {
 
             // Move the window to the top left of the primary monitor
             driver.manage().window().setPosition(new Point(0, 0));
-            assertNotNull(driver.manage().window().getPosition());
+            assertEquals(new Point(0, 0), driver.manage().window().getPosition());
         } finally {
             driver.quit();
         }
