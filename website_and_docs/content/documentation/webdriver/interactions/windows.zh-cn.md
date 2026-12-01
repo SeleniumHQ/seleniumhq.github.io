@@ -355,15 +355,8 @@ with webdriver.Firefox() as driver:
 获取浏览器窗口的大小(以像素为单位)。
 
 {{< tabpane langEqualsHeader=true >}}
-{{< tab header="Java" >}}
-// 分别获取每个尺寸
-int width = driver.manage().window().getSize().getWidth();
-int height = driver.manage().window().getSize().getHeight();
-
-// 或者存储尺寸并在以后查询它们
-Dimension size = driver.manage().window().getSize();
-int width1 = size.getWidth();
-int height1 = size.getHeight();
+{{< tab header="Java" text=true >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L53-L60" >}}
 {{< /tab >}}
 {{< tab header="Python" >}}
     # 分别获取每个尺寸
@@ -418,7 +411,9 @@ val height1 = size.height
 
 恢复窗口并设置窗口大小。
 {{< tabpane langEqualsHeader=true >}}
-{{< tab header="Java" >}}driver.manage().window().setSize(new Dimension(1024, 768));{{< /tab >}}
+{{< tab header="Java" text=true >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L64" >}}
+{{< /tab >}}
 {{< tab header="Python" >}}driver.set_window_size(1024, 768){{< /tab >}}
 {{< tab header="CSharp" >}}driver.Manage().Window.Size = new Size(1024, 768);{{< /tab >}}
 {{< tab header="Ruby" >}}driver.manage.window.resize_to(1024,768){{< /tab >}}
@@ -431,15 +426,8 @@ val height1 = size.height
 获取浏览器窗口左上角的坐标。
 
 {{< tabpane langEqualsHeader=true >}}
-{{< tab header="Java" >}}
-// 分别获取每个尺寸
-int x = driver.manage().window().getPosition().getX();
-int y = driver.manage().window().getPosition().getY();
-
-// 或者存储尺寸并在以后查询它们
-Point position = driver.manage().window().getPosition();
-int x1 = position.getX();
-int y1 = position.getY();
+{{< tab header="Java" text=true >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L67-L74" >}}
 {{< /tab >}}
 {{< tab header="Python" >}}
     # 分别获取每个尺寸
@@ -496,9 +484,8 @@ val y1 = position.y
 将窗口移动到设定的位置。
 
 {{< tabpane langEqualsHeader=true >}}
-{{< tab header="Java" >}}
-// 将窗口移动到主显示器的左上角
-driver.manage().window().setPosition(new Point(0, 0));
+{{< tab header="Java" text=true >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L78-L79" >}}
 {{< /tab >}}
 {{< tab header="Python" >}}
     # 将窗口移动到主显示器的左上角
@@ -526,7 +513,9 @@ driver.manage().window().position = Point(0,0)
 扩大窗口。对于大多数操作系统，窗口将填满屏幕，而不会阻挡操作系统自己的菜单和工具栏。
 
 {{< tabpane langEqualsHeader=true >}}
-{{< tab header="Java" >}}driver.manage().window().maximize();{{< /tab >}}
+{{< tab header="Java" text=true >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L91" >}}
+{{< /tab >}}
 {{< tab header="Python" >}}driver.maximize_window(){{< /tab >}}
 {{< tab header="CSharp" >}}driver.Manage().Window.Maximize();{{< /tab >}}
 {{< tab header="Ruby" >}}driver.manage.window.maximize{{< /tab >}}
@@ -543,7 +532,9 @@ driver.manage().window().position = Point(0,0)
 __注意: 此功能适用于Selenium 4以及更高版本.__
 
 {{< tabpane langEqualsHeader=true >}}
-{{< tab header="Java" >}}driver.manage().window().minimize();{{< /tab >}}
+{{< tab header="Java" text=true >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L102" >}}
+{{< /tab >}}
 {{< tab header="Python" >}}driver.minimize_window(){{< /tab >}}
 {{< tab header="CSharp" >}}driver.Manage().Window.Minimize();{{< /tab >}}
 {{< tab header="Ruby" >}}driver.manage.window.minimize{{< /tab >}}
@@ -556,7 +547,9 @@ __注意: 此功能适用于Selenium 4以及更高版本.__
 填充整个屏幕，类似于在大多数浏览器中按下 F11。
 
 {{< tabpane langEqualsHeader=true >}}
-{{< tab header="Java" >}}driver.manage().window().fullscreen();{{< /tab >}}
+{{< tab header="Java" text=true >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L113" >}}
+{{< /tab >}}
 {{< tab header="Python" >}}driver.fullscreen_window(){{< /tab >}}
 {{< tab header="CSharp" >}}driver.Manage().Window.FullScreen();{{< /tab >}}
 {{< tab header="Ruby" >}}driver.manage.window.full_screen{{< /tab >}}
