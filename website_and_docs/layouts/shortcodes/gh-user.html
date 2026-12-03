@@ -1,5 +1,5 @@
 {{ $login := path.Base (trim (.Get 0) " ") }}
-{{ $name := index site.Data.github_users (lower $login) | default $login }}
+{{ $name := index hugo.Data.github_users (lower $login) | default $login }}
 
     <div class="card text-center bg-transparent border-0 p-2 h-100" style="max-width: 12rem;">
       <img src="https://avatars.githubusercontent.com/{{$login}}" class="card-img-top mx-auto" alt="{{$name}}" style="max-width: 122px;">
