@@ -27,7 +27,7 @@ Each example below opens Chrome, loads a page and closes the browser again.
 Selenium Manager, part of Selenium 4.6 and later, downloads the browser driver,
 so there is nothing else to install. Every example is run in CI against current
 Selenium releases.
-{{ range site.Data.quickstart.languages }}
+{{ range hugo.Data.quickstart.languages }}
 {{- $lang := . }}
 {{- $path := strings.TrimPrefix "/" .example }}
 ### {{ .label }}
@@ -56,7 +56,7 @@ Then run [{{ path.Base $path }}]({{ site.Params.github_repo }}/blob/trunk/{{ $pa
 
 On selenium.dev, add `?lang=` to a page's URL to show its code examples in one
 language, using one of
-{{ range $i, $l := site.Data.quickstart.languages }}{{ if $i }}, {{ end }}`{{ $l.key }}`{{ end }}.
+{{ range $i, $l := hugo.Data.quickstart.languages }}{{ if $i }}, {{ end }}`{{ $l.key }}`{{ end }}.
 For example, {{ $gettingStarted.Permalink }}?lang=python opens the Getting Started
 guide with the Python examples selected, and the choice carries over to other pages.
 The Markdown version of each documentation page (`index.md`) always includes
