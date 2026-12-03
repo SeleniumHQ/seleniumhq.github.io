@@ -28,14 +28,24 @@ describe('Interactions - Frames', function () {
     assert.ok((await driver.getPageSource()).includes('We Leave From Here'));
   });
 
-  it('switches to a frame using its name or id', async function () {
+  it('switches to a frame using its id', async function () {
     await driver.get(framesPage);
 
     // Using the ID
     await driver.switchTo().frame('iframe1');
-    await driver.switchTo().defaultContent();
 
-    // Or using the name instead
+    // Now we can type text into the email field
+    const email = await driver.findElement(By.id('email'));
+    await email.sendKeys('admin@selenium.dev');
+
+    assert.equal(await email.getAttribute('value'), 'admin@selenium.dev');
+    assert.ok((await driver.getPageSource()).includes('We Leave From Here'));
+  });
+
+  it('switches to a frame using its name', async function () {
+    await driver.get(framesPage);
+
+    // Using the name
     await driver.switchTo().frame('iframe1-name');
 
     // Now we can type text into the email field

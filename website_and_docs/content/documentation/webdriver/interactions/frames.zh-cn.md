@@ -111,7 +111,8 @@ driver.findElement(By.tagName("button")).click()
 
 
 {{< tab header="JavaScript" text=true >}}
-{{< gh-codeblock path="/examples/javascript/test/interactions/frames.spec.js#L34-L43" >}}
+{{< gh-codeblock path="/examples/javascript/test/interactions/frames.spec.js#L34-L39" >}}
+{{< gh-codeblock path="/examples/javascript/test/interactions/frames.spec.js#L48-L53" >}}
 {{< /tab >}}
 {{< tab header="Kotlin" text=true >}}
 {{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/interactions/FramesTest.kt#L33-L42" >}}
@@ -144,7 +145,7 @@ _window.frames_ 进行查询.
 {{< /tab >}}
 
 {{< tab header="JavaScript" text=true >}}
-{{< gh-codeblock path="/examples/javascript/test/interactions/frames.spec.js#L52-L53" >}}
+{{< gh-codeblock path="/examples/javascript/test/interactions/frames.spec.js#L62-L63" >}}
 {{< /tab >}}
 {{< tab header="Kotlin" text=true >}}
 {{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/interactions/FramesTest.kt#L52-L53" >}}
@@ -173,7 +174,7 @@ _window.frames_ 进行查询.
 
 
 {{< tab header="JavaScript" text=true >}}
-{{< gh-codeblock path="/examples/javascript/test/interactions/frames.spec.js#L62-L63" >}}
+{{< gh-codeblock path="/examples/javascript/test/interactions/frames.spec.js#L72-L73" >}}
 {{< /tab >}}
 {{< tab header="Kotlin" text=true >}}
 {{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/interactions/FramesTest.kt#L63-L64" >}}
