@@ -84,16 +84,9 @@ encontrar o quadro usando seu seletor preferido e mudar para ele.
 {{< /tab >}}
 
 
-  {{< tab header="JavaScript" >}}
-// Store the web element
-const iframe = driver.findElement(By.css('#modal > iframe'));
-
-// Switch to the frame
-await driver.switchTo().frame(iframe);
-
-// Now we can click the button
-await driver.findElement(By.css('button')).click();
-  {{< /tab >}}
+{{< tab header="JavaScript" text=true >}}
+{{< gh-codeblock path="/examples/javascript/test/interactions/frames.spec.js#L17-L25" >}}
+{{< /tab >}}
 {{< tab header="Kotlin" text=true >}}
 {{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/interactions/FramesTest.kt#L15-L23" >}}
 {{< /tab >}}
@@ -124,16 +117,10 @@ primeiro encontrado será utilizado.
 
 
 
-  {{< tab header="JavaScript" >}}
-// Using the ID
-await driver.switchTo().frame('buttonframe');
-
-// Or using the name instead
-await driver.switchTo().frame('myframe');
-
-// Now we can click the button
-await driver.findElement(By.css('button')).click();
-  {{< /tab >}}
+{{< tab header="JavaScript" text=true >}}
+{{< gh-codeblock path="/examples/javascript/test/interactions/frames.spec.js#L34-L39" >}}
+{{< gh-codeblock path="/examples/javascript/test/interactions/frames.spec.js#L48-L53" >}}
+{{< /tab >}}
 {{< tab header="Kotlin" text=true >}}
 {{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/interactions/FramesTest.kt#L33-L42" >}}
 {{< /tab >}}
@@ -161,9 +148,8 @@ consultado usando _window.frames_ em JavaScript.
 {{< /tab >}}
 
 
-{{< tab header="JavaScript" >}}
-// Switches to the second frame
-await driver.switchTo().frame(1);
+{{< tab header="JavaScript" text=true >}}
+{{< gh-codeblock path="/examples/javascript/test/interactions/frames.spec.js#L62-L63" >}}
 {{< /tab >}}
 {{< tab header="Kotlin" text=true >}}
 {{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/interactions/FramesTest.kt#L52-L53" >}}
@@ -192,9 +178,8 @@ como a seguir:
 {{< /tab >}}
 
 
-{{< tab header="JavaScript" >}}
-// Return to the top level
-await driver.switchTo().defaultContent();
+{{< tab header="JavaScript" text=true >}}
+{{< gh-codeblock path="/examples/javascript/test/interactions/frames.spec.js#L72-L73" >}}
 {{< /tab >}}
 {{< tab header="Kotlin" text=true >}}
 {{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/interactions/FramesTest.kt#L63-L64" >}}
