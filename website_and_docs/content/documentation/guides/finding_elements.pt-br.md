@@ -66,7 +66,7 @@ Locate by id, the preferred strategy when one is available:
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/LocatorTest.java#L48" >}}
 {{< /tab >}}
 {{< tab header="Python" >}}
-{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L29" >}}
+{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L30" >}}
 {{< /tab >}}
 {{< tab header="Ruby" >}}
 {{< gh-codeblock path="/examples/ruby/spec/elements/locators_spec.rb#L15" >}}

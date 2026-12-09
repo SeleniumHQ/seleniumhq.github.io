@@ -79,7 +79,7 @@ In Selenium, we can locate these specific elements using the class name locator.
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/LocatorTest.java#L34" >}}
   {{< /tab >}}
 {{< tab header="Python" text=true >}}
-{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L7-L9" >}}
+{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L8-L10" >}}
 {{< /tab >}}
 {{< tab header="CSharp" text=true >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Elements/LocatorsTest.cs#L20-L21" >}}
@@ -109,7 +109,7 @@ textbox, using css.
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/LocatorTest.java#L41" >}}
   {{< /tab >}}
 {{< tab header="Python" text=true >}}
-{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L17-L19" >}}
+{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L18-L20" >}}
 {{< /tab >}}
 {{< tab header="CSharp" text=true >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Elements/LocatorsTest.cs#L23-L24" >}}
@@ -137,7 +137,7 @@ We will identify the Last Name field using it.
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/LocatorTest.java#L48" >}}
   {{< /tab >}}
 {{< tab header="Python" text=true >}}
-{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L27-L29" >}}
+{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L28-L30" >}}
 {{< /tab >}}
 {{< tab header="CSharp" text=true >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Elements/LocatorsTest.cs#L26-L27" >}}
@@ -166,7 +166,7 @@ We will identify the Newsletter checkbox using it.
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/LocatorTest.java#L55" >}}
   {{< /tab >}}
 {{< tab header="Python" text=true >}}
-{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L37-L39" >}}
+{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L38-L40" >}}
 {{< /tab >}}
 {{< tab header="CSharp" text=true >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Elements/LocatorsTest.cs#L29-L30" >}}
@@ -193,7 +193,7 @@ In the HTML snippet shared, we have a link available, let's see how will we loca
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/LocatorTest.java#L62" >}}
   {{< /tab >}}
 {{< tab header="Python" text=true >}}
-{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L47-L49" >}}
+{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L48-L50" >}}
 {{< /tab >}}
 {{< tab header="CSharp" text=true >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Elements/LocatorsTest.cs#L32-L33" >}}
@@ -219,7 +219,7 @@ based on a portion of their visible text, rather than needing the entire string.
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/LocatorTest.java#L69" >}}
   {{< /tab >}}
 {{< tab header="Python" text=true >}}
-{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L57-L59" >}}
+{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L58-L60" >}}
 {{< /tab >}}
 {{< tab header="CSharp" text=true >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Elements/LocatorsTest.cs#L35-L36" >}}
@@ -245,7 +245,7 @@ From the above HTML snippet shared, lets identify the link, using its html tag "
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/LocatorTest.java#L76" >}}
   {{< /tab >}}
 {{< tab header="Python" text=true >}}
-{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L67-L69" >}}
+{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L68-L70" >}}
 {{< /tab >}}
 {{< tab header="CSharp" text=true >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Elements/LocatorsTest.cs#L38-L39" >}}
@@ -275,7 +275,7 @@ Let's see an example to create the XPath locator for the female radio button.
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/LocatorTest.java#L83" >}}
   {{< /tab >}}
 {{< tab header="Python" text=true >}}
-{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L77-L79" >}}
+{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L78-L80" >}}
 {{< /tab >}}
 {{< tab header="CSharp" text=true >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Elements/LocatorsTest.cs#L41-L42" >}}
@@ -418,7 +418,7 @@ we can locate the text field element using the fact that it is an "input" elemen
 By emailLocator = RelativeLocator.with(By.tagName("input")).above(By.id("password"));
 {{< /tab >}}
 {{< tab header="Python" text=true >}}
-{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L95-L96" >}}
+{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L93-L94" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 var emailLocator = RelativeBy.WithLocator(By.TagName("input")).Above(By.Id("password"));
@@ -445,7 +445,7 @@ we can locate the text field element using the fact that it is an "input" elemen
 By passwordLocator = RelativeLocator.with(By.tagName("input")).below(By.id("email"));
 {{< /tab >}}
 {{< tab header="Python" text=true >}}
-{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L103-L104" >}}
+{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L101-L102" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 var passwordLocator = RelativeBy.WithLocator(By.TagName("input")).Below(By.Id("email"));
@@ -472,7 +472,7 @@ we can locate the cancel button element using the fact that it is a "button" ele
 By cancelLocator = RelativeLocator.with(By.tagName("button")).toLeftOf(By.id("submit"));
 {{< /tab >}}
 {{< tab header="Python" text=true >}}
-{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L111-L112" >}}
+{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L109-L110" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 var cancelLocator = RelativeBy.WithLocator(By.tagName("button")).LeftOf(By.Id("submit"));
@@ -499,7 +499,7 @@ we can locate the submit button element using the fact that it is a "button" ele
 By submitLocator = RelativeLocator.with(By.tagName("button")).toRightOf(By.id("cancel"));
 {{< /tab >}}
 {{< tab header="Python" text=true >}}
-{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L119-L120" >}}
+{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L117-L118" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 var submitLocator = RelativeBy.WithLocator(By.tagName("button")).RightOf(By.Id("cancel"));
@@ -528,7 +528,7 @@ but its associated [input label element](https://developer.mozilla.org/en-US/doc
 By emailLocator = RelativeLocator.with(By.tagName("input")).near(By.id("lbl-email"));
 {{< /tab >}}
 {{< tab header="Python" text=true >}}
-{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L127-L128" >}}
+{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L125-L126" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 var emailLocator = RelativeBy.WithLocator(By.tagName("input")).Near(By.Id("lbl-email"));
@@ -554,7 +554,7 @@ You can also chain locators if needed. Sometimes the element is most easily iden
 By submitLocator = RelativeLocator.with(By.tagName("button")).below(By.id("email")).toRightOf(By.id("cancel"));
 {{< /tab >}}
 {{< tab header="Python" text=true >}}
-{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L135-L136" >}}
+{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L133-L134" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 var submitLocator = RelativeBy.WithLocator(By.tagName("button")).Below(By.Id("email")).RightOf(By.Id("cancel"));

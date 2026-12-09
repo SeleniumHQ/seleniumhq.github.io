@@ -1,5 +1,3 @@
-from pathlib import Path
-
 import pytest
 from selenium import webdriver
 from selenium.webdriver.common.by import By
@@ -87,7 +85,7 @@ def test_xpath(driver):
     driver.quit()
 
 
-RELATIVE_LOCATORS_PAGE = (Path(__file__).parent.parent / "resources" / "relative_locators.html").as_uri()
+RELATIVE_LOCATORS_PAGE = "https://www.selenium.dev/selenium/web/locators_tests/relative_locators.html"
 
 
 def test_relative_above(driver):
