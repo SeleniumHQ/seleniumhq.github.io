@@ -582,7 +582,7 @@ Property value: String representation of `InternetExplorerDriverLogLevel.DEBUG.t
 {{< gh-codeblock path="/examples/python/tests/browsers/test_internet_explorer.py#L121-L123" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
-{{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Browsers/InternetExplorerTest.cs#L85" >}}
+{{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Browsers/InternetExplorerTest.cs#L56" >}}
 {{< /tab >}}
 {{< tab header="Ruby" >}}
 {{< badge-version version="4.10" >}}
@@ -610,7 +610,7 @@ Property value: String representing path to supporting files directory
 {{< gh-codeblock path="/examples/python/tests/browsers/test_internet_explorer.py#L133-L135" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
-{{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Browsers/InternetExplorerTest.cs#L98" >}}
+{{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Browsers/InternetExplorerTest.cs#L67" >}}
 {{< /tab >}}
 {{< tab header="Ruby" >}}
 {{< badge-version version="4.8" >}}

@@ -26,7 +26,7 @@ Selenium はファイル選択ダイアログを操作できないため、ダ�
 {{< gh-codeblock path="/examples/ruby/spec/elements/file_upload_spec.rb#L12-L14" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" >}}
-{{< gh-codeblock path="/examples/javascript/test/elements/fileUpload.spec.js#L24-L25">}}
+{{< gh-codeblock path="/examples/javascript/test/elements/fileUpload.spec.js#L26-L27">}}
 {{< /tab >}}
 {{< tab header="Kotlin" >}}
 {{< badge-examples >}}

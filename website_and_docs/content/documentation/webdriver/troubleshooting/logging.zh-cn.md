@@ -19,7 +19,7 @@ Java 日志通常是按类创建的.
 为了过滤特定类, 请参考 [过滤器](#logger-过滤)
 
 获取根logger:
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java#L31" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java#L32" >}}
 
 Java日志并不简单直接,
 如果您只是在寻找一种简单的方法
@@ -110,7 +110,7 @@ logging.basicConfig(level=logging.WARN)
 .NET has 6 logger levels: `Error`, `Warn`, `Info`, `Debug`, `Trace` and `None`. The default level is `Warn`.
 
 To change the level of the logger:
-{{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs#L18" >}}
+{{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs#L19" >}}
   {{% /tab %}}
   {{% tab header="Ruby" %}}
   Ruby logger has 5 logger levels: `:debug`, `:info`, `:warn`, `:error`, `:fatal`. 
@@ -291,7 +291,7 @@ Example:
 默认情况下, 所有日志都发送到 `System.err`.
 要将输出定向到文件, 您需要添加一个处理程序:
 
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java#L37-L38" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java#L39-L40" >}}
   {{% /tab %}}
   {{% tab header="Python" %}}
   By default all logs are sent to `sys.stderr`. To direct output somewhere else, you need to add a
@@ -300,7 +300,7 @@ handler with either a `StreamHandler` or a `FileHandler`:
   {{% /tab %}}
   {{% tab header="CSharp" %}}
 By default all logs are sent to `System.Console.Error` output. To direct output somewhere else, you need to add a handler with a `FileLogHandler`:
-{{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs#L20" >}}
+{{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs#L21" >}}
   {{% /tab %}}
   {{% tab header="Ruby" %}}
   By default, logs are sent to the console in `stdout`.  
@@ -329,7 +329,7 @@ Java 日志记录是按类级别管理的,
 因此不要使用根logger  (`Logger.getLogger("")`), 
 而是在每个类的基础上设置要使用的级别:
 
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java#L40-L41" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java#L42-L43" >}}
   {{% /tab %}}
   {{< tab header="Python" >}}
 Because logging is managed by module, instead of working with just "selenium", you can specify
@@ -338,7 +338,7 @@ different levels for different modules:
   {{< /tab >}}
   {{% tab header="CSharp" %}}
 .NET logging is managed on a per class level, set the level you want to use on a per-class basis:
-{{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs#L22-L23" >}}
+{{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs#L23-L24" >}}
   {{% /tab %}}
   {{% tab header="Ruby" %}}
 Ruby's logger allows you to opt in ("allow") or opt out ("ignore") of log messages based on their IDs.

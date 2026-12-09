@@ -38,7 +38,7 @@ Safari 固有の機能については、Apple の
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Browsers/SafariTest.cs#L22-L23" >}}
 {{< /tab >}}
 {{< tab header="Ruby" text=true >}}
-{{< gh-codeblock path="/examples/ruby/spec/browsers/safari_spec.rb#L8-L9" >}}
+{{< gh-codeblock path="/examples/ruby/spec/browsers/safari_spec.rb#L9-L10" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" text=true >}}
 {{< gh-codeblock path="/examples/javascript/test/browser/safariSpecificCap.spec.js#L8-L11" >}}
@@ -83,7 +83,7 @@ Safari では、他のブラウザとは異なり、ログの出力先やログ�
 {{< /tab >}}
 {{< tab header="Ruby" >}}
 {{< badge-version version="4.8" >}}
-{{< gh-codeblock path="/examples/ruby/spec/browsers/safari_spec.rb#L20" >}}
+{{< gh-codeblock path="/examples/ruby/spec/browsers/safari_spec.rb#L21" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" >}}
 {{< badge-code >}}

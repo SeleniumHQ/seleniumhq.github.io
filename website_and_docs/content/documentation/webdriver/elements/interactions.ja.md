@@ -125,7 +125,7 @@ with a`content-editable` attribute. If these conditions are not met,
 
 {{< tabpane langEqualsHeader=true >}}
 {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/InteractionTest.java#L38-L40" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/InteractionTest.java#L37-L39" >}}
 {{< /tab >}}
   {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/elements/test_interaction.py#L34" >}}
