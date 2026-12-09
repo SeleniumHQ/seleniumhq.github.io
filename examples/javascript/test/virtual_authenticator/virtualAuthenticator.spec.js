@@ -197,4 +197,21 @@ describe('Virtual authenticator', function() {
     options.setIsUserVerified(true);
     assert.equal(options.getIsUserVerified(), true);
   });
+
+  it('Remove credential', async function() {
+    await driver.addVirtualAuthenticator(options);
+
+    let nonResidentCredential = new Credential().createNonResidentCredential(
+      new Uint8Array([1, 2, 3, 4]),
+      'localhost',
+      Buffer.from(BASE64_ENCODED_PK, 'base64').toString('binary'),
+      0);
+
+    await driver.addCredential(nonResidentCredential);
+
+    await driver.removeCredential(new Uint8Array([1, 2, 3, 4]));
+
+    let credentialList = await driver.getCredentials();
+    assert.equal(0, credentialList.length);
+  });
 });
