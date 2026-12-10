@@ -45,7 +45,7 @@ LoadableComponent 是一个基类, 目标是让编写页面对象更轻松.
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L5-L51" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L14-L76" >}}
@@ -69,7 +69,7 @@ LoadableComponent 是一个基类, 目标是让编写页面对象更轻松.
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L54-L72" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L162" >}}
@@ -96,7 +96,7 @@ LoadableComponent 是一个基类, 目标是让编写页面对象更轻松.
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L77-L85" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L188-L201" >}}
@@ -128,7 +128,7 @@ LoadableComponent 是一个基类, 目标是让编写页面对象更轻松.
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L72-L121" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L162-L247" >}}
@@ -180,7 +180,7 @@ ProjectPage.java:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L136-L146" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L98-L119" >}}
@@ -203,7 +203,7 @@ ProjectPage.java:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L149-L174" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L121-L160" >}}
@@ -226,7 +226,7 @@ EditIssue 中的 `load` 方法现在如下：
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L77-L81" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L188-L195" >}}
@@ -252,7 +252,7 @@ EditIssue 中的 `load` 方法现在如下：
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L196-L208" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L277-L299" >}}
@@ -291,7 +291,7 @@ EditIssue 中的 `load` 方法现在如下：
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L177-L193" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L249-L275" >}}
