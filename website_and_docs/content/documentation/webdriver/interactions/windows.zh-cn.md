@@ -355,6 +355,9 @@ with webdriver.Firefox() as driver:
 获取浏览器窗口的大小(以像素为单位)。
 
 {{< tabpane langEqualsHeader=true >}}
+
+可以分别获取窗口的宽度和高度，也可以使用 `Dimension` 对象存储并查询窗口尺寸。
+
 {{< tab header="Java" text=true >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L53-L60" >}}
 {{< /tab >}}
@@ -426,6 +429,9 @@ val height1 = size.height
 获取浏览器窗口左上角的坐标。
 
 {{< tabpane langEqualsHeader=true >}}
+
+可以分别获取窗口的 X 和 Y 坐标，也可以使用 `Point` 对象存储并查询窗口位置。
+
 {{< tab header="Java" text=true >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L67-L74" >}}
 {{< /tab >}}
@@ -484,6 +490,9 @@ val y1 = position.y
 将窗口移动到设定的位置。
 
 {{< tabpane langEqualsHeader=true >}}
+
+将窗口移动到主显示器的左上角，坐标为 (0, 0)。
+
 {{< tab header="Java" text=true >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L78-L79" >}}
 {{< /tab >}}
