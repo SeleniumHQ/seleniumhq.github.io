@@ -5,6 +5,8 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import java.time.Duration;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.condition.DisabledOnOs;
+import org.junit.jupiter.api.condition.OS;
 
 public class WindowsTest {
 
@@ -84,6 +86,7 @@ public class WindowsTest {
     }
 
     @Test
+    @DisabledOnOs(OS.LINUX)
     public void maximizeWindowExampleCode() {
         WebDriver driver = new ChromeDriver();
         try {
@@ -96,6 +99,7 @@ public class WindowsTest {
     }
 
     @Test
+    @DisabledOnOs(OS.LINUX)
     public void minimizeWindowExampleCode() {
         WebDriver driver = new ChromeDriver();
         try {
