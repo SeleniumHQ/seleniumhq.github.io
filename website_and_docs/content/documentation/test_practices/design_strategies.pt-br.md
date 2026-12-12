@@ -43,7 +43,7 @@ simple version `EditIssueBasic`, before turning it into the `EditIssue` Loadable
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L5-L51" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L14-L76" >}}
@@ -66,7 +66,7 @@ In order to turn this into a LoadableComponent, all we need to do is to set that
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L54-L72" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L162" >}}
@@ -92,7 +92,7 @@ By extending this base class, we need to implement two new methods:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L77-L85" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L188-L201" >}}
@@ -123,7 +123,7 @@ With a little rework, our PageObject looks like:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L72-L121" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L162-L247" >}}
@@ -175,7 +175,7 @@ ProjectPage.java:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L136-L146" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L98-L119" >}}
@@ -198,7 +198,7 @@ and SecuredPage.java:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L149-L174" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L121-L160" >}}
@@ -221,7 +221,7 @@ The "load" method in EditIssue now looks like:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L77-L81" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L188-L195" >}}
@@ -244,7 +244,7 @@ This shows that the components are all "nested" within each other. A call to `ge
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L196-L208" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L277-L299" >}}
@@ -277,7 +277,7 @@ A "bot" is an action-oriented abstraction over the raw Selenium APIs. This means
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L177-L193" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L249-L275" >}}
