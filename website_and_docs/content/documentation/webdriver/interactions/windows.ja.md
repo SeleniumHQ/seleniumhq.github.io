@@ -18,7 +18,7 @@ WebDriverは、ウィンドウとタブを区別しません。
 
 {{< tabpane langEqualsHeader=true >}}
   {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L16-L20" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L18-L22" >}}
 {{< /tab >}}
   {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L16-L18" >}}
@@ -41,7 +41,7 @@ WebDriverは、ウィンドウとタブを区別しません。
 
 {{< tabpane langEqualsHeader=true >}}
   {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L22-L29" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L24-L31" >}}
 {{< /tab >}}
   {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L22-L32" >}}
@@ -138,7 +138,7 @@ wait.until(titleIs("Selenium documentation"))
 
 {{< tabpane langEqualsHeader=true >}}
  {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L31-L34" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L33-L36" >}}
 {{< /tab >}}
   {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L46-L46" >}}
@@ -185,7 +185,7 @@ __注意: この機能は、Selenium 4以降のバージョンで機能します
 
 {{< tabpane langEqualsHeader=true >}}
    {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L36-L42" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L38-L44" >}}
 {{< /tab >}}
   {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L53-L58" >}}
@@ -229,7 +229,7 @@ driver.switchTo().newWindow(WindowType.WINDOW)
 
 {{< tabpane langEqualsHeader=true >}}
  {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L44-L45" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L46-L47" >}}
 {{< /tab >}}
   {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L13-L13" >}}
@@ -375,7 +375,7 @@ with webdriver.Firefox() as driver:
 
 {{< tabpane langEqualsHeader=true >}}
   {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L53-L60" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L55-L62" >}}
 {{< /tab >}}
   {{< tab header="Python" >}}
     # Access each dimension individually
@@ -432,7 +432,7 @@ val height1 = size.height
 
 {{< tabpane langEqualsHeader=true >}}
   {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L64" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L66" >}}
 {{< /tab >}}
   {{< tab header="Python" >}}driver.set_window_size(1024, 768){{< /tab >}}
   {{< tab header="CSharp" >}}driver.Manage().Window.Size = new Size(1024, 768);{{< /tab >}}
@@ -447,7 +447,7 @@ val height1 = size.height
 
 {{< tabpane langEqualsHeader=true >}}
   {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L67-L74" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L69-L76" >}}
 {{< /tab >}}
   {{< tab header="Python" >}}
     # Access each dimension individually
@@ -505,7 +505,7 @@ val y1 = position.y
 
 {{< tabpane langEqualsHeader=true >}}
   {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L78-L79" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L80-L81" >}}
 {{< /tab >}}
   {{< tab header="Python" >}}
     # Move the window to the top left of the primary monitor
@@ -534,7 +534,7 @@ driver.manage().window().position = Point(0,0)
 
 {{< tabpane langEqualsHeader=true >}}
   {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L91" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L94" >}}
 {{< /tab >}}
   {{< tab header="Python" >}}driver.maximize_window(){{< /tab >}}
   {{< tab header="CSharp" >}}driver.Manage().Window.Maximize();{{< /tab >}}
@@ -553,7 +553,7 @@ __注：この機能は、Selenium 4以降のバージョンで機能します�
 
 {{< tabpane langEqualsHeader=true >}}
   {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L102" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L106" >}}
 {{< /tab >}}
   {{< tab header="Python" >}}driver.minimize_window(){{< /tab >}}
   {{< tab header="CSharp" >}}driver.Manage().Window.Minimize();{{< /tab >}}
@@ -568,7 +568,7 @@ __注：この機能は、Selenium 4以降のバージョンで機能します�
 
 {{< tabpane langEqualsHeader=true >}}
   {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L113" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L117" >}}
 {{< /tab >}}
   {{< tab header="Python" >}}driver.fullscreen_window(){{< /tab >}}
   {{< tab header="CSharp" >}}driver.Manage().Window.FullScreen();{{< /tab >}}

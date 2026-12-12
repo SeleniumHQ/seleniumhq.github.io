@@ -14,7 +14,7 @@ WebDriver 没有区分窗口和标签页。如果你的站点打开了一个新�
 
 {{< tabpane langEqualsHeader=true >}}
   {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L16-L20" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L18-L22" >}}
 {{< /tab >}}
 {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L16-L18" >}}
@@ -40,7 +40,7 @@ WebDriver 没有区分窗口和标签页。如果你的站点打开了一个新�
 
 {{< tabpane langEqualsHeader=true >}}
  {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L22-L29" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L24-L31" >}}
 {{< /tab >}}
  {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L22-L32" >}}
@@ -132,7 +132,7 @@ wait.until(titleIs("Selenium documentation"))
 
 {{< tabpane langEqualsHeader=true >}}
  {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L31-L34" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L33-L36" >}}
 {{< /tab >}}
 {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L46-L46" >}}
@@ -178,7 +178,7 @@ _注意: 该特性适用于 Selenium 4 及其后续版本。_
 
 {{< tabpane langEqualsHeader=true >}}
  {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L36-L42" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L38-L44" >}}
 {{< /tab >}}
 {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L53-L58" >}}
@@ -221,7 +221,7 @@ driver.switchTo().newWindow(WindowType.WINDOW)
 {{< tabpane langEqualsHeader=true >}}
 
  {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L44-L45" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L46-L47" >}}
 {{< /tab >}}
 
 {{< tab header="Python" text=true >}}
@@ -355,11 +355,8 @@ with webdriver.Firefox() as driver:
 获取浏览器窗口的大小(以像素为单位)。
 
 {{< tabpane langEqualsHeader=true >}}
-
-可以分别获取窗口的宽度和高度，也可以使用 `Dimension` 对象存储并查询窗口尺寸。
-
 {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L53-L60" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L55-L62" >}}
 {{< /tab >}}
 {{< tab header="Python" >}}
     # 分别获取每个尺寸
@@ -415,7 +412,7 @@ val height1 = size.height
 恢复窗口并设置窗口大小。
 {{< tabpane langEqualsHeader=true >}}
 {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L64" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L66" >}}
 {{< /tab >}}
 {{< tab header="Python" >}}driver.set_window_size(1024, 768){{< /tab >}}
 {{< tab header="CSharp" >}}driver.Manage().Window.Size = new Size(1024, 768);{{< /tab >}}
@@ -429,11 +426,8 @@ val height1 = size.height
 获取浏览器窗口左上角的坐标。
 
 {{< tabpane langEqualsHeader=true >}}
-
-可以分别获取窗口的 X 和 Y 坐标，也可以使用 `Point` 对象存储并查询窗口位置。
-
 {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L67-L74" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L69-L76" >}}
 {{< /tab >}}
 {{< tab header="Python" >}}
     # 分别获取每个尺寸
@@ -490,11 +484,8 @@ val y1 = position.y
 将窗口移动到设定的位置。
 
 {{< tabpane langEqualsHeader=true >}}
-
-将窗口移动到主显示器的左上角，坐标为 (0, 0)。
-
 {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L78-L79" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L80-L81" >}}
 {{< /tab >}}
 {{< tab header="Python" >}}
     # 将窗口移动到主显示器的左上角
@@ -523,7 +514,7 @@ driver.manage().window().position = Point(0,0)
 
 {{< tabpane langEqualsHeader=true >}}
 {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L91" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L94" >}}
 {{< /tab >}}
 {{< tab header="Python" >}}driver.maximize_window(){{< /tab >}}
 {{< tab header="CSharp" >}}driver.Manage().Window.Maximize();{{< /tab >}}
@@ -542,7 +533,7 @@ __注意: 此功能适用于Selenium 4以及更高版本.__
 
 {{< tabpane langEqualsHeader=true >}}
 {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L102" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L106" >}}
 {{< /tab >}}
 {{< tab header="Python" >}}driver.minimize_window(){{< /tab >}}
 {{< tab header="CSharp" >}}driver.Manage().Window.Minimize();{{< /tab >}}
@@ -557,7 +548,7 @@ __注意: 此功能适用于Selenium 4以及更高版本.__
 
 {{< tabpane langEqualsHeader=true >}}
 {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L113" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L117" >}}
 {{< /tab >}}
 {{< tab header="Python" >}}driver.fullscreen_window(){{< /tab >}}
 {{< tab header="CSharp" >}}driver.Manage().Window.FullScreen();{{< /tab >}}

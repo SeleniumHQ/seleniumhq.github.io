@@ -79,7 +79,8 @@ public class WindowsTest {
 
             // Move the window to the top left of the primary monitor
             driver.manage().window().setPosition(new Point(0, 0));
-            assertEquals(new Point(0, 0), driver.manage().window().getPosition());
+            // The y position can be offset by OS menu bars, such as on macOS
+            assertEquals(0, driver.manage().window().getPosition().getX());
         } finally {
             driver.quit();
         }
