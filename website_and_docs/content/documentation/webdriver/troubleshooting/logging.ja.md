@@ -17,7 +17,7 @@ Java logs are typically created per class. You can work with the default logger 
 work with all loggers. To filter out specific classes, see [Filtering](#logger-filtering)
 
 Get the root logger:
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java#L31" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java#L32" >}}
 
 Java Logging is not exactly straightforward, and if you are just looking for an easy way 
 to look at the important Selenium logs, 
@@ -107,7 +107,7 @@ logging.basicConfig(level=logging.WARN)
 .NET has 6 logger levels: `Error`, `Warn`, `Info`, `Debug`, `Trace` and `None`. The default level is `Warn`.
 
 To change the level of the logger:
-{{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs#L18" >}}
+{{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs#L19" >}}
   {{% /tab %}}
   {{% tab header="Ruby" %}}
   Ruby logger has 5 logger levels: `:debug`, `:info`, `:warn`, `:error`, `:fatal`. 
@@ -285,7 +285,7 @@ Logs can be displayed in the console or stored in a file. Different languages ha
   {{% tab header="Java" %}}
 By default all logs are sent to `System.err`. To direct output to a file, you need to add a handler:
 
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java#L37-L38" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java#L39-L40" >}}
   {{% /tab %}}
   {{% tab header="Python" %}}
   By default all logs are sent to `sys.stderr`. To direct output somewhere else, you need to add a
@@ -294,7 +294,7 @@ handler with either a `StreamHandler` or a `FileHandler`:
   {{% /tab %}}
   {{% tab header="CSharp" %}}
 By default all logs are sent to `System.Console.Error` output. To direct output somewhere else, you need to add a handler with a `FileLogHandler`:
-{{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs#L20" >}}
+{{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs#L21" >}}
   {{% /tab %}}
   {{% tab header="Ruby" %}}
   By default, logs are sent to the console in `stdout`.  
@@ -322,7 +322,7 @@ logging.installConsoleHandler()
 Java logging is managed on a per class level, so 
 instead of using the root logger (`Logger.getLogger("")`), set the level you want to use on a per-class
 basis:
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java#L40-L41" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java#L42-L43" >}}
   {{% /tab %}}
   {{< tab header="Python" >}}
 Because logging is managed by module, instead of working with just "selenium", you can specify
@@ -331,7 +331,7 @@ different levels for different modules:
   {{< /tab >}}
   {{% tab header="CSharp" %}}
 .NET logging is managed on a per class level, set the level you want to use on a per-class basis:
-{{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs#L22-L23" >}}
+{{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs#L23-L24" >}}
   {{% /tab %}}
   {{% tab header="Ruby" %}}
 Ruby's logger allows you to opt in ("allow") or opt out ("ignore") of log messages based on their IDs.

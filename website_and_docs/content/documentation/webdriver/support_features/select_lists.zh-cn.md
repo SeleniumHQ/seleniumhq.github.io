@@ -76,7 +76,7 @@ Select对象现在将为您提供一系列命令,
 {{< gh-codeblock path="/examples/ruby/spec/support/select_list_spec.rb#L13-L14" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" >}}
-{{< gh-codeblock path="/examples/javascript/test/select/selectListTest.spec.js#L18-L19" >}}
+{{< gh-codeblock path="/examples/javascript/test/select/selectListTest.spec.js#L20-L21" >}}
 {{< /tab >}}
 {{< tab header="Kotlin" >}}
 {{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/support/SelectListTest.kt#L20-L21" >}}
@@ -105,7 +105,7 @@ Select对象现在将为您提供一系列命令,
 {{< gh-codeblock path="/examples/ruby/spec/support/select_list_spec.rb#L40" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" >}}
-{{< gh-codeblock path="/examples/javascript/test/select/selectListTest.spec.js#L45" >}}
+{{< gh-codeblock path="/examples/javascript/test/select/selectListTest.spec.js#L47" >}}
 {{< /tab >}}
 {{< tab header="Kotlin" >}}
 {{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/support/SelectListTest.kt#L48" >}}
@@ -132,7 +132,7 @@ Select对象现在将为您提供一系列命令,
 {{< gh-codeblock path="/examples/ruby/spec/support/select_list_spec.rb#L43" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" >}}
-{{< gh-codeblock path="/examples/javascript/test/select/selectListTest.spec.js#L51" >}}
+{{< gh-codeblock path="/examples/javascript/test/select/selectListTest.spec.js#L53" >}}
 {{< /tab >}}
 {{< tab header="Kotlin" >}}
 {{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/support/SelectListTest.kt#L51" >}}
@@ -163,7 +163,7 @@ Select类提供了三种选择选项的方法.
 {{< gh-codeblock path="/examples/ruby/spec/support/select_list_spec.rb#L20" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" >}}
-{{< gh-codeblock path="/examples/javascript/test/select/selectListTest.spec.js#L25" >}}
+{{< gh-codeblock path="/examples/javascript/test/select/selectListTest.spec.js#L27" >}}
 {{< /tab >}}
 {{< tab header="Kotlin" >}}
 {{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/support/SelectListTest.kt#L27" >}}
@@ -188,7 +188,7 @@ Select类提供了三种选择选项的方法.
 {{< gh-codeblock path="/examples/ruby/spec/support/select_list_spec.rb#L23" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" >}}
-{{< gh-codeblock path="/examples/javascript/test/select/selectListTest.spec.js#L28" >}}
+{{< gh-codeblock path="/examples/javascript/test/select/selectListTest.spec.js#L30" >}}
 {{< /tab >}}
 {{< tab header="Kotlin" >}}
 {{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/support/SelectListTest.kt#L30" >}}
@@ -213,7 +213,7 @@ Select类提供了三种选择选项的方法.
 {{< gh-codeblock path="/examples/ruby/spec/support/select_list_spec.rb#L26" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" >}}
-{{< gh-codeblock path="/examples/javascript/test/select/selectListTest.spec.js#L31" >}}
+{{< gh-codeblock path="/examples/javascript/test/select/selectListTest.spec.js#L33" >}}
 {{< /tab >}}
 {{< tab header="Kotlin" >}}
 {{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/support/SelectListTest.kt#L33" >}}
@@ -247,7 +247,7 @@ Select类提供了三种选择选项的方法.
 {{< gh-codeblock path="/examples/ruby/spec/support/select_list_spec.rb#L62-L64" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" >}}
-{{< gh-codeblock path="/examples/javascript/test/select/selectListTest.spec.js#L73-L76" >}}
+{{< gh-codeblock path="/examples/javascript/test/select/selectListTest.spec.js#L75-L80" >}}
 {{< /tab >}}
 {{< tab header="Kotlin" >}}
 {{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/support/SelectListTest.kt#L74-L76" >}}
@@ -273,7 +273,7 @@ Select类提供了三种选择选项的方法.
 {{< gh-codeblock path="/examples/ruby/spec/support/select_list_spec.rb#L52" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" >}}
-{{< gh-codeblock path="/examples/javascript/test/select/selectListTest.spec.js#L63" >}}
+{{< gh-codeblock path="/examples/javascript/test/select/selectListTest.spec.js#L65" >}}
 {{< /tab >}}
 {{< tab header="Kotlin" >}}
 {{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/support/SelectListTest.kt#L63" >}}
