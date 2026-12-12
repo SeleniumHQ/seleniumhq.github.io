@@ -12,9 +12,9 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.Rectangle;
 import org.openqa.selenium.UnexpectedAlertBehaviour;
+import org.openqa.selenium.WebDriverException;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.WindowType;
-import org.openqa.selenium.bidi.BiDiException;
 import org.openqa.selenium.bidi.browsingcontext.BrowsingContext;
 import org.openqa.selenium.bidi.browsingcontext.BrowsingContextInfo;
 import org.openqa.selenium.bidi.browsingcontext.NavigationResult;
@@ -129,7 +129,7 @@ class BrowsingContextTest extends BaseTest {
 
         window2.close();
 
-        Assertions.assertThrows(BiDiException.class, window2::getTree);
+        Assertions.assertThrows(WebDriverException.class, window2::getTree);
     }
 
     @Test
@@ -139,7 +139,7 @@ class BrowsingContextTest extends BaseTest {
 
         tab2.close();
 
-        Assertions.assertThrows(BiDiException.class, tab2::getTree);
+        Assertions.assertThrows(WebDriverException.class, tab2::getTree);
     }
 
     @Test
