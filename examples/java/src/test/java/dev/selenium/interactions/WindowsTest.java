@@ -5,6 +5,8 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import java.time.Duration;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.condition.DisabledOnOs;
+import org.junit.jupiter.api.condition.OS;
 
 public class WindowsTest {
 
@@ -45,4 +47,78 @@ public class WindowsTest {
         driver.quit(); //close all windows
 	   
    	}
+
+    @Test
+    public void windowSizeAndPositionExampleCode() {
+        WebDriver driver = new ChromeDriver();
+        try {
+            //Access each dimension individually
+            int width = driver.manage().window().getSize().getWidth();
+            int height = driver.manage().window().getSize().getHeight();
+
+            //Or store the dimensions and query them later
+            Dimension size = driver.manage().window().getSize();
+            int width1 = size.getWidth();
+            int height1 = size.getHeight();
+            assertEquals(width, width1);
+            assertEquals(height, height1);
+
+            driver.manage().window().setSize(new Dimension(1024, 768));
+            assertEquals(new Dimension(1024, 768), driver.manage().window().getSize());
+
+            // Access each dimension individually
+            int x = driver.manage().window().getPosition().getX();
+            int y = driver.manage().window().getPosition().getY();
+
+            // Or store the dimensions and query them later
+            Point position = driver.manage().window().getPosition();
+            int x1 = position.getX();
+            int y1 = position.getY();
+            assertEquals(x, x1);
+            assertEquals(y, y1);
+
+            // Move the window to the top left of the primary monitor
+            driver.manage().window().setPosition(new Point(0, 0));
+            // The y position can be offset by OS menu bars, such as on macOS
+            assertEquals(0, driver.manage().window().getPosition().getX());
+        } finally {
+            driver.quit();
+        }
+    }
+
+    @Test
+    @DisabledOnOs(OS.LINUX)
+    public void maximizeWindowExampleCode() {
+        WebDriver driver = new ChromeDriver();
+        try {
+            driver.manage().window().setSize(new Dimension(800, 600));
+            driver.manage().window().maximize();
+            assertNotNull(driver.manage().window().getSize());
+        } finally {
+            driver.quit();
+        }
+    }
+
+    @Test
+    @DisabledOnOs(OS.LINUX)
+    public void minimizeWindowExampleCode() {
+        WebDriver driver = new ChromeDriver();
+        try {
+            driver.manage().window().minimize();
+            assertNotNull(driver.getWindowHandle());
+        } finally {
+            driver.quit();
+        }
+    }
+
+    @Test
+    public void fullscreenWindowExampleCode() {
+        WebDriver driver = new ChromeDriver();
+        try {
+            driver.manage().window().fullscreen();
+            assertNotNull(driver.manage().window().getSize());
+        } finally {
+            driver.quit();
+        }
+    }
 }
