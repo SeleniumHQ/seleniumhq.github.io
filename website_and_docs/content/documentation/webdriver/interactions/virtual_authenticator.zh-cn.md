@@ -204,6 +204,7 @@ Web 应用程序可以启用基于公钥的身份验证机制（称为 Web 身�
 {{< gh-codeblock path="/examples/python/tests/interactions/test_virtual_authenticator.py#L209" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" >}}
+{{< gh-codeblock path="/examples/javascript/test/virtual_authenticator/virtualAuthenticator.spec.js#L202-L212" >}}
 {{< /tab >}}
 {{< tab header="Kotlin" >}}
 {{< badge-code >}}
