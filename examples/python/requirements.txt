@@ -6,4 +6,4 @@ pytest-rerunfailures==16.7
 flake8==7.5.0
 requests==2.34.2
 tox==4.67.21
-pytest-xdist==3.8.0
+pytest-xdist==3.9.0
