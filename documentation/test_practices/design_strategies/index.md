@@ -36,7 +36,7 @@ There is currently an implementation in Java that ships as part of Selenium 2, b
 ### Simple Usage
 
 As an example of a UI that we'd like to model, take a look at 
-the [new issue](https://github.com/SeleniumHQ/selenium/issues/new?assignees=&labels=I-defect%2Cneeds-triaging&projects=&template=bug-report.yml&title=%5B%F0%9F%90%9B+Bug%5D%3A+) page. From the point of view of a test author, 
+the [new issue](https://www.selenium.dev/test-pages/loadable-component/issues/new.html) page. From the point of view of a test author, 
 this offers the service of being able to file a new issue. A basic Page Object -- we'll call this
 simple version `EditIssueBasic`, before turning it into the `EditIssue` LoadableComponent below -- would look like:
 
@@ -174,7 +174,7 @@ protected void load() {
     parent.get();
   }
 
-  driver.get("https://github.com/SeleniumHQ/selenium/issues/new?assignees=&labels=I-defect%2Cneeds-triaging&projects=&template=bug-report.yml&title=%5B%F0%9F%90%9B+Bug%5D%3A+");
+  driver.get("https://www.selenium.dev/test-pages/loadable-component/issues/new.html");
 }
 
 @Override
@@ -247,13 +247,21 @@ class EditIssue extends LoadableComponent<EditIssue> {
       parent.get();
     }
 
-    driver.get("https://github.com/SeleniumHQ/selenium/issues/new?assignees=&labels=I-defect%2Cneeds-triaging&projects=&template=bug-report.yml&title=%5B%F0%9F%90%9B+Bug%5D%3A+");
+    driver.get("https://www.selenium.dev/test-pages/loadable-component/issues/new.html");
   }
 
   @Override
   protected void isLoaded() throws Error {
     String url = driver.getCurrentUrl();
     Assertions.assertTrue(url.contains("/issues/new"), "Not on the issue entry page: " + url);
+  }
+
+  public void setTitle(String title) {
+    clearAndType(issue_title, title);
+  }
+
+  public void setBody(String body) {
+    clearAndType(this.body, body);
   }
 
   public void setHowToReproduce(String howToReproduce) {
@@ -328,6 +336,9 @@ EditIssue page = new EditIssue(driver).get();
 ```
 
 This call will cause the driver to navigate to the page if that's necessary.
+The new issue page only opens after signing in, so the browser needs to be signed in
+already for this call to work. The next section shows how to make signing in part of
+loading the page.
 
 ### Nested Components
 
@@ -368,14 +379,14 @@ class ProjectPage extends LoadableComponent<ProjectPage> {
 
   @Override
   protected void load() {
-    driver.get("http://" + projectName + ".googlecode.com/");
+    driver.get("https://www.selenium.dev/test-pages/loadable-component/project.html");
   }
 
   @Override
   protected void isLoaded() throws Error {
-    String url = driver.getCurrentUrl();
+    String title = driver.getTitle();
 
-    Assertions.assertTrue(url.contains(projectName));
+    Assertions.assertTrue(title.contains(projectName), "Not on the project page: " + title);
   }
 }
 ```
@@ -426,7 +437,7 @@ class SecuredPage extends LoadableComponent<SecuredPage> {
     String originalUrl = driver.getCurrentUrl();
 
     // Sign in
-    driver.get("https://www.google.com/accounts/ServiceLogin?service=code");
+    driver.get("https://www.selenium.dev/test-pages/loadable-component/login.html");
     driver.findElement(By.name("Email")).sendKeys(username);
     WebElement passwordField = driver.findElement(By.name("Passwd"));
     passwordField.sendKeys(password);
@@ -478,7 +489,7 @@ protected void load() {
     parent.get();
   }
 
-  driver.get("https://github.com/SeleniumHQ/selenium/issues/new?assignees=&labels=I-defect%2Cneeds-triaging&projects=&template=bug-report.yml&title=%5B%F0%9F%90%9B+Bug%5D%3A+");
+  driver.get("https://www.selenium.dev/test-pages/loadable-component/issues/new.html");
 }
 ```
 
@@ -512,14 +523,15 @@ _No example for this language yet ([add one](https://www.selenium.dev/documentat
 class NestedComponentsExampleTest {
 
   @Test
-  @Disabled("Illustrative only: exercises live GitHub sign-in and issue-creation pages")
   void demonstrateNestedLoadableComponents() {
     WebDriver driver = new ChromeDriver();
     try {
-      ProjectPage project = new ProjectPage(driver, "selenium");
+      ProjectPage project = new ProjectPage(driver, "Selenium");
       SecuredPage securedPage = new SecuredPage(driver, project, "example", "not-a-real-password");
 
       EditIssue editIssue = new EditIssue(driver, securedPage).get();
+      editIssue.setTitle("Title");
+      editIssue.setBody("Body");
       editIssue.setHowToReproduce("How to Reproduce");
       editIssue.setLogOutput("Log Output");
       editIssue.setOperatingSystem("Operating System");
@@ -527,6 +539,11 @@ class NestedComponentsExampleTest {
       editIssue.setBrowserVersion("Browser Version");
       editIssue.setDriverVersion("Driver Version");
       editIssue.setUsingGrid("I Am Using Grid");
+      IssueList issueList = editIssue.submit();
+
+      new WebDriverWait(driver, Duration.ofSeconds(5)).until(ExpectedConditions.urlContains("issues.html"));
+      issueList.get();
+      Assertions.assertEquals("Title", driver.findElement(By.className("issue")).getText());
     } finally {
       driver.quit();
     }

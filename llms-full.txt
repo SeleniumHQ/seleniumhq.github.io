@@ -14120,14 +14120,14 @@ There is currently an implementation in Java that ships as part of Selenium 2, b
 ### Simple Usage
 
 As an example of a UI that we'd like to model, take a look at 
-the [new issue](https://github.com/SeleniumHQ/selenium/issues/new?assignees=&labels=I-defect%2Cneeds-triaging&projects=&template=bug-report.yml&title=%5B%F0%9F%90%9B+Bug%5D%3A+) page. From the point of view of a test author, 
+the [new issue](https://www.selenium.dev/test-pages/loadable-component/issues/new.html) page. From the point of view of a test author, 
 this offers the service of being able to file a new issue. A basic Page Object -- we'll call this
 simple version `EditIssueBasic`, before turning it into the `EditIssue` LoadableComponent below -- would look like:
 
 **Python**
 
 **Java**
-Example (lines L14-L76): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
+Example (lines L16-L78): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
 
 **CSharp**
 
@@ -14142,7 +14142,7 @@ In order to turn this into a LoadableComponent, all we need to do is to set that
 **Python**
 
 **Java**
-Example (lines L162): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
+Example (lines L164): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
 
 **CSharp**
 
@@ -14160,7 +14160,7 @@ By extending this base class, we need to implement two new methods:
 **Python**
 
 **Java**
-Example (lines L188-L201): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
+Example (lines L190-L203): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
 
 **CSharp**
 
@@ -14181,7 +14181,7 @@ With a little rework, our PageObject looks like:
 **Python**
 
 **Java**
-Example (lines L162-L247): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
+Example (lines L164-L257): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
 
 **CSharp**
 
@@ -14200,6 +14200,9 @@ EditIssue page = new EditIssue(driver).get();
 ```
 
 This call will cause the driver to navigate to the page if that's necessary.
+The new issue page only opens after signing in, so the browser needs to be signed in
+already for this call to work. The next section shows how to make signing in part of
+loading the page.
 
 ### Nested Components
 
@@ -14224,7 +14227,7 @@ ProjectPage.java:
 **Python**
 
 **Java**
-Example (lines L98-L119): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
+Example (lines L100-L121): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
 
 **CSharp**
 
@@ -14239,7 +14242,7 @@ and SecuredPage.java:
 **Python**
 
 **Java**
-Example (lines L121-L160): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
+Example (lines L123-L162): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
 
 **CSharp**
 
@@ -14254,7 +14257,7 @@ The "load" method in EditIssue now looks like:
 **Python**
 
 **Java**
-Example (lines L188-L195): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
+Example (lines L190-L197): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
 
 **CSharp**
 
@@ -14271,7 +14274,7 @@ load too. The example usage:
 **Python**
 
 **Java**
-Example (lines L277-L299): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
+Example (lines L287-L315): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
 
 **CSharp**
 
@@ -14299,7 +14302,7 @@ for your app, it's easy to change them. As an example:
 **Python**
 
 **Java**
-Example (lines L249-L275): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
+Example (lines L259-L285): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
 
 **CSharp**
 
