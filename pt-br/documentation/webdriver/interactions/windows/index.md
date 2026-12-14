@@ -583,7 +583,6 @@ int height = driver.manage().window().getSize().getHeight();
 Dimension size = driver.manage().window().getSize();
 int width1 = size.getWidth();
 int height1 = size.getHeight();
-
 ```
 
 **Python**
@@ -713,7 +712,6 @@ int y = driver.manage().window().getPosition().getY();
 Point position = driver.manage().window().getPosition();
 int x1 = position.getX();
 int y1 = position.getY();
-
 ```
 
 **Python**
@@ -797,7 +795,6 @@ Move a janela para a posição escolhida.
 ```java
 // Move the window to the top left of the primary monitor
 driver.manage().window().setPosition(new Point(0, 0));
-
 ```
 
 **Python**
@@ -847,7 +844,7 @@ barras de ferramentas.
 **Java**
 
 ```java
-driver.manage().window().maximize();
+driver.manage().window().setSize(new Dimension(800, 600));
 ```
 
 **Python**
@@ -892,7 +889,7 @@ __Nota: este recurso funciona com Selenium 4 e versões posteriores.__
 **Java**
 
 ```java
-driver.manage().window().minimize();
+try {
 ```
 
 **Python**
@@ -932,7 +929,7 @@ Preenche a tela inteira, semelhante a pressionar F11 na maioria dos navegadores.
 **Java**
 
 ```java
-driver.manage().window().fullscreen();
+try {
 ```
 
 **Python**

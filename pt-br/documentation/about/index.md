@@ -33,3 +33,4 @@ Section pages:
 - [Direitos autorais e atribuições](https://www.selenium.dev/pt-br/documentation/about/copyright/index.md): Direitos autorais, contribuições e todas as atribuições para os diferentes projetos sob a iniciativa do Selenium.
 - [Contribuindo com o Site e Documentação do Selenium](https://www.selenium.dev/pt-br/documentation/about/contributing/index.md): Informações em como melhorar a documentação e exemplos de código para Selenium.
 - [Guia de estilo para a documentação do Selenium](https://www.selenium.dev/pt-br/documentation/about/style/index.md): Convenções para contribuições à documentação do Selenium e exemplos de código.
+- [Musings about how things came to be](https://www.selenium.dev/pt-br/documentation/about/history/index.md): Details mostly of interest to Selenium devs about how and why certain parts of the project were created

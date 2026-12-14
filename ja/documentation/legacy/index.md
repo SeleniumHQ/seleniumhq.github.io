@@ -23,3 +23,6 @@ Section pages:
 - [Selenium 3](https://www.selenium.dev/ja/documentation/legacy/selenium_3/index.md): Selenium 3 was the implementation of WebDriver without the Selenium RC Code. It has since been replaced with Selenium 4, which implements the W3C WebDriver specification.
 - [IE Driver サーバー](https://www.selenium.dev/ja/documentation/legacy/ie_driver_server/index.md): Internet Explorer Driverは、WebDriverの仕様を実装するスタンドアロンサーバーです。
 - [レガシー Selenium IDE](https://www.selenium.dev/ja/documentation/legacy/selenium_ide/index.md)
+- [JSON Wire Protocol Specification](https://www.selenium.dev/ja/documentation/legacy/json_wire_protocol/index.md): The endpoints and payloads for the now-obsolete open source protocol that was the precursor to the [W3C specification](https://w3c.github.io/webdriver/).
+- [Legacy Selenium Desired Capabilities](https://www.selenium.dev/ja/documentation/legacy/desired_capabilities/index.md): These capabilities worked with the legacy JSON Wire Protocol
+- [Legacy developer documentation](https://www.selenium.dev/ja/documentation/legacy/developers/index.md): Information of interest to developers of Selenium

@@ -128,27 +128,29 @@ driver.switch_to.default_content
 **JavaScript**
 
 ```javascript
-// 存储网页元素
-const iframe = driver.findElement(By.css('#modal> iframe'));
+// Store the web element
+const iframe = await driver.findElement(By.id('iframe1'));
 
-// 切换到 frame
+// Switch to the frame
 await driver.switchTo().frame(iframe);
 
-// 现在可以点击按钮
-await driver.findElement(By.css('button')).click();
+// Now we can type text into the email field
+const email = await driver.findElement(By.id('email'));
+await email.sendKeys('admin@selenium.dev');
 ```
 
 **Kotlin**
 
 ```kotlin
-// 存储网页元素
-val iframe = driver.findElement(By.cssSelector("#modal>iframe"))
+// Store the web element
+val iframe = driver.findElement(By.id("iframe1"))
 
-// 切换到 frame
+// Switch to the frame
 driver.switchTo().frame(iframe)
 
-// 现在可以点击按钮
-driver.findElement(By.tagName("button")).click()
+// Now we can type text into the email field
+val email = driver.findElement(By.id("email"))
+email.sendKeys("admin@selenium.dev")
 ```
 
 ## 使用 name 或 id
@@ -214,27 +216,36 @@ driver.switch_to.default_content
 **JavaScript**
 
 ```javascript
-// 使用 ID
-await driver.switchTo().frame('buttonframe');
+// Using the ID
+await driver.switchTo().frame('iframe1');
 
-// 或者使用 name 代替
-await driver.switchTo().frame('myframe');
+// Now we can type text into the email field
+const email = await driver.findElement(By.id('email'));
+await email.sendKeys('admin@selenium.dev');
+```
 
-// 现在可以点击按钮
-await driver.findElement(By.css('button')).click();
+```javascript
+// Using the name
+await driver.switchTo().frame('iframe1-name');
+
+// Now we can type text into the email field
+const email = await driver.findElement(By.id('email'));
+await email.sendKeys('admin@selenium.dev');
 ```
 
 **Kotlin**
 
 ```kotlin
-// 使用 ID
-driver.switchTo().frame("buttonframe")
+// Using the ID
+driver.switchTo().frame("iframe1")
+driver.switchTo().defaultContent()
 
-// 或者使用 name 代替
-driver.switchTo().frame("myframe")
+// Or using the name instead
+driver.switchTo().frame("iframe1-name")
 
-// 现在可以点击按钮
-driver.findElement(By.tagName("button")).click()
+// Now we can type text into the email field
+val email = driver.findElement(By.id("email"))
+email.sendKeys("admin@selenium.dev")
 ```
 
 ## 使用索引
@@ -274,15 +285,15 @@ expect(driver.page_source).to include('We Leave From Here')
 **JavaScript**
 
 ```javascript
-// 切换到第 2 个框架
-await driver.switchTo().frame(1);
+// Switches to the first frame
+await driver.switchTo().frame(0);
 ```
 
 **Kotlin**
 
 ```kotlin
-// 切换到第 2 个框架
-driver.switchTo().frame(1)
+// Switches to the first frame
+driver.switchTo().frame(0)
 ```
 
 ## 离开框架
@@ -320,13 +331,13 @@ expect(driver.page_source).to include('This page has iframes')
 **JavaScript**
 
 ```javascript
-// 回到顶层
+// Return to the top level
 await driver.switchTo().defaultContent();
 ```
 
 **Kotlin**
 
 ```kotlin
-// 回到顶层
+// Return to the top level
 driver.switchTo().defaultContent()
 ```

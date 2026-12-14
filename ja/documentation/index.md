@@ -124,9 +124,13 @@ Section pages:
 
 - [概要](https://www.selenium.dev/ja/documentation/overview/index.md): Seleniumはあなたに適していますか？さまざまなプロジェクトのコンポーネントの概要を参照してください。
 - [WebDriver](https://www.selenium.dev/ja/documentation/webdriver/index.md): WebDriverはブラウザをネイティブに操作します。詳細については、こちらをご覧ください。
+- [Guides](https://www.selenium.dev/ja/documentation/guides/index.md): Task-based guides: start from the problem you have and follow the links into the reference pages that solve it.
 - [Selenium Manager](https://www.selenium.dev/ja/documentation/selenium_manager/index.md): Selenium Manager is a command-line tool implemented in Rust that provides automated driver and browser management for Selenium. Selenium bindings use this tool by default, so you do not need to download it or add anything to your code or do anything else to use it.
 - [Grid](https://www.selenium.dev/ja/documentation/grid/index.md): 複数のマシンで並行してテストを実行したいですか？ Grid が手助けします。
 - [Selenium IDE](https://www.selenium.dev/ja/documentation/ide/index.md): Selenium IDEは、ユーザーのアクションを記録および再生するスタンドアロンアプリケーションです。
+- [Using AI coding agents with Selenium](https://www.selenium.dev/ja/documentation/ai_agents/index.md): How to get coding agents and large language models to write Selenium code that is current, correct, and not flaky.
 - [テストの実践](https://www.selenium.dev/ja/documentation/test_practices/index.md): Seleniumプロジェクトからのテストに関するいくつかのガイドラインと推奨事項
+- [Selenium release notes](https://www.selenium.dev/ja/documentation/release_notes/index.md): What changed in each recent Selenium release, newest first, with links to the announcement and to the full changelog of every binding.
 - [レガシー](https://www.selenium.dev/ja/documentation/legacy/index.md): このセクションでは、Seleniumのレガシーコンポーネントに関連するすべてのドキュメントを見つけることができます。 これは、非推奨コンポーネントを使用する動機としてではなく、純粋に歴史的な理由で保持されることを意図しています。
+- [Warnings](https://www.selenium.dev/ja/documentation/warnings/index.md): Explanations for the diagnostics, annotations, and IDE warnings Selenium surfaces.
 - [このドキュメントについて](https://www.selenium.dev/ja/documentation/about/index.md)

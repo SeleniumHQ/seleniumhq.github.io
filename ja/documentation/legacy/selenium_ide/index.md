@@ -1455,3 +1455,4 @@ Selenium-IDE の *“オプション” メニューで “設定” をクリ�
 Section pages:
 
 - [HTMLランナー](https://www.selenium.dev/ja/documentation/legacy/selenium_ide/html_runner/index.md): Execute HTML Selenium IDE exports from command line
+- [Legacy Selenium IDE Release Notes](https://www.selenium.dev/ja/documentation/legacy/selenium_ide/releases/index.md): Selenium IDE was the original Firefox extension for Record and Playback. Version 2.x was updated to support WebDriver.

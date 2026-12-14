@@ -450,7 +450,7 @@ _Requires [Selenium v4.8](https://github.com/SeleniumHQ/selenium/releases/tag/se
 
     window2.close();
 
-    Assertions.assertThrows(BiDiException.class, window2::getTree);
+    Assertions.assertThrows(WebDriverException.class, window2::getTree);
 }
 
 @Test
@@ -499,7 +499,7 @@ _Requires [Selenium v4.8](https://github.com/SeleniumHQ/selenium/releases/tag/se
 
     tab2.close();
 
-    Assertions.assertThrows(BiDiException.class, tab2::getTree);
+    Assertions.assertThrows(WebDriverException.class, tab2::getTree);
 }
 
 @Test

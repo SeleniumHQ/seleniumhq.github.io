@@ -490,6 +490,7 @@
 /ja/documentation/capabilities/internet_explorer/ /ja/documentation/webdriver/browsers/internet_explorer/ 301!
 /ja/documentation/capabilities/safari/ /ja/documentation/webdriver/browsers/safari/ 301!
 /ja/documentation/capabilitis/shared/ /ja/documentation/webdriver/drivers/options/ 301!
+/ja/documentation/en/legacy_docs/ /ja/documentation/legacy/developers/ 301!
 /ja/documentation/en/support_packages/chrome_devtools/ /ja/documentation/webdriver/bidi/cdp/ 301!
 /ja/documentation/en/webdriver/bidi_apis/ /ja/documentation/webdriver/bidi/ 301!
 /ja/documentation/en/webdriver/bidirectional/bidirectional_w3c/browsing_context/ /ja/documentation/webdriver/bidi/w3c/input/ 301!
@@ -524,6 +525,10 @@
 /ja/documentation/guidelines/types_of_testing/ /ja/documentation/test_practices/testing_types/ 301!
 /ja/documentation/ie_driver_server/ /documentation/legacy/ie_driver_server/ 301!
 /ja/documentation/ie_driver_server/internals/ /documentation/legacy/ie_driver_server/internals/ 301!
+/ja/documentation/legacy/capabilities/ /ja/documentation/legacy/desired_capabilities/ 301!
+/ja/documentation/legacy/developers/team/ /ja/documentation/legacy/selenium_2/team/ 301!
+/ja/documentation/legacy/firefox_driver/ /ja/documentation/legacy/selenium_2/firefox_driver/ 301!
+/ja/documentation/legacy/grid2/ /ja/documentation/legacy/selenium_2/grid_2/ 301!
 /ja/documentation/legacy/grid_3/ /ja/documentation/legacy/selenium_3/grid_3/ 301!
 /ja/documentation/legacy/grid_3/setting_up_your_own_grid/ /ja/documentation/legacy/selenium_3/grid_setup/ 301!
 /ja/documentation/legacy/html_runner/ /ja/documentation/legacy/selenium_ide/html_runner/ 301!
@@ -538,6 +543,7 @@
 /ja/documentation/support_packages/working_with_colours/ /ja/documentation/webdriver/support_features/colors/ 301!
 /ja/documentation/support_packages/working_with_cookies/ /ja/documentation/webdriver/interactions/cookies/ 301!
 /ja/documentation/support_packages/working_with_select_elements/ /ja/documentation/webdriver/support_features/select_lists/ 301!
+/ja/documentation/warnings/SELENIUM001/ /ja/documentation/warnings/bidi-implementation/ 301!
 /ja/documentation/webdriver/additional_features/ /ja/documentation/webdriver/support_features/ 301!
 /ja/documentation/webdriver/additional_features/fileupload/ /ja/documentation/webdriver/elements/file_upload/ 301!
 /ja/documentation/webdriver/additional_features/thread_guard/ /ja/documentation/webdriver/support_features/thread_guard/ 301!
@@ -626,6 +632,7 @@
 /pt-br/documentation/capabilities/internet_explorer/ /pt-br/documentation/webdriver/browsers/internet_explorer/ 301!
 /pt-br/documentation/capabilities/safari/ /pt-br/documentation/webdriver/browsers/safari/ 301!
 /pt-br/documentation/capabilitis/shared/ /pt-br/documentation/webdriver/drivers/options/ 301!
+/pt-br/documentation/en/legacy_docs/ /pt-br/documentation/legacy/developers/ 301!
 /pt-br/documentation/en/support_packages/chrome_devtools/ /pt-br/documentation/webdriver/bidi/cdp/ 301!
 /pt-br/documentation/en/webdriver/bidi_apis/ /pt-br/documentation/webdriver/bidi/ 301!
 /pt-br/documentation/en/webdriver/bidirectional/bidirectional_w3c/browsing_context/ /pt-br/documentation/webdriver/bidi/w3c/input/ 301!
@@ -660,6 +667,10 @@
 /pt-br/documentation/guidelines/types_of_testing/ /pt-br/documentation/test_practices/testing_types/ 301!
 /pt-br/documentation/ie_driver_server/ /documentation/legacy/ie_driver_server/ 301!
 /pt-br/documentation/ie_driver_server/internals/ /documentation/legacy/ie_driver_server/internals/ 301!
+/pt-br/documentation/legacy/capabilities/ /pt-br/documentation/legacy/desired_capabilities/ 301!
+/pt-br/documentation/legacy/developers/team/ /pt-br/documentation/legacy/selenium_2/team/ 301!
+/pt-br/documentation/legacy/firefox_driver/ /pt-br/documentation/legacy/selenium_2/firefox_driver/ 301!
+/pt-br/documentation/legacy/grid2/ /pt-br/documentation/legacy/selenium_2/grid_2/ 301!
 /pt-br/documentation/legacy/grid_3/ /pt-br/documentation/legacy/selenium_3/grid_3/ 301!
 /pt-br/documentation/legacy/grid_3/setting_up_your_own_grid/ /pt-br/documentation/legacy/selenium_3/grid_setup/ 301!
 /pt-br/documentation/legacy/html_runner/ /pt-br/documentation/legacy/selenium_ide/html_runner/ 301!
@@ -674,6 +685,7 @@
 /pt-br/documentation/support_packages/working_with_colours/ /pt-br/documentation/webdriver/support_features/colors/ 301!
 /pt-br/documentation/support_packages/working_with_cookies/ /pt-br/documentation/webdriver/interactions/cookies/ 301!
 /pt-br/documentation/support_packages/working_with_select_elements/ /pt-br/documentation/webdriver/support_features/select_lists/ 301!
+/pt-br/documentation/warnings/SELENIUM001/ /pt-br/documentation/warnings/bidi-implementation/ 301!
 /pt-br/documentation/webdriver/additional_features/fileupload/ /pt-br/documentation/webdriver/elements/file_upload/ 301!
 /pt-br/documentation/webdriver/additional_features/thread_guard/ /pt-br/documentation/webdriver/support_features/thread_guard/ 301!
 /pt-br/documentation/webdriver/additional_features/working_with_colours/ /pt-br/documentation/webdriver/support_features/colors/ 301!
@@ -745,6 +757,7 @@
 /zh-cn/documentation/capabilities/internet_explorer/ /zh-cn/documentation/webdriver/browsers/internet_explorer/ 301!
 /zh-cn/documentation/capabilities/safari/ /zh-cn/documentation/webdriver/browsers/safari/ 301!
 /zh-cn/documentation/capabilitis/shared/ /zh-cn/documentation/webdriver/drivers/options/ 301!
+/zh-cn/documentation/en/legacy_docs/ /zh-cn/documentation/legacy/developers/ 301!
 /zh-cn/documentation/en/support_packages/chrome_devtools/ /zh-cn/documentation/webdriver/bidi/cdp/ 301!
 /zh-cn/documentation/en/webdriver/bidi_apis/ /zh-cn/documentation/webdriver/bidi/ 301!
 /zh-cn/documentation/en/webdriver/bidirectional/bidirectional_w3c/browsing_context/ /zh-cn/documentation/webdriver/bidi/w3c/input/ 301!
@@ -779,6 +792,10 @@
 /zh-cn/documentation/guidelines/types_of_testing/ /zh-cn/documentation/test_practices/testing_types/ 301!
 /zh-cn/documentation/ie_driver_server/ /documentation/legacy/ie_driver_server/ 301!
 /zh-cn/documentation/ie_driver_server/internals/ /documentation/legacy/ie_driver_server/internals/ 301!
+/zh-cn/documentation/legacy/capabilities/ /zh-cn/documentation/legacy/desired_capabilities/ 301!
+/zh-cn/documentation/legacy/developers/team/ /zh-cn/documentation/legacy/selenium_2/team/ 301!
+/zh-cn/documentation/legacy/firefox_driver/ /zh-cn/documentation/legacy/selenium_2/firefox_driver/ 301!
+/zh-cn/documentation/legacy/grid2/ /zh-cn/documentation/legacy/selenium_2/grid_2/ 301!
 /zh-cn/documentation/legacy/grid_3/ /zh-cn/documentation/legacy/selenium_3/grid_3/ 301!
 /zh-cn/documentation/legacy/grid_3/setting_up_your_own_grid/ /zh-cn/documentation/legacy/selenium_3/grid_setup/ 301!
 /zh-cn/documentation/legacy/html_runner/ /zh-cn/documentation/legacy/selenium_ide/html_runner/ 301!
@@ -793,6 +810,7 @@
 /zh-cn/documentation/support_packages/working_with_colours/ /zh-cn/documentation/webdriver/support_features/colors/ 301!
 /zh-cn/documentation/support_packages/working_with_cookies/ /zh-cn/documentation/webdriver/interactions/cookies/ 301!
 /zh-cn/documentation/support_packages/working_with_select_elements/ /zh-cn/documentation/webdriver/support_features/select_lists/ 301!
+/zh-cn/documentation/warnings/SELENIUM001/ /zh-cn/documentation/warnings/bidi-implementation/ 301!
 /zh-cn/documentation/webdriver/additional_features/fileupload/ /zh-cn/documentation/webdriver/elements/file_upload/ 301!
 /zh-cn/documentation/webdriver/additional_features/thread_guard/ /zh-cn/documentation/webdriver/support_features/thread_guard/ 301!
 /zh-cn/documentation/webdriver/additional_features/working_with_colours/ /zh-cn/documentation/webdriver/support_features/colors/ 301!

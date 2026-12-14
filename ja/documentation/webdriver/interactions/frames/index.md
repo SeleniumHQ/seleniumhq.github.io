@@ -140,28 +140,28 @@ iframe1 = driver.find_element(:name, 'iframe1-name')
 
 ```javascript
 // Store the web element
-const iframe = driver.findElement(By.css('#modal > iframe'));
+const iframe = await driver.findElement(By.id('iframe1'));
 
 // Switch to the frame
 await driver.switchTo().frame(iframe);
 
-// Now we can click the button
-await driver.findElement(By.css('button')).click();
-
+// Now we can type text into the email field
+const email = await driver.findElement(By.id('email'));
+await email.sendKeys('admin@selenium.dev');
 ```
 
 **Kotlin**
 
 ```kotlin
-//Store the web element
-val iframe = driver.findElement(By.cssSelector("#modal>iframe"))
+// Store the web element
+val iframe = driver.findElement(By.id("iframe1"))
 
-//Switch to the frame
+// Switch to the frame
 driver.switchTo().frame(iframe)
 
-//Now we can click the button
-driver.findElement(By.tagName("button")).click()
-
+// Now we can type text into the email field
+val email = driver.findElement(By.id("email"))
+email.sendKeys("admin@selenium.dev")
 ```
 
 ## nameまたはIDを使う
@@ -228,28 +228,35 @@ driver.switch_to.default_content
 
 ```javascript
 // Using the ID
-await driver.switchTo().frame('buttonframe');
+await driver.switchTo().frame('iframe1');
 
-// Or using the name instead
-await driver.switchTo().frame('myframe');
+// Now we can type text into the email field
+const email = await driver.findElement(By.id('email'));
+await email.sendKeys('admin@selenium.dev');
+```
 
-// Now we can click the button
-await driver.findElement(By.css('button')).click();
+```javascript
+// Using the name
+await driver.switchTo().frame('iframe1-name');
 
+// Now we can type text into the email field
+const email = await driver.findElement(By.id('email'));
+await email.sendKeys('admin@selenium.dev');
 ```
 
 **Kotlin**
 
 ```kotlin
-//Using the ID
-driver.switchTo().frame("buttonframe")
+// Using the ID
+driver.switchTo().frame("iframe1")
+driver.switchTo().defaultContent()
 
-//Or using the name instead
-driver.switchTo().frame("myframe")
+// Or using the name instead
+driver.switchTo().frame("iframe1-name")
 
-//Now we can click the button
-driver.findElement(By.tagName("button")).click()
-
+// Now we can type text into the email field
+val email = driver.findElement(By.id("email"))
+email.sendKeys("admin@selenium.dev")
 ```
 
 ## インデックスを使う
@@ -289,15 +296,15 @@ expect(driver.page_source).to include('We Leave From Here')
 **JavaScript**
 
 ```javascript
-// Switches to the second frame
-await driver.switchTo().frame(1);
+// Switches to the first frame
+await driver.switchTo().frame(0);
 ```
 
 **Kotlin**
 
 ```kotlin
-// Switches to the second frame
-driver.switchTo().frame(1)
+// Switches to the first frame
+driver.switchTo().frame(0)
 ```
 
 ## Frameを終了する
@@ -338,7 +345,6 @@ expect(driver.page_source).to include('This page has iframes')
 ```javascript
 // Return to the top level
 await driver.switchTo().defaultContent();
-
 ```
 
 **Kotlin**
@@ -346,5 +352,4 @@ await driver.switchTo().defaultContent();
 ```kotlin
 // Return to the top level
 driver.switchTo().defaultContent()
-
 ```

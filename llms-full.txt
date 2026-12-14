@@ -1502,7 +1502,7 @@ Example (lines L49): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tru
 Follow a link into a new window and switch to it:
 
 **Java**
-Example (lines L22-L29): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
+Example (lines L24-L31): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
 
 **Python**
 Example (lines L25-L31): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/interactions/test_windows.py
@@ -6640,24 +6640,10 @@ Example (lines L38-L46): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 Example (lines L26-L33): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/interactions/frames_spec.rb
 
 **JavaScript**
-// Store the web element
-const iframe = driver.findElement(By.css('#modal > iframe'));
-
-// Switch to the frame
-await driver.switchTo().frame(iframe);
-
-// Now we can click the button
-await driver.findElement(By.css('button')).click();
+Example (lines L17-L25): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/interactions/frames.spec.js
 
 **Kotlin**
-//Store the web element
-val iframe = driver.findElement(By.cssSelector("#modal>iframe"))
-
-//Switch to the frame
-driver.switchTo().frame(iframe)
-
-//Now we can click the button
-driver.findElement(By.tagName("button")).click()
+Example (lines L15-L23): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/kotlin/src/test/kotlin/dev/selenium/interactions/FramesTest.kt
 
 ## Using a name or ID
 If your frame or iframe has an id or name attribute, this can be used
@@ -6677,24 +6663,11 @@ Example (lines L50-L58): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 Example (lines L36-L43): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/interactions/frames_spec.rb
 
 **JavaScript**
-// Using the ID
-await driver.switchTo().frame('buttonframe');
-
-// Or using the name instead
-await driver.switchTo().frame('myframe');
-
-// Now we can click the button
-await driver.findElement(By.css('button')).click();
+Example (lines L34-L39): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/interactions/frames.spec.js
+Example (lines L48-L53): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/interactions/frames.spec.js
 
 **Kotlin**
-//Using the ID
-driver.switchTo().frame("buttonframe")
-
-//Or using the name instead
-driver.switchTo().frame("myframe")
-
-//Now we can click the button
-driver.findElement(By.tagName("button")).click()
+Example (lines L33-L42): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/kotlin/src/test/kotlin/dev/selenium/interactions/FramesTest.kt
 
 ## Using an index
 
@@ -6714,12 +6687,10 @@ Example (lines L62-L63): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 Example (lines L46-L47): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/interactions/frames_spec.rb
 
 **JavaScript**
-// Switches to the second frame
-await driver.switchTo().frame(1);
+Example (lines L62-L63): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/interactions/frames.spec.js
 
 **Kotlin**
-// Switches to the second frame
-driver.switchTo().frame(1)
+Example (lines L52-L53): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/kotlin/src/test/kotlin/dev/selenium/interactions/FramesTest.kt
 
 ## Leaving a frame
 
@@ -6739,12 +6710,10 @@ Example (lines L66-L67): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 Example (lines L49-L50): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/interactions/frames_spec.rb
 
 **JavaScript**
-// Return to the top level
-await driver.switchTo().defaultContent();
+Example (lines L72-L73): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/interactions/frames.spec.js
 
 **Kotlin**
-// Return to the top level
-driver.switchTo().defaultContent()
+Example (lines L63-L64): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/kotlin/src/test/kotlin/dev/selenium/interactions/FramesTest.kt
 
 ---
 
@@ -6940,7 +6909,7 @@ persistent in a single session. You can get the window handle of the
 current window by using:
 
 **Java**
-Example (lines L16-L20): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
+Example (lines L18-L22): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
 
 **Python**
 Example (lines L16-L18): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/interactions/test_windows.py
@@ -6963,7 +6932,7 @@ and store them in an array. The array position fills in the order the
 window is launched. So first position will be default browser, and so on.
 
 **Java**
-Example (lines L22-L29): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
+Example (lines L24-L31): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
 
 **Python**
 Example (lines L22-L32): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/interactions/test_windows.py
@@ -7056,7 +7025,7 @@ code sample in the previous section you will have the previous window
 handle stored in a variable. Put this together and you will get:
 
 **Java**
-Example (lines L31-L34): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
+Example (lines L33-L36): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
 
 **Python**
 Example (lines L46-L46): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/interactions/test_windows.py
@@ -7099,7 +7068,7 @@ and switch to the one which is not the original.
 __Note: This feature works with Selenium 4 and later versions.__
 
 **Java**
-Example (lines L36-L42): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
+Example (lines L38-L44): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
 
 **Python**
 Example (lines L53-L58): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/interactions/test_windows.py
@@ -7134,7 +7103,7 @@ When you are finished with the browser session you should call quit,
 instead of close:
 
 **Java**
-Example (lines L44-L45): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
+Example (lines L46-L47): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
 
 **Python**
 Example (lines L13-L13): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/interactions/test_windows.py
@@ -7279,14 +7248,7 @@ window.
 Fetches the size of the browser window in pixels.
 
 **Java**
-//Access each dimension individually
-int width = driver.manage().window().getSize().getWidth();
-int height = driver.manage().window().getSize().getHeight();
-
-//Or store the dimensions and query them later
-Dimension size = driver.manage().window().getSize();
-int width1 = size.getWidth();
-int height1 = size.getHeight();
+Example (lines L55-L62): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
 
 **Python**
     # Access each dimension individually
@@ -7339,8 +7301,10 @@ val height1 = size.height
 
 Restores the window and sets the window size.
 
-**Java**driver.manage().window().setSize(new Dimension(1024, 768));
-  **Python**driver.set_window_size(1024, 768)
+**Java**
+Example (lines L66): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
+
+**Python**driver.set_window_size(1024, 768)
   **CSharp**driver.Manage().Window.Size = new Size(1024, 768);
   **Ruby**driver.manage.window.resize_to(1024,768)
   **JavaScript**await driver.manage().window().setRect({ width: 1024, height: 768 });
@@ -7351,14 +7315,7 @@ Restores the window and sets the window size.
 Fetches the coordinates of the top left coordinate of the browser window.
 
 **Java**
-// Access each dimension individually
-int x = driver.manage().window().getPosition().getX();
-int y = driver.manage().window().getPosition().getY();
-
-// Or store the dimensions and query them later
-Point position = driver.manage().window().getPosition();
-int x1 = position.getX();
-int y1 = position.getY();
+Example (lines L69-L76): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
 
 **Python**
     # Access each dimension individually
@@ -7412,8 +7369,7 @@ val y1 = position.y
 Moves the window to the chosen position.
 
 **Java**
-// Move the window to the top left of the primary monitor
-driver.manage().window().setPosition(new Point(0, 0));
+Example (lines L80-L81): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
 
 **Python**
     # Move the window to the top left of the primary monitor
@@ -7439,8 +7395,10 @@ Enlarges the window. For most operating systems, the window will fill
 the screen, without blocking the operating system's own menus and
 toolbars.
 
-**Java**driver.manage().window().maximize();
-  **Python**driver.maximize_window()
+**Java**
+Example (lines L94): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
+
+**Python**driver.maximize_window()
   **CSharp**driver.Manage().Window.Maximize();
   **Ruby**driver.manage.window.maximize
   **JavaScript**await driver.manage().window().maximize();
@@ -7455,8 +7413,10 @@ Minimize Window typically hides the window in the system tray.
 
 __Note: This feature works with Selenium 4 and later versions.__
 
-**Java**driver.manage().window().minimize();
-  **Python**driver.minimize_window()
+**Java**
+Example (lines L106): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
+
+**Python**driver.minimize_window()
   **CSharp**driver.Manage().Window.Minimize();
   **Ruby**driver.manage.window.minimize
   **JavaScript**await driver.manage().window().minimize();
@@ -7466,8 +7426,10 @@ __Note: This feature works with Selenium 4 and later versions.__
 
 Fills the entire screen, similar to pressing F11 in most browsers.
 
-**Java**driver.manage().window().fullscreen();
-  **Python**driver.fullscreen_window()
+**Java**
+Example (lines L117): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java
+
+**Python**driver.fullscreen_window()
   **CSharp**driver.Manage().Window.FullScreen();
   **Ruby**driver.manage.window.full_screen
   **JavaScript**await driver.manage().window().fullscreen();
@@ -10720,6 +10682,7 @@ Example (lines L23-L29): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 Example (lines L45-L51): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/NetworkEventsTest.java
 
 **Python**
+Example (lines L147-L159): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/bidi/test_network_commands.py
 
 **Ruby**
 
@@ -10736,6 +10699,7 @@ Example (lines L82-L88): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 Example (lines L62-L68): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/NetworkEventsTest.java
 
 **Python**
+Example (lines L163-L175): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/bidi/test_network_commands.py
 
 **Ruby**
 
@@ -18255,7 +18219,7 @@ to the use of the information contained herein.
 
 | Software | Version | License |
 | -------- | ------- | ------- |
-| [Hugo](//gohugo.io/) | v0.170.1 | [Apache 2.0](//gohugo.io/about/license/) |
+| [Hugo](//gohugo.io/) | v0.172.2 | [Apache 2.0](//gohugo.io/about/license/) |
 | [Docsy](//github.com/docsy/docsy/) | --- | [Apache 2.0](//github.com/docsy/docsy/blob/main/LICENSE) |
 
 ## License
@@ -18968,7 +18932,7 @@ and check out your copy locally.
 We use [Hugo](https://gohugo.io/) and the [Docsy theme](https://www.docsy.dev/)
 to build and render the site. You will need the “extended” 
 Sass/SCSS version of the Hugo binary to work on this site. We recommend
-to use Hugo 0.170.1 .
+to use Hugo 0.172.2 .
 
 Please follow the [Install Hugo](https://www.docsy.dev/docs/getting-started/#install-hugo) 
 instructions from Docsy.

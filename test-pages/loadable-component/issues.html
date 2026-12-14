@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Issues</title>
+  <script src="session.js"></script>
+</head>
+<body>
+  <header id="session"></header>
+  <h1>Issues</h1>
+  <ul id="issue-list"></ul>
+  <a id="new-issue" href="issues/new.html">New issue</a>
+  <script>
+    // A submitted issue arrives as query parameters from the new issue form.
+    const title = new URLSearchParams(location.search).get("issue_title");
+    if (title) {
+      const item = document.createElement("li");
+      item.className = "issue";
+      item.textContent = title;
+      document.getElementById("issue-list").appendChild(item);
+    }
+  </script>
+</body>
+</html>

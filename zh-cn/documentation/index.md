@@ -132,9 +132,13 @@ Section pages:
 
 - [概述](https://www.selenium.dev/zh-cn/documentation/overview/index.md): Selenium适合你吗? 请参见不同项目组件的概述.
 - [WebDriver](https://www.selenium.dev/zh-cn/documentation/webdriver/index.md): WebDriver以原生的方式驱动浏览器; 在此了解更多内容.
+- [Guides](https://www.selenium.dev/zh-cn/documentation/guides/index.md): Task-based guides: start from the problem you have and follow the links into the reference pages that solve it.
 - [Selenium Manager](https://www.selenium.dev/zh-cn/documentation/selenium_manager/index.md): Selenium Manager 是一个用 Rust 语言实现的命令行工具, 为 Selenium 提供了自动化的驱动程序和浏览器管理功能. Selenium 默认绑定使用此工具, 因此您无需下载它, 也不需要在代码中添加任何内容或执行其他操作即可使用它.
 - [Grid](https://www.selenium.dev/zh-cn/documentation/grid/index.md): 要在多台计算机上并行运行测试吗? 那么, Grid正是为你准备的.
 - [Selenium IDE](https://www.selenium.dev/zh-cn/documentation/ide/index.md): Selenium IDE是一个记录和回放用户操作的独立应用程序.
+- [Using AI coding agents with Selenium](https://www.selenium.dev/zh-cn/documentation/ai_agents/index.md): How to get coding agents and large language models to write Selenium code that is current, correct, and not flaky.
 - [鼓励的行为](https://www.selenium.dev/zh-cn/documentation/test_practices/index.md): Selenium项目的一些测试指南和建议.
+- [Selenium release notes](https://www.selenium.dev/zh-cn/documentation/release_notes/index.md): What changed in each recent Selenium release, newest first, with links to the announcement and to the full changelog of every binding.
 - [Legacy](https://www.selenium.dev/zh-cn/documentation/legacy/index.md): 在此部分，您可以找到与Selenium的旧组件有关的所有文档. 这样做纯粹是出于历史原因，而不是鼓励使用已废弃的组件.
+- [Warnings](https://www.selenium.dev/zh-cn/documentation/warnings/index.md): Explanations for the diagnostics, annotations, and IDE warnings Selenium surfaces.
 - [关于这个文档](https://www.selenium.dev/zh-cn/documentation/about/index.md)

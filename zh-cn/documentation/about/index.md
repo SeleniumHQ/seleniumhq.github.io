@@ -24,3 +24,4 @@ Section pages:
 - [版权和归属](https://www.selenium.dev/zh-cn/documentation/about/copyright/index.md): Selenium工具集下的全部版权、贡献以及归属.
 - [为 Selenium 站点和文档做贡献](https://www.selenium.dev/zh-cn/documentation/about/contributing/index.md): 有关改进 Selenium 文档和代码示例的信息
 - [Style guide for Selenium documentation](https://www.selenium.dev/zh-cn/documentation/about/style/index.md): Conventions for contributions to the Selenium documentation and code examples
+- [Musings about how things came to be](https://www.selenium.dev/zh-cn/documentation/about/history/index.md): Details mostly of interest to Selenium devs about how and why certain parts of the project were created

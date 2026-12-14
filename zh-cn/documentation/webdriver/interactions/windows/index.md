@@ -524,11 +524,11 @@ with webdriver.Firefox() as driver:
 **Java**
 
 ```java
-// 分别获取每个尺寸
+//Access each dimension individually
 int width = driver.manage().window().getSize().getWidth();
 int height = driver.manage().window().getSize().getHeight();
 
-// 或者存储尺寸并在以后查询它们
+//Or store the dimensions and query them later
 Dimension size = driver.manage().window().getSize();
 int width1 = size.getWidth();
 int height1 = size.getHeight();
@@ -649,11 +649,11 @@ driver.manage().window().size = Dimension(1024, 768)
 **Java**
 
 ```java
-// 分别获取每个尺寸
+// Access each dimension individually
 int x = driver.manage().window().getPosition().getX();
 int y = driver.manage().window().getPosition().getY();
 
-// 或者存储尺寸并在以后查询它们
+// Or store the dimensions and query them later
 Point position = driver.manage().window().getPosition();
 int x1 = position.getX();
 int y1 = position.getY();
@@ -734,7 +734,7 @@ val y1 = position.y
 **Java**
 
 ```java
-// 将窗口移动到主显示器的左上角
+// Move the window to the top left of the primary monitor
 driver.manage().window().setPosition(new Point(0, 0));
 ```
 
@@ -779,7 +779,7 @@ driver.manage().window().position = Point(0,0)
 **Java**
 
 ```java
-driver.manage().window().maximize();
+driver.manage().window().setSize(new Dimension(800, 600));
 ```
 
 **Python**
@@ -823,7 +823,7 @@ __注意: 此功能适用于Selenium 4以及更高版本.__
 **Java**
 
 ```java
-driver.manage().window().minimize();
+try {
 ```
 
 **Python**
@@ -863,7 +863,7 @@ driver.manage().window().minimize()
 **Java**
 
 ```java
-driver.manage().window().fullscreen();
+try {
 ```
 
 **Python**

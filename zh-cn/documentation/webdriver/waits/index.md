@@ -199,12 +199,12 @@ wait.until(EC.text_to_be_present_in_element((By.ID, "message"), "Received!"))
 **CSharp**
 
 .NET does not ship built-in conditions. Pass a lambda to `WebDriverWait.Until()`, as in the
-[explicit wait](/zh-cn/documentation/webdriver/waits/index.md#%e6%98%be%e5%bc%8f%e7%ad%89%e5%be%85) example.
+[explicit wait](/zh-cn/documentation/webdriver/waits/index.md#%E6%98%BE%E5%BC%8F%E7%AD%89%E5%BE%85) example.
 
 **Ruby**
 
 Ruby does not ship built-in conditions. Pass a block to `Selenium::WebDriver::Wait#until`, as in the
-[explicit wait](/zh-cn/documentation/webdriver/waits/index.md#%e6%98%be%e5%bc%8f%e7%ad%89%e5%be%85) example.
+[explicit wait](/zh-cn/documentation/webdriver/waits/index.md#%E6%98%BE%E5%BC%8F%E7%AD%89%E5%BE%85) example.
 
 **JavaScript**
 

@@ -63,7 +63,7 @@ pip install selenium-x.x.x.-py3-none-any.whl
 为了在项目中使用它,需要将它添加到 `requirements.txt` 文件中:
 
 ```text
-selenium==4.54.0
+selenium==4.55.0
 ```
 
 **CSharp**
@@ -135,7 +135,7 @@ gem install selenium-webdriver
 <h3 id="加入项目的-gemfile">加入项目的 gemfile</h3>
 
 ```ruby
-gem 'selenium-devtools', '= 0.158.0'
+gem 'selenium-devtools', '= 0.159.0'
 ```
 
 **JavaScript**

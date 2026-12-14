@@ -16,7 +16,7 @@ URL: https://www.selenium.dev/zh-cn/documentation/webdriver/troubleshooting/logg
 
 Java 日志通常是按类创建的.
 您可以通过默认logger来使用所有loggers.
-为了过滤特定类, 请参考 [过滤器](/zh-cn/documentation/webdriver/troubleshooting/logging/index.md#logger-%e8%bf%87%e6%bb%a4)
+为了过滤特定类, 请参考 [过滤器](/zh-cn/documentation/webdriver/troubleshooting/logging/index.md#logger-%E8%BF%87%E6%BB%A4)
 
 获取根logger:
 

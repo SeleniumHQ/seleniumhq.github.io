@@ -568,7 +568,6 @@ int height = driver.manage().window().getSize().getHeight();
 Dimension size = driver.manage().window().getSize();
 int width1 = size.getWidth();
 int height1 = size.getHeight();
-
 ```
 
 **Python**
@@ -698,7 +697,6 @@ int y = driver.manage().window().getPosition().getY();
 Point position = driver.manage().window().getPosition();
 int x1 = position.getX();
 int y1 = position.getY();
-
 ```
 
 **Python**
@@ -782,7 +780,6 @@ val y1 = position.y
 ```java
 // Move the window to the top left of the primary monitor
 driver.manage().window().setPosition(new Point(0, 0));
-
 ```
 
 **Python**
@@ -831,7 +828,7 @@ driver.manage().window().position = Point(0,0)
 **Java**
 
 ```java
-driver.manage().window().maximize();
+driver.manage().window().setSize(new Dimension(800, 600));
 ```
 
 **Python**
@@ -875,7 +872,7 @@ __注：この機能は、Selenium 4以降のバージョンで機能します�
 **Java**
 
 ```java
-driver.manage().window().minimize();
+try {
 ```
 
 **Python**
@@ -915,7 +912,7 @@ driver.manage().window().minimize()
 **Java**
 
 ```java
-driver.manage().window().fullscreen();
+try {
 ```
 
 **Python**

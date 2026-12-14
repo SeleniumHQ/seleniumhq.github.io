@@ -136,8 +136,12 @@ Section pages:
 - [Resumo](https://www.selenium.dev/pt-br/documentation/overview/index.md): Será Selenium a ferramenta para você? Veja um resumo dos componentes do projecto.
 - [WebDriver](https://www.selenium.dev/pt-br/documentation/webdriver/index.md): WebDriver manipula um navegador nativamente; aprenda mais sobre isso.
 - [Gerenciador do Selenium](https://www.selenium.dev/pt-br/documentation/selenium_manager/index.md): O Selenium Manager é uma ferramenta de linha de comando implementada em Rust que fornece gerenciamento automatizado de drivers e navegadores para o Selenium. As bibliotecas do Selenium usam essa ferramenta por padrão, portanto, você não precisa baixá-la, adicionar nada ao seu código ou realizar qualquer outra ação para utilizá-la.
+- [Guides](https://www.selenium.dev/pt-br/documentation/guides/index.md): Task-based guides: start from the problem you have and follow the links into the reference pages that solve it.
 - [Grid](https://www.selenium.dev/pt-br/documentation/grid/index.md): Pretende executar testes em paralelo em várias máquinas? Então a Grid é para si.
 - [Selenium IDE](https://www.selenium.dev/pt-br/documentation/ide/index.md): Selenium IDE é uma aplicação autónoma que grava e reproduz uma acção do utilizador.
+- [Using AI coding agents with Selenium](https://www.selenium.dev/pt-br/documentation/ai_agents/index.md): How to get coding agents and large language models to write Selenium code that is current, correct, and not flaky.
 - [Diretrizes e recomendações](https://www.selenium.dev/pt-br/documentation/test_practices/index.md): Guias e recomendações ao preparar soluções de testes com o projecto Selenium.
+- [Selenium release notes](https://www.selenium.dev/pt-br/documentation/release_notes/index.md): What changed in each recent Selenium release, newest first, with links to the announcement and to the full changelog of every binding.
 - [Legado](https://www.selenium.dev/pt-br/documentation/legacy/index.md): Nesta seção você pode encontrar toda a documentação relacionada aos componentes legados do Selenium. Isso deve ser mantido puramente por razões históricas e não como um incentivo para o uso obsoleto componentes.
+- [Warnings](https://www.selenium.dev/pt-br/documentation/warnings/index.md): Explanations for the diagnostics, annotations, and IDE warnings Selenium surfaces.
 - [Sobre esta documentação](https://www.selenium.dev/pt-br/documentation/about/index.md)

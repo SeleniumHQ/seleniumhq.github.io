@@ -23,3 +23,4 @@ Section pages:
 - [著作権と帰属](https://www.selenium.dev/ja/documentation/about/copyright/index.md): Selenium に関連するさまざまなプロジェクトの著作権、貢献、 およびすべての帰属について。
 - [Seleniumのサイトとドキュメントに貢献する](https://www.selenium.dev/ja/documentation/about/contributing/index.md): Seleniumのドキュメントとコード例を改善するための情報
 - [Seleniumドキュメントのスタイルガイド](https://www.selenium.dev/ja/documentation/about/style/index.md): Seleniumドキュメントとコード例へのコントリビューションに関する規約
+- [Musings about how things came to be](https://www.selenium.dev/ja/documentation/about/history/index.md): Details mostly of interest to Selenium devs about how and why certain parts of the project were created

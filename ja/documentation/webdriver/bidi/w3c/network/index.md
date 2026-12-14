@@ -401,7 +401,21 @@ try (Network network = new Network(driver)) {
 
 **Python**
 
-_No example for this language yet ([add one](https://www.selenium.dev/ja/documentation/about/contributing/code_examples/index.md#creating-examples))._
+```python
+def test_response_started_event(driver):
+    from selenium.webdriver.support.wait import WebDriverWait
+
+    responses = []
+    callback_id = driver.network.add_event_handler("response_started", responses.append)
+    driver.get("https://www.selenium.dev/selenium/web/bidi/logEntryAdded.html")
+    WebDriverWait(driver, 5).until(lambda _: responses)
+
+    event = responses[0]
+    assert event["context"] == driver.current_window_handle
+    assert event["request"]["method"] == "GET"
+    assert event["response"]["status"] == 200
+    driver.network.remove_event_handler("response_started", callback_id)
+```
 
 **Ruby**
 
@@ -443,7 +457,21 @@ try (Network network = new Network(driver)) {
 
 **Python**
 
-_No example for this language yet ([add one](https://www.selenium.dev/ja/documentation/about/contributing/code_examples/index.md#creating-examples))._
+```python
+def test_response_completed_event(driver):
+    from selenium.webdriver.support.wait import WebDriverWait
+
+    responses = []
+    callback_id = driver.network.add_event_handler("response_completed", responses.append)
+    driver.get("https://www.selenium.dev/selenium/web/bidi/logEntryAdded.html")
+    WebDriverWait(driver, 5).until(lambda _: responses)
+
+    event = responses[0]
+    assert event.context == driver.current_window_handle
+    assert event.request["method"] == "GET"
+    assert event.response["status"] == 200
+    driver.network.remove_event_handler("response_completed", callback_id)
+```
 
 **Ruby**
 
