@@ -128,7 +128,7 @@ Creates a resident (stateless) credential with the given required credential [pa
 
 {{< tabpane text=true >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L142-L144" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L144-L146" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Interactions/VirtualAuthenticatorTest.cs#L145-148" >}}
@@ -176,7 +176,7 @@ Returns the list of credentials owned by the authenticator.
 
 {{< tabpane text=true >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L156-L170" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L172" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Interactions/VirtualAuthenticatorTest.cs#L162-178" >}}  
@@ -201,7 +201,7 @@ Removes a credential from the authenticator based on the passed credential id.
 
 {{< tabpane text=true >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L180-L189" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L191" >}}
 {{< /tab >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Interactions/VirtualAuthenticatorTest.cs#L189-198" >}} 
 {{< tab header="CSharp" >}}
@@ -225,7 +225,7 @@ Removes all the credentials from the authenticator.
 
 {{< tabpane text=true >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L195-L204" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L206" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Interactions/VirtualAuthenticatorTest.cs#L207-216" >}} 
@@ -249,7 +249,7 @@ Sets whether the authenticator will simulate success or fail on user verificatio
 
 {{< tabpane text=true >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L210-L211" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L212-L213" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Interactions/VirtualAuthenticatorTest.cs#L224-225" >}} 

@@ -119,7 +119,7 @@ Web 应用程序可以启用基于公钥的身份验证机制（称为 Web 身�
 
 {{< tabpane text=true >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L142-L144" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L144-L146" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Interactions/VirtualAuthenticatorTest.cs#L145-148" >}}
@@ -167,7 +167,7 @@ Web 应用程序可以启用基于公钥的身份验证机制（称为 Web 身�
 
 {{< tabpane text=true >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L156-L170" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L172" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Interactions/VirtualAuthenticatorTest.cs#L162-178" >}}  
@@ -192,7 +192,7 @@ Web 应用程序可以启用基于公钥的身份验证机制（称为 Web 身�
 
 {{< tabpane text=true >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L180-L189" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L191" >}}
 {{< /tab >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Interactions/VirtualAuthenticatorTest.cs#L189-198" >}} 
 {{< tab header="CSharp" >}}
@@ -216,7 +216,7 @@ Web 应用程序可以启用基于公钥的身份验证机制（称为 Web 身�
 
 {{< tabpane text=true >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L195-L204" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L206" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Interactions/VirtualAuthenticatorTest.cs#L207-216" >}} 
@@ -240,7 +240,7 @@ Web 应用程序可以启用基于公钥的身份验证机制（称为 Web 身�
 
 {{< tabpane text=true >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L210-L211" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java#L212-L213" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/Interactions/VirtualAuthenticatorTest.cs#L224-225" >}} 

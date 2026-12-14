@@ -21,7 +21,7 @@ description: >
 
 {{< tabpane langEqualsHeader=true >}}
 {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/InformationTest.java#L30-L32" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/InformationTest.java#L25-L27" >}}
 {{< /tab >}}
 {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/elements/test_information.py#L12-L15" >}}
@@ -53,7 +53,7 @@ val flag = driver.findElement(By.name("email_input")).isDisplayed()
 
 {{< tabpane langEqualsHeader=true >}}
 {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/InformationTest.java#L35-L37" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/InformationTest.java#L30-L32" >}}
 {{< /tab >}}
 {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/elements/test_information.py#L19" >}}
@@ -86,7 +86,7 @@ val attr = driver.findElement(By.name("button_input")).isEnabled()
 
 {{< tabpane langEqualsHeader=true >}}
 {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/InformationTest.java#L40-L42" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/InformationTest.java#L35-L37" >}}
 {{< /tab >}}
 {{< tab header="Python" text=true >}}
   {{< gh-codeblock path="/examples/python/tests/elements/test_information.py#L23" >}}
@@ -117,7 +117,7 @@ val attr =  driver.findElement(By.name("checkbox_input")).isSelected()
 
 {{< tabpane langEqualsHeader=true >}}
 {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/InformationTest.java#L45-L47" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/InformationTest.java#L40-L42" >}}
 {{< /tab >}}
 {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/elements/test_information.py#L27" >}}
