@@ -20,7 +20,7 @@ current window by using:
 {{< tabpane langEqualsHeader=true >}}
 {{< badge-examples >}}
 {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L16-L20" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L18-L22" >}}
 {{< /tab >}}
   {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L16-L18" >}}
@@ -46,7 +46,7 @@ window is launched. So first position will be default browser, and so on.
 {{< tabpane langEqualsHeader=true >}}
 {{< badge-examples >}}
   {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L22-L29" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L24-L31" >}}
 {{< /tab >}}
   {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L22-L32" >}}
@@ -146,7 +146,7 @@ handle stored in a variable. Put this together and you will get:
 {{< tabpane langEqualsHeader=true >}}
 {{< badge-examples >}}
  {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L31-L34" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L33-L36" >}}
 {{< /tab >}}
   {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L46-L46" >}}
@@ -196,7 +196,7 @@ __Note: This feature works with Selenium 4 and later versions.__
 {{< tabpane langEqualsHeader=true >}}
 {{< badge-examples >}}
    {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L36-L42" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L38-L44" >}}
 {{< /tab >}}
   {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L53-L58" >}}
@@ -240,7 +240,7 @@ instead of close:
 {{< tabpane langEqualsHeader=true >}}
 {{< badge-examples >}}
      {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L44-L45" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L46-L47" >}}
 {{< /tab >}}
   {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L13-L13" >}}
@@ -397,16 +397,9 @@ Fetches the size of the browser window in pixels.
 
 {{< tabpane langEqualsHeader=true >}}
 {{< badge-examples >}}
-  {{< tab header="Java" >}}
-//Access each dimension individually
-int width = driver.manage().window().getSize().getWidth();
-int height = driver.manage().window().getSize().getHeight();
-
-//Or store the dimensions and query them later
-Dimension size = driver.manage().window().getSize();
-int width1 = size.getWidth();
-int height1 = size.getHeight();
-  {{< /tab >}}
+  {{< tab header="Java" text=true >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L55-L62" >}}
+{{< /tab >}}
   {{< tab header="Python" >}}
     # Access each dimension individually
 width = driver.get_window_size().get("width")
@@ -461,7 +454,9 @@ val height1 = size.height
 Restores the window and sets the window size.
 {{< tabpane langEqualsHeader=true >}}
 {{< badge-examples >}}
-  {{< tab header="Java" >}}driver.manage().window().setSize(new Dimension(1024, 768));{{< /tab >}}
+  {{< tab header="Java" text=true >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L66" >}}
+{{< /tab >}}
   {{< tab header="Python" >}}driver.set_window_size(1024, 768){{< /tab >}}
   {{< tab header="CSharp" >}}driver.Manage().Window.Size = new Size(1024, 768);{{< /tab >}}
   {{< tab header="Ruby" >}}driver.manage.window.resize_to(1024,768){{< /tab >}}
@@ -475,16 +470,9 @@ Fetches the coordinates of the top left coordinate of the browser window.
 
 {{< tabpane langEqualsHeader=true >}}
 {{< badge-examples >}}
-  {{< tab header="Java" >}}
-// Access each dimension individually
-int x = driver.manage().window().getPosition().getX();
-int y = driver.manage().window().getPosition().getY();
-
-// Or store the dimensions and query them later
-Point position = driver.manage().window().getPosition();
-int x1 = position.getX();
-int y1 = position.getY();
-  {{< /tab >}}
+  {{< tab header="Java" text=true >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L69-L76" >}}
+{{< /tab >}}
   {{< tab header="Python" >}}
     # Access each dimension individually
 x = driver.get_window_position().get('x')
@@ -541,10 +529,9 @@ Moves the window to the chosen position.
 
 {{< tabpane langEqualsHeader=true >}}
 {{< badge-examples >}}
-  {{< tab header="Java" >}}
-// Move the window to the top left of the primary monitor
-driver.manage().window().setPosition(new Point(0, 0));
-  {{< /tab >}}
+  {{< tab header="Java" text=true >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L80-L81" >}}
+{{< /tab >}}
   {{< tab header="Python" >}}
     # Move the window to the top left of the primary monitor
 driver.set_window_position(0, 0)
@@ -573,7 +560,9 @@ toolbars.
 
 {{< tabpane langEqualsHeader=true >}}
 {{< badge-examples >}}
-  {{< tab header="Java" >}}driver.manage().window().maximize();{{< /tab >}}
+  {{< tab header="Java" text=true >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L94" >}}
+{{< /tab >}}
   {{< tab header="Python" >}}driver.maximize_window(){{< /tab >}}
   {{< tab header="CSharp" >}}driver.Manage().Window.Maximize();{{< /tab >}}
   {{< tab header="Ruby" >}}driver.manage.window.maximize{{< /tab >}}
@@ -592,7 +581,9 @@ __Note: This feature works with Selenium 4 and later versions.__
 
 {{< tabpane langEqualsHeader=true >}}
 {{< badge-examples >}}
-  {{< tab header="Java" >}}driver.manage().window().minimize();{{< /tab >}}
+  {{< tab header="Java" text=true >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L106" >}}
+{{< /tab >}}
   {{< tab header="Python" >}}driver.minimize_window(){{< /tab >}}
   {{< tab header="CSharp" >}}driver.Manage().Window.Minimize();{{< /tab >}}
   {{< tab header="Ruby" >}}driver.manage.window.minimize{{< /tab >}}
@@ -606,7 +597,9 @@ Fills the entire screen, similar to pressing F11 in most browsers.
 
 {{< tabpane langEqualsHeader=true >}}
 {{< badge-examples >}}
-  {{< tab header="Java" >}}driver.manage().window().fullscreen();{{< /tab >}}
+  {{< tab header="Java" text=true >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L117" >}}
+{{< /tab >}}
   {{< tab header="Python" >}}driver.fullscreen_window(){{< /tab >}}
   {{< tab header="CSharp" >}}driver.Manage().Window.FullScreen();{{< /tab >}}
   {{< tab header="Ruby" >}}driver.manage.window.full_screen{{< /tab >}}
