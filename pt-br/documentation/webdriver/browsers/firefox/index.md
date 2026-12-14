@@ -19,8 +19,8 @@ Este é um exemplo de como iniciar uma sessão Firefox com um conjunto de opçõ
 **Java**
 
 ```java
-  driver = new FirefoxDriver(options);
-}
+FirefoxOptions options = new FirefoxOptions();
+driver = new FirefoxDriver(options);
 ```
 
 **Python**
@@ -33,8 +33,8 @@ driver = webdriver.Firefox(options=options)
 **CSharp**
 
 ```csharp
-public void BasicOptions()
-{
+var options = new FirefoxOptions();
+driver = new FirefoxDriver(options);
 ```
 
 **Ruby**
@@ -47,10 +47,10 @@ options = Selenium::WebDriver::Options.firefox
 **JavaScript**
 
 ```javascript
+let options = new firefox.Options();
 driver = new Builder()
   .forBrowser(Browser.FIREFOX)
   .setFirefoxOptions(options)
-  .build();
 ```
 
 **Kotlin**
@@ -69,7 +69,7 @@ Adicione uma opção:
 **Java**
 
 ```java
-
+options.addArguments("-headless");
 ```
 
 **Python**
@@ -81,7 +81,7 @@ options.add_argument("-headless")
 **CSharp**
 
 ```csharp
-var options = new FirefoxOptions();
+options.AddArgument("-headless");
 ```
 
 **Ruby**
@@ -111,7 +111,7 @@ Adicionar uma localização:
 **Java**
 
 ```java
-
+options.setBinary(getFirefoxLocation());
 ```
 
 **Python**
@@ -149,12 +149,12 @@ Existem várias formas de trabalhar com perfis Firefox
 **Java**
 
 ```java
-    profile.setPreference("javascript.enabled", "False");
-    options.setProfile(profile);
+FirefoxProfile profile = new FirefoxProfile();
+FirefoxOptions options = new FirefoxOptions();
+profile.setPreference("javascript.enabled", "False");
+options.setProfile(profile);
 
-    driver = new FirefoxDriver(options);
-  }
-}
+driver = new FirefoxDriver(options);
 ```
 
 **Python**
@@ -243,7 +243,8 @@ To change the logging output to save to a specific file:
 **Java**
 
 ```java
-new GeckoDriverService.Builder().withLogFile(logLocation).build();
+FirefoxDriverService service =
+    new GeckoDriverService.Builder().withLogFile(logLocation).build();
 ```
 
 **Note**: Java also allows setting file output by System Property:<br>
@@ -287,7 +288,8 @@ To change the logging output to display in the console:
 _Requires [Selenium v4.10](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.10.0) or later._
 
 ```java
-new GeckoDriverService.Builder().withLogOutput(System.out).build();
+FirefoxDriverService service =
+    new GeckoDriverService.Builder().withLogOutput(System.out).build();
 ```
 
 **Note**: Java also allows setting console output by System Property;<br>
@@ -334,7 +336,8 @@ so this examples is just for setting the log level generically:
 _Requires [Selenium v4.10](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.10.0) or later._
 
 ```java
-new GeckoDriverService.Builder().withLogLevel(FirefoxDriverLogLevel.DEBUG).build();
+FirefoxDriverService service =
+    new GeckoDriverService.Builder().withLogLevel(FirefoxDriverLogLevel.DEBUG).build();
 ```
 
 **Note**: Java also allows setting log level by System Property:<br>
@@ -379,7 +382,8 @@ Firefox truncates lines by default. To turn off truncation:
 _Requires [Selenium v4.10](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.10.0) or later._
 
 ```java
-new GeckoDriverService.Builder().withTruncatedLogs(false).build();
+FirefoxDriverService service =
+    new GeckoDriverService.Builder().withTruncatedLogs(false).build();
 ```
 
 **Note**: Java also allows setting log level by System Property:<br>
@@ -424,7 +428,8 @@ or want profiles to be created some place specific, you can change the profile r
 _Requires [Selenium v4.10](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.10.0) or later._
 
 ```java
-new GeckoDriverService.Builder().withProfileRoot(profileDirectory).build();
+FirefoxDriverService service =
+    new GeckoDriverService.Builder().withProfileRoot(profileDirectory).build();
 ```
 
 **Note**: Java also allows setting log level by System Property:<br>
@@ -478,7 +483,7 @@ Um arquivo xpi que pode ser obtido da [página Mozilla Extras](https://addons.mo
 **Java**
 
 ```java
-
+driver.installExtension(xpiPath);
 ```
 
 **Python**
@@ -490,7 +495,7 @@ driver.install_addon(addon_path_xpi)
 **CSharp**
 
 ```csharp
-string extensionFilePath = Path.Combine(baseDir, "../../../Extensions/webextensions-selenium-example.xpi");
+driver.InstallAddOnFromFile(Path.GetFullPath(extensionFilePath));
 ```
 
 **Ruby**
@@ -516,7 +521,7 @@ Desinstalar uma extensão implica saber o seu id que pode ser obtido como valor 
 **Java**
 
 ```java
-
+driver.uninstallExtension(id);
 ```
 
 **Python**
@@ -530,7 +535,7 @@ driver.uninstall_addon(id)
 _Requires [Selenium v4.5](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.5.0) or later._
 
 ```csharp
-string extensionId = driver.InstallAddOnFromFile(Path.GetFullPath(extensionFilePath));
+driver.UninstallAddOn(extensionId);
 ```
 
 **Ruby**
@@ -558,7 +563,7 @@ uma pasta, este é um exemplo com uma pasta:
 **Java**
 
 ```java
-
+driver.installExtension(path, true);
 ```
 
 **Python**
@@ -572,7 +577,7 @@ driver.install_addon(addon_path_dir, temporary=True)
 _Requires [Selenium v4.5](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.5.0) or later._
 
 ```csharp
-string extensionDirPath = Path.Combine(baseDir, "../../../Extensions/webextensions-selenium-example/");
+driver.InstallAddOnFromDirectory(Path.GetFullPath(extensionDirPath), true);
 ```
 
 **Ruby**
@@ -602,7 +607,7 @@ please refer to the
 **Java**
 
 ```java
-
+File screenshot = driver.getFullPageScreenshotAs(OutputType.FILE);
 ```
 
 **Python**

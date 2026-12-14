@@ -26,8 +26,9 @@ _These examples are not yet tested in CI ([move them to the examples directory](
 **Java**
 
 ```java
-
-WebDriver driver = new ChromeDriver();
+driver.get("https://www.selenium.dev/selenium/web/blank.html");
+// Add cookie into current browser context
+driver.manage().addCookie(new Cookie("key", "value"));
 ```
 
 **Python**
@@ -59,7 +60,7 @@ driver.manage.add_cookie(name: 'key', value: 'value')
 **JavaScript**
 
 ```javascript
-await driver.get('https://www.selenium.dev/selenium/web/blank.html');
+await driver.manage().addCookie({ name: 'key', value: 'value' });
 ```
 
 **Kotlin**
@@ -91,11 +92,11 @@ _These examples are not yet tested in CI ([move them to the examples directory](
 **Java**
 
 ```java
-}
-
-@Test
-public void addCookie() {
-    driver.get("https://www.selenium.dev/selenium/web/blank.html");
+driver.get("https://www.selenium.dev/selenium/web/blank.html");
+// Add cookie into current browser context
+driver.manage().addCookie(new Cookie("foo", "bar"));
+// Get cookie details with named cookie 'foo'
+Cookie cookie = driver.manage().getCookieNamed("foo");
 ```
 
 **Python**
@@ -134,10 +135,10 @@ cookie = driver.manage.cookie_named('foo')
 **JavaScript**
 
 ```javascript
-// set a cookie on the current domain
-await driver.manage().addCookie({ name: 'foo', value: 'bar' });
-
 // Get cookie details with named cookie 'foo'
+await driver.manage().getCookie('foo').then(function(cookie) {
+  assert.equal(cookie.value, 'bar');
+});
 ```
 
 **Kotlin**
@@ -172,20 +173,21 @@ _These examples are not yet tested in CI ([move them to the examples directory](
 **Java**
 
 ```java
-    // Get cookie details with named cookie 'foo'
-    Cookie cookie = driver.manage().getCookieNamed("foo");
-    Assertions.assertEquals(cookie.getValue(), "bar");
-}
+driver.get("https://www.selenium.dev/selenium/web/blank.html");
+// Add cookies into current browser context
+driver.manage().addCookie(new Cookie("test1", "cookie1"));
+driver.manage().addCookie(new Cookie("test2", "cookie2"));
+// Get cookies
+Set<Cookie> cookies = driver.manage().getCookies();
+for (Cookie cookie : cookies) {
+    if (cookie.getName().equals("test1")) {
+        Assertions.assertEquals(cookie.getValue(), "cookie1");
+    }
 
-@Test
-public void getAllCookies() {
-    driver.get("https://www.selenium.dev/selenium/web/blank.html");
-    // Add cookies into current browser context
-    driver.manage().addCookie(new Cookie("test1", "cookie1"));
-    driver.manage().addCookie(new Cookie("test2", "cookie2"));
-    // Get cookies
-    Set<Cookie> cookies = driver.manage().getCookies();
-    for (Cookie cookie : cookies) {
+    if (cookie.getName().equals("test2")) {
+        Assertions.assertEquals(cookie.getValue(), "cookie2");
+    }
+}
 ```
 
 **Python**
@@ -235,9 +237,9 @@ cookies = driver.manage.all_cookies
 **JavaScript**
 
 ```javascript
-await driver.manage().addCookie({ name: 'test2', value: 'cookie2' });
-
-// Get all Available cookies
+await driver.manage().getCookies().then(function(cookies) {
+  assert.equal(cookies.filter(cookie => cookie.name.startsWith('test')).length, 2);
+});
 ```
 
 **Kotlin**
@@ -272,8 +274,10 @@ _These examples are not yet tested in CI ([move them to the examples directory](
 **Java**
 
 ```java
-    }
-}
+driver.get("https://www.selenium.dev/selenium/web/blank.html");
+driver.manage().addCookie(new Cookie("test1", "cookie1"));
+// delete cookie named
+driver.manage().deleteCookieNamed("test1");
 ```
 
 **Python**
@@ -311,8 +315,8 @@ driver.manage.delete_cookie('test1')
 **JavaScript**
 
 ```javascript
-await driver.manage().addCookie({ name: 'test1', value: 'cookie1' });
-await driver.manage().addCookie({ name: 'test2', value: 'cookie2' });
+// Delete a cookie with name 'test1'
+await driver.manage().deleteCookie('test1');
 ```
 
 **Kotlin**
@@ -397,8 +401,8 @@ driver.manage.delete_all_cookies
 **JavaScript**
 
 ```javascript
-await driver.manage().addCookie({ name: 'test1', value: 'cookie1' });
-await driver.manage().addCookie({ name: 'test2', value: 'cookie2' });
+// Delete all cookies
+await driver.manage().deleteAllCookies();
 ```
 
 **Kotlin**
@@ -536,8 +540,9 @@ end
 **JavaScript**
 
 ```javascript
-it('Create cookies with sameSite', async function() {
-  await driver.get('https://www.selenium.dev/selenium/web/blank.html');
+// set a cookie on the current domain with sameSite 'Strict' (or) 'Lax'
+await driver.manage().addCookie({ name: 'key', value: 'value', sameSite: 'Strict' });
+await driver.manage().addCookie({ name: 'key', value: 'value', sameSite: 'Lax' });
 ```
 
 **Kotlin**

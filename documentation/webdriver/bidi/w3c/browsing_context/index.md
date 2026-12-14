@@ -57,10 +57,7 @@ Creates a new browsing context in a new tab.
 _Requires [Selenium v4.8](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.8.0) or later._
 
 ```java
-
-@Test
-void testNavigateToAUrl() {
-    BrowsingContext browsingContext = new BrowsingContext(driver, WindowType.TAB);
+BrowsingContext browsingContext = new BrowsingContext(driver, WindowType.TAB);
 ```
 
 **CSharp**
@@ -100,11 +97,8 @@ Creates a browsing context for the existing tab/window to run commands.
 _Requires [Selenium v4.8](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.8.0) or later._
 
 ```java
-    wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-}
-
-@Test
-void testCreateABrowsingContextForGivenId() {
+String id = driver.getWindowHandle();
+BrowsingContext browsingContext = new BrowsingContext(driver, id);
 ```
 
 **CSharp**
@@ -232,15 +226,9 @@ _No example for this language yet ([add one](https://www.selenium.dev/documentat
 _Requires [Selenium v4.8](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.8.0) or later._
 
 ```java
-    BrowsingContext browsingContext = new BrowsingContext(driver, WindowType.TAB);
+BrowsingContext browsingContext = new BrowsingContext(driver, WindowType.TAB);
 
-    NavigationResult info = browsingContext.navigate("https://www.selenium.dev/selenium/web/bidi/logEntryAdded.html",
-            ReadinessState.COMPLETE);
-
-    Assertions.assertNotNull(browsingContext.getId());
-    Assertions.assertNotNull(info.getNavigationId());
-    Assertions.assertTrue(info.getUrl().contains("/bidi/logEntryAdded.html"));
-}
+NavigationResult info = browsingContext.navigate("https://www.selenium.dev/selenium/web/bidi/logEntryAdded.html");
 ```
 
 **CSharp**
@@ -276,16 +264,10 @@ _No example for this language yet ([add one](https://www.selenium.dev/documentat
 _Requires [Selenium v4.8](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.8.0) or later._
 
 ```java
-void testGetTreeWithAChild() {
-    String referenceContextId = driver.getWindowHandle();
-    BrowsingContext parentWindow = new BrowsingContext(driver, referenceContextId);
+BrowsingContext browsingContext = new BrowsingContext(driver, WindowType.TAB);
 
-    parentWindow.navigate("https://www.selenium.dev/selenium/web/iframes.html", ReadinessState.COMPLETE);
-
-    List<BrowsingContextInfo> contextInfoList = parentWindow.getTree();
-
-    Assertions.assertEquals(1, contextInfoList.size());
-    BrowsingContextInfo info = contextInfoList.get(0);
+NavigationResult info = browsingContext.navigate("https://www.selenium.dev/selenium/web/bidi/logEntryAdded.html",
+        ReadinessState.COMPLETE);
 ```
 
 **CSharp**
@@ -326,20 +308,12 @@ Provides a tree of all browsing contexts descending from the parent browsing con
 _Requires [Selenium v4.8](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.8.0) or later._
 
 ```java
-    Assertions.assertTrue(info.getChildren().get(0).getUrl().contains("formPage.html"));
-}
+String referenceContextId = driver.getWindowHandle();
+BrowsingContext parentWindow = new BrowsingContext(driver, referenceContextId);
 
-@Test
-void testGetTreeWithDepth() {
-    String referenceContextId = driver.getWindowHandle();
-    BrowsingContext parentWindow = new BrowsingContext(driver, referenceContextId);
+parentWindow.navigate("https://www.selenium.dev/selenium/web/iframes.html", ReadinessState.COMPLETE);
 
-    parentWindow.navigate("https://www.selenium.dev/selenium/web/iframes.html", ReadinessState.COMPLETE);
-
-    List<BrowsingContextInfo> contextInfoList = parentWindow.getTree(0);
-
-    Assertions.assertEquals(1, contextInfoList.size());
-    BrowsingContextInfo info = contextInfoList.get(0);
+List<BrowsingContextInfo> contextInfoList = parentWindow.getTree();
 ```
 
 **CSharp**
@@ -385,19 +359,12 @@ Provides a tree of all browsing contexts descending from the parent browsing con
 _Requires [Selenium v4.8](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.8.0) or later._
 
 ```java
-}
+String referenceContextId = driver.getWindowHandle();
+BrowsingContext parentWindow = new BrowsingContext(driver, referenceContextId);
 
-@Test
-void testGetAllTopLevelContexts() {
-    BrowsingContext window1 = new BrowsingContext(driver, driver.getWindowHandle());
-    BrowsingContext window2 = new BrowsingContext(driver, WindowType.WINDOW);
+parentWindow.navigate("https://www.selenium.dev/selenium/web/iframes.html", ReadinessState.COMPLETE);
 
-    List<BrowsingContextInfo> contextInfoList = window1.getTopLevelContexts();
-
-    Assertions.assertEquals(2, contextInfoList.size());
-}
-
-@Test
+List<BrowsingContextInfo> contextInfoList = parentWindow.getTree(0);
 ```
 
 **CSharp**
@@ -440,14 +407,10 @@ _No example for this language yet ([add one](https://www.selenium.dev/documentat
 _Requires [Selenium v4.8](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.8.0) or later._
 
 ```java
-    BrowsingContext window2 = new BrowsingContext(driver, WindowType.WINDOW);
+BrowsingContext window1 = new BrowsingContext(driver, driver.getWindowHandle());
+BrowsingContext window2 = new BrowsingContext(driver, WindowType.WINDOW);
 
-    window2.close();
-
-    Assertions.assertThrows(WebDriverException.class, window2::getTree);
-}
-
-@Test
+List<BrowsingContextInfo> contextInfoList = window1.getTopLevelContexts();
 ```
 
 **CSharp**
@@ -489,24 +452,10 @@ _No example for this language yet ([add one](https://www.selenium.dev/documentat
 _Requires [Selenium v4.8](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.8.0) or later._
 
 ```java
-    BrowsingContext tab2 = new BrowsingContext(driver, WindowType.TAB);
+BrowsingContext window1 = new BrowsingContext(driver, WindowType.WINDOW);
+BrowsingContext window2 = new BrowsingContext(driver, WindowType.WINDOW);
 
-    tab2.close();
-
-    Assertions.assertThrows(WebDriverException.class, tab2::getTree);
-}
-
-@Test
-void testActivateABrowsingContext() {
-    BrowsingContext window1 = new BrowsingContext(driver, driver.getWindowHandle());
-    BrowsingContext window2 = new BrowsingContext(driver, WindowType.WINDOW);
-
-    window1.activate();
-
-    boolean isFocused = (boolean) ((JavascriptExecutor) driver).executeScript("return document.hasFocus();");
-
-    Assertions.assertTrue(isFocused);
-}
+window2.close();
 ```
 
 **CSharp**
@@ -554,11 +503,10 @@ _No example for this language yet ([add one](https://www.selenium.dev/documentat
 _Requires [Selenium v4.14.1](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.14.1.0) or later._
 
 ```java
-BrowsingContext browsingContext = new BrowsingContext(driver, WindowType.TAB);
+BrowsingContext window1 = new BrowsingContext(driver, driver.getWindowHandle());
+BrowsingContext window2 = new BrowsingContext(driver, WindowType.WINDOW);
 
-browsingContext.navigate("https://www.selenium.dev/selenium/web/bidi/logEntryAdded.html", ReadinessState.COMPLETE);
-
-NavigationResult reloadInfo = browsingContext.reload(ReadinessState.INTERACTIVE);
+window1.activate();
 ```
 
 **CSharp**
@@ -596,11 +544,11 @@ _No example for this language yet ([add one](https://www.selenium.dev/documentat
 _Requires [Selenium v4.13.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.13.0.0) or later._
 
 ```java
-BrowsingContext browsingContext = new BrowsingContext(driver, driver.getWindowHandle());
+BrowsingContext browsingContext = new BrowsingContext(driver, WindowType.TAB);
 
-driver.get("https://www.selenium.dev/selenium/web/alerts.html");
+browsingContext.navigate("https://www.selenium.dev/selenium/web/bidi/logEntryAdded.html", ReadinessState.COMPLETE);
 
-driver.findElement(By.id("alert")).click();
+NavigationResult reloadInfo = browsingContext.reload(ReadinessState.INTERACTIVE);
 ```
 
 **CSharp**
@@ -638,15 +586,13 @@ _No example for this language yet ([add one](https://www.selenium.dev/documentat
 _Requires [Selenium v4.13.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.13.0.0) or later._
 
 ```java
-@Test
-void testDismissUserPromptWithText() {
-    BrowsingContext browsingContext = new BrowsingContext(driver, driver.getWindowHandle());
+BrowsingContext browsingContext = new BrowsingContext(driver, driver.getWindowHandle());
 
-    driver.get("https://www.selenium.dev/selenium/web/alerts.html");
+driver.get("https://www.selenium.dev/selenium/web/alerts.html");
 
-    driver.findElement(By.id("prompt-with-default")).click();
+driver.findElement(By.id("alert")).click();
 
-    String userText = "Selenium automates browsers";
+browsingContext.handleUserPrompt();
 ```
 
 **CSharp**
@@ -695,11 +641,11 @@ _No example for this language yet ([add one](https://www.selenium.dev/documentat
 _Requires [Selenium v4.13.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.13.0.0) or later._
 
 ```java
+BrowsingContext browsingContext = new BrowsingContext(driver, driver.getWindowHandle());
 
-driver.get("https://www.selenium.dev/selenium/web/coordinates_tests/simple_page.html");
+driver.get("https://www.selenium.dev/selenium/web/alerts.html");
 
-WebElement element = driver.findElement(By.id("box"));
-Rectangle elementRectangle = element.getRect();
+String screenshot = browsingContext.captureScreenshot();
 ```
 
 **CSharp**
@@ -735,16 +681,16 @@ _No example for this language yet ([add one](https://www.selenium.dev/documentat
 _Requires [Selenium v4.14.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.14.0.0) or later._
 
 ```java
-}
+BrowsingContext browsingContext = new BrowsingContext(driver, driver.getWindowHandle());
 
-@Test
-void textCaptureElementScreenshot() {
-    BrowsingContext browsingContext = new BrowsingContext(driver, driver.getWindowHandle());
+driver.get("https://www.selenium.dev/selenium/web/coordinates_tests/simple_page.html");
 
-    driver.get("https://www.selenium.dev/selenium/web/formPage.html");
-    WebElement element = driver.findElement(By.id("checky"));
+WebElement element = driver.findElement(By.id("box"));
+Rectangle elementRectangle = element.getRect();
 
-    String screenshot = browsingContext.captureElementScreenshot(((RemoteWebElement) element).getId());
+String screenshot =
+        browsingContext.captureBoxScreenshot(
+                elementRectangle.getX(), elementRectangle.getY(), 5, 5);
 ```
 
 **CSharp**
@@ -784,11 +730,11 @@ _Requires [Selenium v4.14.0](https://github.com/SeleniumHQ/selenium/releases/tag
 
 ```java
 BrowsingContext browsingContext = new BrowsingContext(driver, driver.getWindowHandle());
+
 driver.get("https://www.selenium.dev/selenium/web/formPage.html");
+WebElement element = driver.findElement(By.id("checky"));
 
-browsingContext.setViewport(250, 300);
-
-List<Long> newViewportSize =
+String screenshot = browsingContext.captureElementScreenshot(((RemoteWebElement) element).getId());
 ```
 
 **CSharp**
@@ -830,9 +776,9 @@ _Requires [Selenium v4.14.1](https://github.com/SeleniumHQ/selenium/releases/tag
 
 ```java
 BrowsingContext browsingContext = new BrowsingContext(driver, driver.getWindowHandle());
-
 driver.get("https://www.selenium.dev/selenium/web/formPage.html");
-PrintOptions printOptions = new PrintOptions();
+
+browsingContext.setViewport(250, 300);
 ```
 
 **CSharp**
@@ -864,12 +810,12 @@ _No example for this language yet ([add one](https://www.selenium.dev/documentat
 _Requires [Selenium v4.14.1](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.14.1.0) or later._
 
 ```java
-browsingContext.navigate("https://www.selenium.dev/selenium/web/formPage.html", ReadinessState.COMPLETE);
+BrowsingContext browsingContext = new BrowsingContext(driver, driver.getWindowHandle());
 
-wait.until(visibilityOfElementLocated(By.id("imageButton"))).submit();
-wait.until(titleIs("We Arrive Here"));
+driver.get("https://www.selenium.dev/selenium/web/formPage.html");
+PrintOptions printOptions = new PrintOptions();
 
-browsingContext.back();
+String printPage = browsingContext.print(printOptions);
 ```
 
 **CSharp**
@@ -917,12 +863,13 @@ _No example for this language yet ([add one](https://www.selenium.dev/documentat
 _Requires [Selenium v4.16.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.16.0.0) or later._
 
 ```java
+BrowsingContext browsingContext = new BrowsingContext(driver, driver.getWindowHandle());
+browsingContext.navigate("https://www.selenium.dev/selenium/web/formPage.html", ReadinessState.COMPLETE);
 
 wait.until(visibilityOfElementLocated(By.id("imageButton"))).submit();
 wait.until(titleIs("We Arrive Here"));
 
 browsingContext.back();
-Assertions.assertTrue(driver.getPageSource().contains("We Leave From Here"));
 ```
 
 **CSharp**
@@ -960,17 +907,16 @@ _No example for this language yet ([add one](https://www.selenium.dev/documentat
 _Requires [Selenium v4.16.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.16.0.0) or later._
 
 ```java
-    void canTraverseBrowserHistory() {
-        BrowsingContext browsingContext = new BrowsingContext(driver, driver.getWindowHandle());
-        browsingContext.navigate("https://www.selenium.dev/selenium/web/formPage.html", ReadinessState.COMPLETE);
+BrowsingContext browsingContext = new BrowsingContext(driver, driver.getWindowHandle());
+browsingContext.navigate("https://www.selenium.dev/selenium/web/formPage.html", ReadinessState.COMPLETE);
 
-        wait.until(visibilityOfElementLocated(By.id("imageButton"))).submit();
-        wait.until(titleIs("We Arrive Here"));
+wait.until(visibilityOfElementLocated(By.id("imageButton"))).submit();
+wait.until(titleIs("We Arrive Here"));
 
-        browsingContext.traverseHistory(-1);
-        Assertions.assertTrue(driver.getPageSource().contains("We Leave From Here"));
-    }
-}
+browsingContext.back();
+Assertions.assertTrue(driver.getPageSource().contains("We Leave From Here"));
+
+browsingContext.forward();
 ```
 
 **CSharp**
@@ -1010,7 +956,14 @@ _No example for this language yet ([add one](https://www.selenium.dev/documentat
 _Requires [Selenium v4.16.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.16.0.0) or later._
 
 ```java
+BrowsingContext browsingContext = new BrowsingContext(driver, driver.getWindowHandle());
+browsingContext.navigate("https://www.selenium.dev/selenium/web/formPage.html", ReadinessState.COMPLETE);
 
+wait.until(visibilityOfElementLocated(By.id("imageButton"))).submit();
+wait.until(titleIs("We Arrive Here"));
+
+browsingContext.traverseHistory(-1);
+Assertions.assertTrue(driver.getPageSource().contains("We Leave From Here"));
 ```
 
 **CSharp**

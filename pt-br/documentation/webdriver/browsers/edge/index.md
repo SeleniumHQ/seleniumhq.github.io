@@ -23,8 +23,8 @@ Este é um exemplo de como iniciar uma sessão Edge com um conjunto de opções 
 **Java**
 
 ```java
-
-@Test
+EdgeOptions options = getDefaultEdgeOptions();
+driver = new EdgeDriver(options);
 ```
 
 **Python**
@@ -38,8 +38,9 @@ driver = webdriver.Edge(options=options)
 **CSharp**
 
 ```csharp
-catch (IOException)
-{
+var options = new EdgeOptions();
+options.AddArgument("--no-sandbox");
+driver = new EdgeDriver(options);
 ```
 
 **Ruby**
@@ -78,19 +79,19 @@ Adicione uma opção:
 **Java**
 
 ```java
-public void arguments() {
+options.addArguments("--start-maximized");
 ```
 
 **Python**
 
 ```python
-
+options.add_argument("--start-maximized")
 ```
 
 **CSharp**
 
 ```csharp
-driver = new EdgeDriver(options);
+options.AddArgument("--start-maximized");
 ```
 
 **Ruby**
@@ -119,19 +120,19 @@ Add a browser location to options:
 **Java**
 
 ```java
-@Test
+options.setBinary(getEdgeLocation());
 ```
 
 **Python**
 
 ```python
-
+options.binary_location = edge_bin
 ```
 
 **CSharp**
 
 ```csharp
-driver = new EdgeDriver(options);
+options.BinaryLocation = await GetEdgeLocationAsync();
 ```
 
 **Ruby**
@@ -159,19 +160,19 @@ Add an extension to options:
 **Java**
 
 ```java
-Path path = Paths.get("src/test/resources/extensions/webextensions-selenium-example.crx");
+options.addExtensions(extensionFilePath);
 ```
 
 **Python**
 
 ```python
-
+options.add_extension(extension_file_path)
 ```
 
 **CSharp**
 
 ```csharp
-
+options.AddExtension(extensionFilePath);
 ```
 
 **Ruby**
@@ -202,7 +203,7 @@ so long as the quit command is not sent to the driver.
 **Python**
 
 ```python
-
+options.add_experimental_option("detach", True)
 ```
 
 **CSharp**
@@ -238,19 +239,19 @@ Set excluded arguments on options:
 **Java**
 
 ```java
-public void excludeSwitches() {
+options.setExperimentalOption("excludeSwitches", List.of("disable-popup-blocking"));
 ```
 
 **Python**
 
 ```python
-
+options.add_experimental_option('excludeSwitches', ['disable-popup-blocking'])
 ```
 
 **CSharp**
 
 ```csharp
-Assert.AreEqual("Content injected by webextensions-selenium-example", injected.Text);
+options.AddExcludedArgument("disable-popup-blocking");
 ```
 
 **Ruby**
@@ -288,7 +289,7 @@ To change the logging output to save to a specific file:
 _Requires [Selenium v4.10](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.10.0) or later._
 
 ```java
-@Test
+EdgeDriverService service = new EdgeDriverService.Builder().withLogFile(logLocation).build();
 ```
 
 **Note**: Java also allows setting file output by System Property:<br>
@@ -298,13 +299,13 @@ Property value: String representing path to log file
 **Python**
 
 ```python
-def test_log_to_file(log_path):
+service = webdriver.EdgeService(log_output=log_path)
 ```
 
 **CSharp**
 
 ```csharp
-}
+service.LogPath = GetLogLocation();
 ```
 
 **Ruby**
@@ -332,7 +333,7 @@ To change the logging output to display in the console as STDOUT:
 _Requires [Selenium v4.10](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.10.0) or later._
 
 ```java
-File logLocation = getTempFile("logsToConsole", ".log");
+EdgeDriverService service = new EdgeDriverService.Builder().withLogOutput(System.out).build();
 ```
 
 **Note**: Java also allows setting console output by System Property;<br>
@@ -344,7 +345,7 @@ Property value: `DriverService.LOG_STDOUT` or `DriverService.LOG_STDERR`
 _Requires [Selenium v4.11](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.11.0) or later._
 
 ```python
-def test_log_to_stdout(capfd):
+service = webdriver.EdgeService(log_output=subprocess.STDOUT)
 ```
 
 **CSharp**
@@ -378,8 +379,8 @@ so this example is just setting the log level generically:
 _Requires [Selenium v4.8](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.8.0) or later._
 
 ```java
-File logLocation = getTempFile("logsWithLevel", ".log");
-System.setProperty(EdgeDriverService.EDGE_DRIVER_LOG_PROPERTY, logLocation.getAbsolutePath());
+EdgeDriverService service =
+    new EdgeDriverService.Builder().withLoglevel(ChromiumDriverLogLevel.DEBUG).build();
 ```
 
 **Note**: Java also allows setting log level by System Property:<br>
@@ -389,7 +390,7 @@ Property value: String representation of `ChromiumDriverLogLevel` enum
 **Python**
 
 ```python
-def test_log_level(log_path):
+service = webdriver.EdgeService(service_args=['--log-level=DEBUG'], log_output=log_path)
 ```
 
 **CSharp**
@@ -425,8 +426,8 @@ The log output will be managed by the driver, not the process, so minor differen
 _Requires [Selenium v4.8](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.8.0) or later._
 
 ```java
-System.setProperty(
-    EdgeDriverService.EDGE_DRIVER_LOG_LEVEL_PROPERTY, ChromiumDriverLogLevel.DEBUG.toString());
+EdgeDriverService service =
+    new EdgeDriverService.Builder().withAppendLog(true).withReadableTimestamp(true).build();
 ```
 
 **Note**: Java also allows toggling these features by System Property:<br>
@@ -436,7 +437,7 @@ Property value: `"true"` or `"false"`
 **Python**
 
 ```python
-def test_log_features(log_path):
+service = webdriver.EdgeService(service_args=['--append-log', '--readable-timestamp'], log_output=log_path)
 ```
 
 **CSharp**
@@ -471,8 +472,8 @@ Note that this is an unsupported feature, and bugs will not be investigated.
 _Requires [Selenium v4.8](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.8.0) or later._
 
 ```java
-EdgeDriverService.EDGE_DRIVER_LOG_LEVEL_PROPERTY,
-ChromiumDriverLogLevel.WARNING.toString());
+EdgeDriverService service =
+    new EdgeDriverService.Builder().withBuildCheckDisabled(true).build();
 ```
 
 **Note**: Java also allows disabling build checks by System Property:<br>
@@ -482,13 +483,13 @@ Property value: `"true"` or `"false"`
 **Python**
 
 ```python
-def test_build_checks(log_path):
+service = webdriver.EdgeService(service_args=['--disable-build-check'], log_output=log_path)
 ```
 
 **CSharp**
 
 ```csharp
-
+service.DisableBuildCheck = true;
 ```
 
 **Ruby**
@@ -523,22 +524,22 @@ You can drive Chrome Cast devices with Edge, including sharing tabs
 **Java**
 
 ```java
-EdgeDriver driver = new EdgeDriver(getDefaultEdgeOptions());
-
 List<Map<String, String>> sinks = driver.getCastSinks();
 if (!sinks.isEmpty()) {
   String sinkName = sinks.get(0).get("name");
   driver.startTabMirroring(sinkName);
+  driver.stopCasting(sinkName);
+}
 ```
 
 **Python**
 
 ```python
-try:
-    sinks = driver.get_sinks()
-    if sinks:
-        sink_name = sinks[0]['name']
-        driver.start_tab_mirroring(sink_name)
+sinks = driver.get_sinks()
+if sinks:
+    sink_name = sinks[0]['name']
+    driver.start_tab_mirroring(sink_name)
+    driver.stop_casting(sink_name)
 ```
 
 **CSharp**
@@ -570,25 +571,25 @@ You can simulate various network conditions.
 **Java**
 
 ```java
-@Test
-public void setNetworkConditions() {
-  driver = new EdgeDriver(getDefaultEdgeOptions());
+ChromiumNetworkConditions networkConditions = new ChromiumNetworkConditions();
+networkConditions.setOffline(false);
+networkConditions.setLatency(java.time.Duration.ofMillis(20)); // 20 ms of latency
+networkConditions.setDownloadThroughput(2000 * 1024 / 8); // 2000 kbps
+networkConditions.setUploadThroughput(2000 * 1024 / 8);   // 2000 kbps
 
-  ChromiumNetworkConditions networkConditions = new ChromiumNetworkConditions();
-  networkConditions.setOffline(false);
-  networkConditions.setLatency(java.time.Duration.ofMillis(20)); // 20 ms of latency
+((EdgeDriver) driver).setNetworkConditions(networkConditions);
 ```
 
 **Python**
 
 ```python
-
 network_conditions = {
     "offline": False,
     "latency": 20,  # 20 ms of latency
     "download_throughput": 2000 * 1024 / 8,  # 2000 kbps
     "upload_throughput": 2000 * 1024 / 8,    # 2000 kbps
 }
+driver.set_network_conditions(**network_conditions)
 ```
 
 **CSharp**
@@ -614,13 +615,13 @@ _No example for this language yet ([add one](https://www.selenium.dev/pt-br/docu
 **Java**
 
 ```java
-consoleLogButton.click();
+LogEntries logs = driver.manage().logs().get(LogType.BROWSER);
 ```
 
 **Python**
 
 ```python
-
+logs = driver.get_log("browser")
 ```
 
 **CSharp**
@@ -646,13 +647,13 @@ _No example for this language yet ([add one](https://www.selenium.dev/pt-br/docu
 **Java**
 
 ```java
-EdgeDriver driver = new EdgeDriver(getDefaultEdgeOptions());
+driver.setPermission("camera", "denied");
 ```
 
 **Python**
 
 ```python
-
+driver.set_permissions('camera', 'denied')
 ```
 
 **CSharp**

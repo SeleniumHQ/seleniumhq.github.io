@@ -20,8 +20,8 @@ Firefox に固有のCapabilityは、Mozilla のページの [firefoxOptions](htt
 **Java**
 
 ```java
-  driver = new FirefoxDriver(options);
-}
+FirefoxOptions options = new FirefoxOptions();
+driver = new FirefoxDriver(options);
 ```
 
 **Python**
@@ -34,8 +34,8 @@ driver = webdriver.Firefox(options=options)
 **CSharp**
 
 ```csharp
-public void BasicOptions()
-{
+var options = new FirefoxOptions();
+driver = new FirefoxDriver(options);
 ```
 
 **Ruby**
@@ -48,10 +48,10 @@ options = Selenium::WebDriver::Options.firefox
 **JavaScript**
 
 ```javascript
+let options = new firefox.Options();
 driver = new Builder()
   .forBrowser(Browser.FIREFOX)
   .setFirefoxOptions(options)
-  .build();
 ```
 
 **Kotlin**
@@ -70,7 +70,7 @@ _No example for this language yet ([add one](https://www.selenium.dev/ja/documen
 **Java**
 
 ```java
-
+options.addArguments("-headless");
 ```
 
 **Python**
@@ -82,7 +82,7 @@ options.add_argument("-headless")
 **CSharp**
 
 ```csharp
-var options = new FirefoxOptions();
+options.AddArgument("-headless");
 ```
 
 **Ruby**
@@ -112,7 +112,7 @@ _No example for this language yet ([add one](https://www.selenium.dev/ja/documen
 **Java**
 
 ```java
-
+options.setBinary(getFirefoxLocation());
 ```
 
 **Python**
@@ -150,12 +150,12 @@ Firefoxプロファイルを操作するにはいくつかの方法がありま�
 **Java**
 
 ```java
-    profile.setPreference("javascript.enabled", "False");
-    options.setProfile(profile);
+FirefoxProfile profile = new FirefoxProfile();
+FirefoxOptions options = new FirefoxOptions();
+profile.setPreference("javascript.enabled", "False");
+options.setProfile(profile);
 
-    driver = new FirefoxDriver(options);
-  }
-}
+driver = new FirefoxDriver(options);
 ```
 
 **Python**
@@ -243,7 +243,8 @@ for instructions on how to find the directory of your profile.
 **Java**
 
 ```java
-new GeckoDriverService.Builder().withLogFile(logLocation).build();
+FirefoxDriverService service =
+    new GeckoDriverService.Builder().withLogFile(logLocation).build();
 ```
 
 **注**: Java では、システムプロパティによってファイル出力を設定することもできます。<br>
@@ -287,7 +288,8 @@ _No example for this language yet ([add one](https://www.selenium.dev/ja/documen
 _Requires [Selenium v4.10](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.10.0) or later._
 
 ```java
-new GeckoDriverService.Builder().withLogOutput(System.out).build();
+FirefoxDriverService service =
+    new GeckoDriverService.Builder().withLogOutput(System.out).build();
 ```
 
 **注意**: Javaは、システムプロパティを使用してコンソール出力を設定することもできます;<br>
@@ -334,7 +336,8 @@ _No example for this language yet ([add one](https://www.selenium.dev/ja/documen
 _Requires [Selenium v4.10](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.10.0) or later._
 
 ```java
-new GeckoDriverService.Builder().withLogLevel(FirefoxDriverLogLevel.DEBUG).build();
+FirefoxDriverService service =
+    new GeckoDriverService.Builder().withLogLevel(FirefoxDriverLogLevel.DEBUG).build();
 ```
 
 **注意**: Javaは、システムプロパティによってログレベルの設定も可能です:<br>
@@ -378,7 +381,8 @@ _No example for this language yet ([add one](https://www.selenium.dev/ja/documen
 _Requires [Selenium v4.10](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.10.0) or later._
 
 ```java
-new GeckoDriverService.Builder().withTruncatedLogs(false).build();
+FirefoxDriverService service =
+    new GeckoDriverService.Builder().withTruncatedLogs(false).build();
 ```
 
 **注意**: Javaでは、システムプロパティによってログレベルを設定することもできます。<br>
@@ -422,7 +426,8 @@ _No example for this language yet ([add one](https://www.selenium.dev/ja/documen
 _Requires [Selenium v4.10](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.10.0) or later._
 
 ```java
-new GeckoDriverService.Builder().withProfileRoot(profileDirectory).build();
+FirefoxDriverService service =
+    new GeckoDriverService.Builder().withProfileRoot(profileDirectory).build();
 ```
 
 **注意**: Javaでは、システムプロパティを使用してログレベルを設定することもできます：  <br>
@@ -472,7 +477,7 @@ T以下の例はローカルWebDriver用です。リモートWebDriverについ�
 **Java**
 
 ```java
-
+driver.installExtension(xpiPath);
 ```
 
 **Python**
@@ -484,7 +489,7 @@ driver.install_addon(addon_path_xpi)
 **CSharp**
 
 ```csharp
-string extensionFilePath = Path.Combine(baseDir, "../../../Extensions/webextensions-selenium-example.xpi");
+driver.InstallAddOnFromFile(Path.GetFullPath(extensionFilePath));
 ```
 
 **Ruby**
@@ -511,7 +516,7 @@ IDはアドオンインストール時の戻り値から取得できます。
 **Java**
 
 ```java
-
+driver.uninstallExtension(id);
 ```
 
 **Python**
@@ -525,7 +530,7 @@ driver.uninstall_addon(id)
 _Requires [Selenium v4.5](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.5.0) or later._
 
 ```csharp
-string extensionId = driver.InstallAddOnFromFile(Path.GetFullPath(extensionFilePath));
+driver.UninstallAddOn(extensionId);
 ```
 
 **Ruby**
@@ -553,7 +558,7 @@ _No example for this language yet ([add one](https://www.selenium.dev/ja/documen
 **Java**
 
 ```java
-
+driver.installExtension(path, true);
 ```
 
 **Python**
@@ -567,7 +572,7 @@ driver.install_addon(addon_path_dir, temporary=True)
 _Requires [Selenium v4.5](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.5.0) or later._
 
 ```csharp
-string extensionDirPath = Path.Combine(baseDir, "../../../Extensions/webextensions-selenium-example/");
+driver.InstallAddOnFromDirectory(Path.GetFullPath(extensionDirPath), true);
 ```
 
 **Ruby**
@@ -595,7 +600,7 @@ _No example for this language yet ([add one](https://www.selenium.dev/ja/documen
 **Java**
 
 ```java
-
+File screenshot = driver.getFullPageScreenshotAs(OutputType.FILE);
 ```
 
 **Python**

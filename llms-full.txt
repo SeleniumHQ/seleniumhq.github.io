@@ -3415,13 +3415,13 @@ Capabilities unique to Chromium are documented at Google's page for
 Starting an Edge session with basic defined options looks like this:
 
 **Java**
-Example (lines L38-L39): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
+Example (lines L41-L42): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
 
 **Python**
 Example (lines L9-L11): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
 
 **CSharp**
-Example (lines L30-L31): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/EdgeTest.cs
+Example (lines L39-L41): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/EdgeTest.cs
 
 **Ruby**
 Example (lines L10-L12): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/browsers/edge_spec.rb
@@ -3443,13 +3443,13 @@ Commonly used args include `--start-maximized`, `--headless=new` and `--user-dat
 Add an argument to options:
 
 **Java**
-Example (lines L46): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
+Example (lines L49): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
 
 **Python**
-Example (lines L18): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
+Example (lines L19): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
 
 **CSharp**
-Example (lines L41): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/EdgeTest.cs
+Example (lines L50): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/EdgeTest.cs
 
 **Ruby**
 Example (lines L19): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/browsers/edge_spec.rb
@@ -3467,13 +3467,13 @@ use chromedriver to drive various Chromium based browsers.
 Add a browser location to options:
 
 **Java**
-Example (lines L55): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
+Example (lines L58): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
 
 **Python**
-Example (lines L29): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
+Example (lines L30): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
 
 **CSharp**
-Example (lines L52): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/EdgeTest.cs
+Example (lines L61): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/EdgeTest.cs
 
 **Ruby**
 Example (lines L28): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/browsers/edge_spec.rb
@@ -3491,13 +3491,13 @@ please use the `load-extension` argument instead, as mentioned in
 Add an extension to options:
 
 **Java**
-Example (lines L66): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
+Example (lines L69): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
 
 **Python**
-Example (lines L40): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
+Example (lines L41): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
 
 **CSharp**
-Example (lines L65): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/EdgeTest.cs
+Example (lines L74): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/EdgeTest.cs
 
 **Ruby**
 Example (lines L38): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/browsers/edge_spec.rb
@@ -3516,7 +3516,7 @@ so long as the quit command is not sent to the driver.
 **Note**: This is already the default behavior in Java.
 
 **Python**
-Example (lines L51): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
+Example (lines L52): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
 
 **CSharp**
 **Note**: This is already the default behavior in .NET.
@@ -3540,13 +3540,13 @@ can be parsed from the
 Set excluded arguments on options:
 
 **Java**
-Example (lines L79): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
+Example (lines L82): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
 
 **Python**
-Example (lines L62): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
+Example (lines L63): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
 
 **CSharp**
-Example (lines L81): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/EdgeTest.cs
+Example (lines L90): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/EdgeTest.cs
 
 **Ruby**
 Example (lines L59): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/browsers/edge_spec.rb
@@ -3572,16 +3572,16 @@ To change the logging output to save to a specific file:
 
 **Java**
 
-Example (lines L101): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
+Example (lines L104): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
 **Note**: Java also allows setting file output by System Property:\
 Property key: `EdgeDriverService.EDGE_DRIVER_LOG_PROPERTY`\
 Property value: String representing path to log file
 
 **Python**
-Example (lines L71): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
+Example (lines L72): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
 
 **CSharp**
-Example (lines L93): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/EdgeTest.cs
+Example (lines L102): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/EdgeTest.cs
 
 **Ruby**
 
@@ -3597,14 +3597,14 @@ To change the logging output to display in the console as STDOUT:
 
 **Java**
 
-Example (lines L114): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
+Example (lines L117): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
 **Note**: Java also allows setting console output by System Property;\
 Property key: `EdgeDriverService.EDGE_DRIVER_LOG_PROPERTY`\
 Property value: `DriverService.LOG_STDOUT` or `DriverService.LOG_STDERR`
 
 **Python**
 
-Example (lines L82): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
+Example (lines L83): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
 
 **CSharp**
 
@@ -3624,13 +3624,13 @@ so this example is just setting the log level generically:
 
 **Java**
 
-Example (lines L127-L128): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
+Example (lines L130-L131): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
 **Note**: Java also allows setting log level by System Property:\
 Property key: `EdgeDriverService.EDGE_DRIVER_LOG_LEVEL_PROPERTY`\
 Property value: String representation of `ChromiumDriverLogLevel` enum
 
 **Python**
-Example (lines L93): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
+Example (lines L94): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
 
 **CSharp**
 
@@ -3652,13 +3652,13 @@ The log output will be managed by the driver, not the process, so minor differen
 
 **Java**
 
-Example (lines L143-L144): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
+Example (lines L146-L147): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
 **Note**: Java also allows toggling these features by System Property:\
 Property keys: `EdgeDriverService.EDGE_DRIVER_APPEND_LOG_PROPERTY` and `EdgeDriverService.EDGE_DRIVER_READABLE_TIMESTAMP`\
 Property value: `"true"` or `"false"`
 
 **Python**
-Example (lines L104): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
+Example (lines L105): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
 
 **CSharp**
 
@@ -3678,16 +3678,16 @@ Note that this is an unsupported feature, and bugs will not be investigated.
 
 **Java**
 
-Example (lines L161-L162): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
+Example (lines L164-L165): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
 **Note**: Java also allows disabling build checks by System Property:\
 Property key: `EdgeDriverService.EDGE_DRIVER_DISABLE_BUILD_CHECK`\
 Property value: `"true"` or `"false"`
 
 **Python**
-Example (lines L115): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
+Example (lines L116): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
 
 **CSharp**
-Example (lines L168): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/EdgeTest.cs
+Example (lines L159): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/EdgeTest.cs
 
 **Ruby**
 
@@ -3711,10 +3711,10 @@ Some browsers have implemented additional features that are unique to them.
 You can drive Chrome Cast devices with Edge, including sharing tabs
 
 **Java**
-Example (lines L225-L230): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
+Example (lines L227-L232): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
 
 **Python**
-Example (lines L170-L174): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
+Example (lines L171-L175): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
 
 **CSharp**
 
@@ -3730,10 +3730,10 @@ Example (lines L137-L141): https://github.com/SeleniumHQ/seleniumhq.github.io/bl
 You can simulate various network conditions.
 
 **Java**
-Example (lines L198-L204): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
+Example (lines L202-L208): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
 
 **Python**
-Example (lines L129-L135): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
+Example (lines L130-L136): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
 
 **CSharp**
 
@@ -3747,10 +3747,10 @@ Example (lines L149): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tr
 ### Logs
 
 **Java**
-Example (lines L242): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
+Example (lines L244): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
 
 **Python**
-Example (lines L186): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
+Example (lines L187): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
 
 **CSharp**
 
@@ -3764,10 +3764,10 @@ Example (lines L163): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tr
 ### Permissions
 
 **Java**
-Example (lines L184): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
+Example (lines L187): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/EdgeTest.java
 
 **Python**
-Example (lines L149): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
+Example (lines L150): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_edge.py
 
 **CSharp**
 
@@ -3803,19 +3803,19 @@ Capabilities unique to Firefox can be found at Mozilla's page for [firefoxOption
 Starting a Firefox session with basic defined options looks like this:
 
 **Java**
-Example (lines L36-L37): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
+Example (lines L35-L36): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
 
 **Python**
 Example (lines L10-L11): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_firefox.py
 
 **CSharp**
-Example (lines L34-L35): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/FirefoxTest.cs
+Example (lines L36-L37): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/FirefoxTest.cs
 
 **Ruby**
 Example (lines L10-L11): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/browsers/firefox_spec.rb
 
 **JavaScript**
-Example (lines L10-L13): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/getting_started/openFirefoxTest.spec.js
+Example (lines L9-L12): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/getting_started/openFirefoxTest.spec.js
 
 **Kotlin**
 
@@ -3827,13 +3827,13 @@ Commonly used args include `-headless` and `"-profile", "/path/to/profile"`
 Add an argument to options:
 
 **Java**
-Example (lines L44): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
+Example (lines L43): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
 
 **Python**
 Example (lines L19): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_firefox.py
 
 **CSharp**
-Example (lines L43): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/FirefoxTest.cs
+Example (lines L45): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/FirefoxTest.cs
 
 **Ruby**
 Example (lines L17): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/browsers/firefox_spec.rb
@@ -3851,7 +3851,7 @@ use geckodriver to drive Firefox Nightly instead of the production version when 
 Add a browser location to options:
 
 **Java**
-Example (lines L54): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
+Example (lines L53): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
 
 **Python**
 Example (lines L28): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_firefox.py
@@ -3871,7 +3871,7 @@ Example (lines L25): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tru
 There are several ways to work with Firefox profiles.
 
 **Java**
-Example (lines L211-L216): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
+Example (lines L209-L214): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
 
 **Python**
 Example (lines L160-L168): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_firefox.py
@@ -3927,7 +3927,7 @@ direct where the logs will go. Logging output is ignored unless the user directs
 To change the logging output to save to a specific file:
 
 **Java**
-Example (lines L62-L63): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
+Example (lines L61-L62): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
 **Note**: Java also allows setting file output by System Property:\
 Property key: `GeckoDriverService.GECKO_DRIVER_LOG_PROPERTY`\
 Property value: String representing path to log file
@@ -3952,7 +3952,7 @@ To change the logging output to display in the console:
 
 **Java**
 
-Example (lines L76-L77): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
+Example (lines L75-L76): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
 **Note**: Java also allows setting console output by System Property;\
 Property key: `GeckoDriverService.GECKO_DRIVER_LOG_PROPERTY`\
 Property value: `DriverService.LOG_STDOUT` or `DriverService.LOG_STDERR`
@@ -3980,7 +3980,7 @@ so this examples is just for setting the log level generically:
 
 **Java**
 
-Example (lines L90-L91): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
+Example (lines L89-L90): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
 **Note**: Java also allows setting log level by System Property:\
 Property key: `GeckoDriverService.GECKO_DRIVER_LOG_LEVEL_PROPERTY`\
 Property value: String representation of `FirefoxDriverLogLevel` enum
@@ -4006,7 +4006,7 @@ Firefox truncates lines by default. To turn off truncation:
 
 **Java**
 
-Example (lines L106-L107): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
+Example (lines L105-L106): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
 **Note**: Java also allows setting log level by System Property:\
 Property key: `GeckoDriverService.GECKO_DRIVER_LOG_NO_TRUNCATE`\
 Property value: `"true"` or `"false"`
@@ -4032,7 +4032,7 @@ or want profiles to be created some place specific, you can change the profile r
 
 **Java**
 
-Example (lines L118-L119): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
+Example (lines L117-L118): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
 **Note**: Java also allows setting log level by System Property:\
 Property key: `GeckoDriverService.GECKO_DRIVER_PROFILE_ROOT`\
 Property value: String representing path to profile root directory
@@ -4068,13 +4068,13 @@ Remote WebDriver page.
 A signed xpi file you would get from [Mozilla Addon page](https://addons.mozilla.org/en-US/firefox/) 
 
 **Java**
-Example (lines L133): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
+Example (lines L132): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
 
 **Python**
 Example (lines L94): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_firefox.py
 
 **CSharp**
-Example (lines L137): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/FirefoxTest.cs
+Example (lines L139): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/FirefoxTest.cs
 
 **Ruby**
 Example (lines L95): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/browsers/firefox_spec.rb
@@ -4089,14 +4089,14 @@ Example (lines L25): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tru
 Uninstalling an addon requires knowing its id. The id can be obtained from the return value when installing the add-on.
 
 **Java**
-Example (lines L148): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
+Example (lines L147): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
 
 **Python**
 Example (lines L106): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_firefox.py
 
 **CSharp**
 
-Example (lines L152): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/FirefoxTest.cs
+Example (lines L154): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/FirefoxTest.cs
 
 **Ruby**
 Example (lines L106): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/browsers/firefox_spec.rb
@@ -4113,14 +4113,14 @@ be installed as "temporary." This can be done by passing in either a zip file or
 example with a directory:
 
 **Java**
-Example (lines L160): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
+Example (lines L159): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
 
 **Python**
 Example (lines L115): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_firefox.py
 
 **CSharp**
 
-Example (lines L165): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/FirefoxTest.cs
+Example (lines L167): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/FirefoxTest.cs
 
 **Ruby**
 
@@ -4138,7 +4138,7 @@ please refer to the
 Remote WebDriver page.
 
 **Java**
-Example (lines L181): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
+Example (lines L180): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/browsers/FirefoxTest.java
 
 **Python**
 Example (lines L139): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_firefox.py
@@ -4708,7 +4708,7 @@ Property value: String representation of `InternetExplorerDriverLogLevel.DEBUG.t
 Example (lines L121-L123): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_internet_explorer.py
 
 **CSharp**
-Example (lines L85): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/InternetExplorerTest.cs
+Example (lines L54): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/InternetExplorerTest.cs
 
 **Ruby**
 
@@ -4731,7 +4731,7 @@ Property value: String representing path to supporting files directory
 Example (lines L133-L135): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/browsers/test_internet_explorer.py
 
 **CSharp**
-Example (lines L98): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/InternetExplorerTest.cs
+Example (lines L67): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/InternetExplorerTest.cs
 
 **Ruby**
 
@@ -4776,7 +4776,7 @@ Example (lines L9-L10): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/
 Example (lines L22-L23): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Browsers/SafariTest.cs
 
 **Ruby**
-Example (lines L8-L9): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/browsers/safari_spec.rb
+Example (lines L9-L10): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/browsers/safari_spec.rb
 
 **JavaScript**
 Example (lines L8-L11): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/browser/safariSpecificCap.spec.js
@@ -4812,7 +4812,7 @@ Example (lines L17): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tru
 
 **Ruby**
 
-Example (lines L20): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/browsers/safari_spec.rb
+Example (lines L21): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/browsers/safari_spec.rb
 
 **JavaScript**
 
@@ -5682,7 +5682,7 @@ with a`content-editable` attribute. If these conditions are not met,
 [an invalid element state](https://w3c.github.io/webdriver/#dfn-invalid-element-state) error is returned. 
 
 **Java**
-Example (lines L38-L40): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/elements/InteractionTest.java
+Example (lines L37-L39): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/elements/InteractionTest.java
 
 **Python**
 Example (lines L34): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/elements/test_interaction.py
@@ -5738,7 +5738,7 @@ This function makes many approximations about an element's
 nature and relationship in the tree to return a value.
 
 **Java**
-Example (lines L27-L29): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/elements/InformationTest.java
+Example (lines L25-L27): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/elements/InformationTest.java
 
 **Python**
 Example (lines L12-L15): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/elements/test_information.py
@@ -5767,7 +5767,7 @@ Returns a boolean value, **True** if the connected element is
 **enabled** in the current browsing context else returns **false**.
 
 **Java**
-Example (lines L32-L34): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/elements/InformationTest.java
+Example (lines L30-L32): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/elements/InformationTest.java
 
 **Python**
 Example (lines L19): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/elements/test_information.py
@@ -5798,7 +5798,7 @@ Returns a boolean value, **True** if referenced element is
 **selected** in the current browsing context else returns **false**.
 
 **Java**
-Example (lines L37-L39): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/elements/InformationTest.java
+Example (lines L35-L37): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/elements/InformationTest.java
 
 **Python**
   Example (lines L23): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/elements/test_information.py
@@ -5825,7 +5825,7 @@ It is used to fetch the [TagName](https://www.w3.org/TR/webdriver/#dfn-get-eleme
 of the referenced Element which has the focus in the current browsing context.
 
 **Java**
-Example (lines L42-L44): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/elements/InformationTest.java
+Example (lines L40-L42): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/elements/InformationTest.java
 
 **Python**
 Example (lines L27): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/elements/test_information.py
@@ -5989,7 +5989,7 @@ Example (lines L21-L23): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 Example (lines L12-L14): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/elements/file_upload_spec.rb
 
 **JavaScript**
-Example (lines L24-L25): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/elements/fileUpload.spec.js
+Example (lines L26-L27): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/elements/fileUpload.spec.js
 
 **Kotlin**
 
@@ -6184,7 +6184,7 @@ WebDriver can get the text from the popup and accept or dismiss these
 alerts.
 
 **Java**
-Example (lines L36-L41): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/AlertsTest.java
+Example (lines L51-L56): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/AlertsTest.java
 
 **Python**
 Example (lines L13-L19): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/interactions/test_alerts.py
@@ -6210,7 +6210,7 @@ a sample confirm</a>.
 This example also shows a different approach to storing an alert:
 
 **Java**
-Example (lines L131-L138): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/AlertsTest.java
+Example (lines L142-L148): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/AlertsTest.java
 
 **Python**
 Example (lines L27-L33): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/interactions/test_alerts.py
@@ -6237,7 +6237,7 @@ text. Pressing the cancel button will not submit any text.
 See a sample prompt</a>.
 
 **Java**
-Example (lines L79-L84): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/AlertsTest.java
+Example (lines L77-L86): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/AlertsTest.java
 
 **Python**
 Example (lines L41-L48): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/interactions/test_alerts.py
@@ -6284,7 +6284,7 @@ an alternative is to find a smaller page on the site (typically the 404 page is 
 e.g. http://example.com/some404page)
 
 **Java**
-Example (lines L30-L32): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/CookiesTest.java
+Example (lines L42-L44): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/CookiesTest.java
 
 **Python**
 Example (lines L5-L9): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/interactions/test_cookies.py
@@ -6296,7 +6296,7 @@ Example (lines L32-L34): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 Example (lines L9-L11): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/interactions/cookies_spec.rb
 
 **JavaScript**
-Example (lines L18): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/interactions/cookies.spec.js
+Example (lines L21): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/interactions/cookies.spec.js
 
 **Kotlin**
 import org.openqa.selenium.Cookie
@@ -6319,7 +6319,7 @@ fun main() {
 It returns the serialized cookie data matching with the cookie name among all associated cookies.
 
 **Java**
-Example (lines L38-L42): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/CookiesTest.java
+Example (lines L49-L53): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/CookiesTest.java
 
 **Python**
 Example (lines L13-L20): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/interactions/test_cookies.py
@@ -6331,7 +6331,7 @@ Example (lines L40-L44): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 Example (lines L17-L21): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/interactions/cookies_spec.rb
 
 **JavaScript**
-Example (lines L35-L38): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/interactions/cookies.spec.js
+Example (lines L38-L41): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/interactions/cookies.spec.js
 
 **Kotlin**
 import org.openqa.selenium.Cookie
@@ -6357,7 +6357,7 @@ It returns a ‘successful serialized cookie data’ for current browsing contex
 If browser is no longer available it returns error. 
 
 **Java**
-Example (lines L52-L66): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/CookiesTest.java
+Example (lines L60-L74): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/CookiesTest.java
 
 **Python**
 Example (lines L24-L32): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/interactions/test_cookies.py
@@ -6369,7 +6369,7 @@ Example (lines L51-L64): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 Example (lines L26-L31): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/interactions/cookies_spec.rb
 
 **JavaScript**
-Example (lines L49-L51): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/interactions/cookies.spec.js
+Example (lines L52-L54): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/interactions/cookies.spec.js
 
 **Kotlin**
 import org.openqa.selenium.Cookie
@@ -6395,7 +6395,7 @@ fun main() {
 It deletes the cookie data matching with the provided cookie name.
 
 **Java**
-Example (lines L74-L77): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/CookiesTest.java
+Example (lines L80-L83): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/CookiesTest.java
 
 **Python**
 
@@ -6406,7 +6406,7 @@ Example (lines L70-L73): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 Example (lines L40-L43): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/interactions/cookies_spec.rb
 
 **JavaScript**
-Example (lines L61-L62): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/interactions/cookies.spec.js
+Example (lines L64-L65): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/interactions/cookies.spec.js
 
 **Kotlin**
 import org.openqa.selenium.Cookie
@@ -6446,7 +6446,7 @@ Example (lines L92-L97): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 Example (lines L49-L54): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/interactions/cookies_spec.rb
 
 **JavaScript**
-Example (lines L77-L78): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/interactions/cookies.spec.js
+Example (lines L80-L81): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/interactions/cookies.spec.js
 
 **Kotlin**
 import org.openqa.selenium.Cookie
@@ -6539,7 +6539,7 @@ ensure
 end
 
 **JavaScript**
-Example (lines L24-L26): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/interactions/cookies.spec.js
+Example (lines L27-L29): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/interactions/cookies.spec.js
 
 **Kotlin**
 import org.openqa.selenium.Cookie
@@ -6873,9 +6873,9 @@ Note: `BrowsingContext()` is part of Selenium's BiDi implementation. To enable B
 
 **Java**
 **PrintsPage()**
-Example (lines L27-L31): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/PrintsPageTest.java
+Example (lines L26-L30): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/PrintsPageTest.java
 **BrowsingContext()**
-Example (lines L37-L41): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/PrintsPageTest.java
+Example (lines L36-L40): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/PrintsPageTest.java
 
 **CSharp**
 Example (lines L81-L88): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Interactions/PrintOptionsTest.cs
@@ -7766,7 +7766,7 @@ Example (lines L51-L55): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 Removes the previously added virtual authenticator.
 
 **Java**
-Example (lines L86): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java
+Example (lines L87): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java
 
 **CSharp**
 Example (lines 80-86): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Interactions/VirtualAuthenticatorTest.cs
@@ -7806,7 +7806,7 @@ Example (lines L80-L94): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 Creates a resident (stateless) credential with the given required credential [parameters](https://w3c.github.io/webauthn/#sctn-automation-add-credential). 
 
 **Java**
-Example (lines L143-L145): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java
+Example (lines L144-L146): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java
 
 **CSharp**
 Example (lines L145-148): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Interactions/VirtualAuthenticatorTest.cs
@@ -7846,7 +7846,7 @@ Example (lines L131-L142): https://github.com/SeleniumHQ/seleniumhq.github.io/bl
 Returns the list of credentials owned by the authenticator.
 
 **Java**
-Example (lines L157-L171): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java
+Example (lines L172): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java
 
 **CSharp**
 Example (lines L162-178): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Interactions/VirtualAuthenticatorTest.cs  
@@ -7866,7 +7866,7 @@ Example (lines L154-L170): https://github.com/SeleniumHQ/seleniumhq.github.io/bl
 Removes a credential from the authenticator based on the passed credential id.
 
 **Java**
-Example (lines L181-L190): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java
+Example (lines L191): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java
 
 **CSharp**
 Example (lines L189-198): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Interactions/VirtualAuthenticatorTest.cs
@@ -7885,7 +7885,7 @@ Example (lines L209): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tr
 Removes all the credentials from the authenticator.
 
 **Java**
-Example (lines L196-L205): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java
+Example (lines L206): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java
 
 **CSharp**
 Example (lines L207-216): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Interactions/VirtualAuthenticatorTest.cs 
@@ -7905,7 +7905,7 @@ Example (lines L181-L190): https://github.com/SeleniumHQ/seleniumhq.github.io/bl
 Sets whether the authenticator will simulate success or fail on user verification.
 
 **Java**
-Example (lines L211-L212): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java
+Example (lines L212-L213): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/interactions/VirtualAuthenticatorTest.java
 
 **CSharp**
 Example (lines L224-225): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Interactions/VirtualAuthenticatorTest.cs 
@@ -8001,7 +8001,7 @@ Example (lines L36): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tru
 Example (lines L42): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/actionsApi/actionsTest.spec.js
 
 **Kotlin**
-Example (lines L47): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/kotlin/src/test/kotlin/dev/selenium/actions_api/ActionsTest.kt
+Example (lines L46): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/kotlin/src/test/kotlin/dev/selenium/actions_api/ActionsTest.kt
 
 ---
 
@@ -9046,7 +9046,7 @@ Example (lines L23-L24): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 Example (lines L13-L14): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/support/select_list_spec.rb
 
 **JavaScript**
-Example (lines L18-L19): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/select/selectListTest.spec.js
+Example (lines L20-L21): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/select/selectListTest.spec.js
 
 **Kotlin**
 Example (lines L20-L21): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/kotlin/src/test/kotlin/dev/selenium/support/SelectListTest.kt
@@ -9072,7 +9072,7 @@ Example (lines L52): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tru
 Example (lines L40): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/support/select_list_spec.rb
 
 **JavaScript**
-Example (lines L45): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/select/selectListTest.spec.js
+Example (lines L47): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/select/selectListTest.spec.js
 
 **Kotlin**
 Example (lines L48): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/kotlin/src/test/kotlin/dev/selenium/support/SelectListTest.kt
@@ -9096,7 +9096,7 @@ Example (lines L56): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tru
 Example (lines L43): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/support/select_list_spec.rb
 
 **JavaScript**
-Example (lines L51): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/select/selectListTest.spec.js
+Example (lines L53): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/select/selectListTest.spec.js
 
 **Kotlin**
 Example (lines L51): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/kotlin/src/test/kotlin/dev/selenium/support/SelectListTest.kt
@@ -9124,7 +9124,7 @@ Example (lines L30): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tru
 Example (lines L20): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/support/select_list_spec.rb
 
 **JavaScript**
-Example (lines L25): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/select/selectListTest.spec.js
+Example (lines L27): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/select/selectListTest.spec.js
 
 **Kotlin**
 Example (lines L27): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/kotlin/src/test/kotlin/dev/selenium/support/SelectListTest.kt
@@ -9146,7 +9146,7 @@ Example (lines L33): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tru
 Example (lines L23): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/support/select_list_spec.rb
 
 **JavaScript**
-Example (lines L28): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/select/selectListTest.spec.js
+Example (lines L30): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/select/selectListTest.spec.js
 
 **Kotlin**
 Example (lines L30): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/kotlin/src/test/kotlin/dev/selenium/support/SelectListTest.kt
@@ -9168,7 +9168,7 @@ Example (lines L36): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tru
 Example (lines L26): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/support/select_list_spec.rb
 
 **JavaScript**
-Example (lines L31): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/select/selectListTest.spec.js
+Example (lines L33): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/select/selectListTest.spec.js
 
 **Kotlin**
 Example (lines L33): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/kotlin/src/test/kotlin/dev/selenium/support/SelectListTest.kt
@@ -9197,7 +9197,7 @@ Example (lines L77): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tru
 Example (lines L62-L64): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/support/select_list_spec.rb
 
 **JavaScript**
-Example (lines L73-L76): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/select/selectListTest.spec.js
+Example (lines L75-L80): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/select/selectListTest.spec.js
 
 **Kotlin**
 Example (lines L74-L76): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/kotlin/src/test/kotlin/dev/selenium/support/SelectListTest.kt
@@ -9220,7 +9220,7 @@ Example (lines L65): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tru
 Example (lines L52): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/support/select_list_spec.rb
 
 **JavaScript**
-Example (lines L63): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/select/selectListTest.spec.js
+Example (lines L65): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/select/selectListTest.spec.js
 
 **Kotlin**
 Example (lines L63): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/kotlin/src/test/kotlin/dev/selenium/support/SelectListTest.kt
@@ -9702,7 +9702,7 @@ Example (lines L11): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tru
 **CSharp**
 
 **Ruby**
-Example (lines L11): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/bidi/logging_spec.rb
+Example (lines L13): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/bidi/logging_spec.rb
 
 **JavaScript**
 
@@ -9721,7 +9721,7 @@ Example (lines L23-24): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/
 **CSharp**
 
 **Ruby**
-Example (lines L22-L23): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/bidi/logging_spec.rb
+Example (lines L24-L25): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/bidi/logging_spec.rb
 
 **JavaScript**
 
@@ -9742,7 +9742,7 @@ Example (lines L35): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tru
 **CSharp**
 
 **Ruby**
-Example (lines L33): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/bidi/logging_spec.rb
+Example (lines L35): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/bidi/logging_spec.rb
 
 **JavaScript**
 
@@ -9761,7 +9761,7 @@ Example (lines L47-48): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/
 **CSharp**
 
 **Ruby**
-Example (lines L44-L45): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/bidi/logging_spec.rb
+Example (lines L46-L47): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/ruby/spec/bidi/logging_spec.rb
 
 **JavaScript**
 
@@ -9942,7 +9942,7 @@ Creates a new browsing context in a new tab.
 
 **Java**
 
-Example (lines L60-L63): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L57): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L13-L17): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.Create.cs
@@ -9961,7 +9961,7 @@ Creates a browsing context for the existing tab/window to run commands.
 
 **Java**
 
-Example (lines L39-L43): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L44-L45): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L53-L55): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.Create.cs
@@ -10016,7 +10016,7 @@ Example (lines L57-L60): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 
 **Java**
 
-Example (lines L74-L82): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L63-L65): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L13-L17): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.Navigate.cs
@@ -10033,7 +10033,7 @@ Example (lines L69): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tru
 
 **Java**
 
-Example (lines L85-L94): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L74-L77): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L23-L27): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.Navigate.cs
@@ -10052,7 +10052,7 @@ Provides a tree of all browsing contexts descending from the parent browsing con
 
 **Java**
 
-Example (lines L97-L110): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L86-L91): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L14-L20): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.GetTree.cs
@@ -10071,7 +10071,7 @@ Provides a tree of all browsing contexts descending from the parent browsing con
 
 **Java**
 
-Example (lines L113-L125): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L102-L107): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L26-L31): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.GetTree.cs
@@ -10088,7 +10088,7 @@ Example (lines L105-L111): https://github.com/SeleniumHQ/seleniumhq.github.io/bl
 
 **Java**
 
-Example (lines L128-L135): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L117-L120): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L37-L42): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.GetTree.cs
@@ -10105,7 +10105,7 @@ Example (lines L428-L433): https://github.com/SeleniumHQ/seleniumhq.github.io/bl
 
 **Java**
 
-Example (lines L138-L155): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L127-L130): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L9-L22): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.Close.cs
@@ -10122,7 +10122,7 @@ Example (lines L117-L120): https://github.com/SeleniumHQ/seleniumhq.github.io/bl
 
 **Java**
 
-Example (lines L159-L163): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L147-L150): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L11): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.Activate.cs
@@ -10140,7 +10140,7 @@ Example (lines L206): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tr
 
 **Java**
 
-Example (lines L171-L175): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L159-L163): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L12-L18): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.Reload.cs
@@ -10157,7 +10157,7 @@ Example (lines L353): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tr
 
 **Java**
 
-Example (lines L222-L230): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L171-L177): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L16-L33): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.HandleUserPrompt.cs
@@ -10174,7 +10174,7 @@ Example (lines L303): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tr
 
 **Java**
 
-Example (lines L250-L254): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L238-L242): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L12-L16): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.CaptureScreenshot.cs
@@ -10191,7 +10191,7 @@ Example (lines L364): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tr
 
 **Java**
 
-Example (lines L261-L270): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L249-L258): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L22-L25): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.CaptureScreenshot.cs
@@ -10208,7 +10208,7 @@ Example (lines L167-L171): https://github.com/SeleniumHQ/seleniumhq.github.io/bl
 
 **Java**
 
-Example (lines L277-L282): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L265-L270): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L31-L40): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.CaptureScreenshot.cs
@@ -10225,7 +10225,7 @@ Example (lines L186): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tr
 
 **Java**
 
-Example (lines L306-L309): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L277-L280): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L12): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.SetViewport.cs
@@ -10242,7 +10242,7 @@ Example (lines L337): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tr
 
 **Java**
 
-Example (lines L319-L324): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L306-L311): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L11-L15): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.Print.cs
@@ -10259,7 +10259,7 @@ Example (lines L147-L159): https://github.com/SeleniumHQ/seleniumhq.github.io/bl
 
 **Java**
 
-Example (lines L332-L338): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L318-L324): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L33-L39): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.Navigate.cs
@@ -10276,7 +10276,7 @@ Example (lines L398): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tr
 
 **Java**
 
-Example (lines L344-L354): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L330-L339): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L45-L53): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.Navigate.cs
@@ -10293,7 +10293,7 @@ Example (lines L422): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tr
 
 **Java**
 
-Example (lines L361-L367): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
+Example (lines L345-L352): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/BrowsingContextTest.java
 
 **CSharp**
 Example (lines L73-L79): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/BiDi/BrowsingContext/BrowsingContextTest.Navigate.cs
@@ -10490,7 +10490,7 @@ Listen to the `console.log` events and register callbacks to process the event.
 
 **Java**
 
-Example (lines L33-L39): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/LogTest.java
+Example (lines L31-L37): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/LogTest.java
 
 **Python**
 
@@ -10526,7 +10526,7 @@ Listen to all JS logs at all levels and register callbacks to process the log.
 
 **Java**
 
-Example (lines L56-L61): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/LogTest.java
+Example (lines L54-L59): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/LogTest.java
 
 **Python**
 
@@ -10551,17 +10551,17 @@ This section contains the APIs related to network commands.
 
 **Java**
 
-Example (lines L36-L38): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/NetworkCommandsTest.java
+Example (lines L35-L37): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/NetworkCommandsTest.java
 
 **Python**
 
-Example (lines L23-L29): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/bidi/test_network_commands.py
+Example (lines L24-L29): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/bidi/test_network_commands.py
 
 **Ruby**
 
 **JavaScript**
 
-Example (lines L29): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/bidirectional/network_commands.spec.js
+Example (lines L28): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/bidirectional/network_commands.spec.js
 
 **Kotlin**
 
@@ -10569,17 +10569,17 @@ Example (lines L29): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/tru
 
 **Java**
 
-Example (lines L46-L50): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/NetworkCommandsTest.java
+Example (lines L44-L48): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/NetworkCommandsTest.java
 
 **Python**
 
-Example (lines L32-L38): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/bidi/test_network_commands.py
+Example (lines L33-L38): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/bidi/test_network_commands.py
 
 **Ruby**
 
 **JavaScript**
 
-Example (lines L34-L35): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/bidirectional/network_commands.spec.js
+Example (lines L33-L34): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/bidirectional/network_commands.spec.js
 
 **Kotlin**
 
@@ -10587,7 +10587,7 @@ Example (lines L34-L35): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 
 **Java**
 
-Example (lines L57-L64): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/NetworkCommandsTest.java
+Example (lines L54-L61): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/NetworkCommandsTest.java
 
 **Python**
 
@@ -10597,7 +10597,7 @@ Example (lines L80-L89): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 
 **JavaScript**
 
-Example (lines L42-L46): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/bidirectional/network_commands.spec.js
+Example (lines L41-L45): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/bidirectional/network_commands.spec.js
 
 **Kotlin**
 
@@ -10605,7 +10605,7 @@ Example (lines L42-L46): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 
 **Java**
 
-Example (lines L74-L80): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/NetworkCommandsTest.java
+Example (lines L70-L76): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/NetworkCommandsTest.java
 
 **Python**
 
@@ -10615,7 +10615,7 @@ Example (lines L92-L108): https://github.com/SeleniumHQ/seleniumhq.github.io/blo
 
 **JavaScript**
 
-Example (lines L56-L60): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/bidirectional/network_commands.spec.js
+Example (lines L55-L59): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/bidirectional/network_commands.spec.js
 
 **Kotlin**
 
@@ -10623,7 +10623,7 @@ Example (lines L56-L60): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 
 **Java**
 
-Example (lines L90-L96): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/NetworkCommandsTest.java
+Example (lines L85-L91): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/NetworkCommandsTest.java
 
 **Python**
 
@@ -10633,7 +10633,7 @@ Example (lines L111-L122): https://github.com/SeleniumHQ/seleniumhq.github.io/bl
 
 **JavaScript**
 
-Example (lines L71-L75): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/bidirectional/network_commands.spec.js
+Example (lines L70-L74): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/bidirectional/network_commands.spec.js
 
 **Kotlin**
 
@@ -10641,7 +10641,7 @@ Example (lines L71-L75): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 
 **Java**
 
-Example (lines L104-L108): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/NetworkCommandsTest.java
+Example (lines L98-L102): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/bidirectional/webdriver_bidi/NetworkCommandsTest.java
 
 **Python**
 
@@ -14125,6 +14125,7 @@ this offers the service of being able to file a new issue. A basic Page Object -
 simple version `EditIssueBasic`, before turning it into the `EditIssue` LoadableComponent below -- would look like:
 
 **Python**
+Example (lines L6-L52): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/design_strategy/test_loadable_component.py
 
 **Java**
 Example (lines L16-L78): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
@@ -14140,6 +14141,7 @@ Example (lines L16-L78): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 In order to turn this into a LoadableComponent, all we need to do is to set that as the base type:
 
 **Python**
+Example (lines L55-L70): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/design_strategy/test_loadable_component.py
 
 **Java**
 Example (lines L164): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
@@ -14158,6 +14160,7 @@ represents a LoadableComponent that loads the EditIssue page.
 By extending this base class, we need to implement two new methods:
 
 **Python**
+Example (lines L75-L82): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/design_strategy/test_loadable_component.py
 
 **Java**
 Example (lines L190-L203): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
@@ -14179,6 +14182,7 @@ it's possible to give users of the class clear information that can be used to d
 With a little rework, our PageObject looks like:
 
 **Python**
+Example (lines L70-L126): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/design_strategy/test_loadable_component.py
 
 **Java**
 Example (lines L164-L257): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
@@ -14225,6 +14229,7 @@ The end result, in addition to the EditIssue class above is:
 ProjectPage.java:
 
 **Python**
+Example (lines L141-L150): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/design_strategy/test_loadable_component.py
 
 **Java**
 Example (lines L100-L121): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
@@ -14240,6 +14245,7 @@ Example (lines L100-L121): https://github.com/SeleniumHQ/seleniumhq.github.io/bl
 and SecuredPage.java:
 
 **Python**
+Example (lines L153-L178): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/design_strategy/test_loadable_component.py
 
 **Java**
 Example (lines L123-L162): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
@@ -14255,6 +14261,7 @@ Example (lines L123-L162): https://github.com/SeleniumHQ/seleniumhq.github.io/bl
 The "load" method in EditIssue now looks like:
 
 **Python**
+Example (lines L75-L79): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/design_strategy/test_loadable_component.py
 
 **Java**
 Example (lines L190-L197): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
@@ -14272,6 +14279,7 @@ A call to `get()` in EditIssue will cause all its dependencies to
 load too. The example usage:
 
 **Python**
+Example (lines L200-L218): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/design_strategy/test_loadable_component.py
 
 **Java**
 Example (lines L287-L315): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
@@ -14300,6 +14308,7 @@ This means that if you find that commands aren't doing the Right Thing
 for your app, it's easy to change them. As an example:
 
 **Python**
+Example (lines L181-L197): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/design_strategy/test_loadable_component.py
 
 **Java**
 Example (lines L259-L285): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java
@@ -16127,7 +16136,7 @@ Java logs are typically created per class. You can work with the default logger 
 work with all loggers. To filter out specific classes, see [Filtering](#logger-filtering)
 
 Get the root logger:
-Example (lines L31): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java
+Example (lines L32): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java
 
 Java Logging is not exactly straightforward, and if you are just looking for an easy way 
 to look at the important Selenium logs, 
@@ -16213,7 +16222,7 @@ logging.basicConfig(level=logging.WARN)
 .NET has 6 logger levels: `Error`, `Warn`, `Info`, `Debug`, `Trace` and `None`. The default level is `Warn`.
 
 To change the level of the logger:
-Example (lines L18): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs
+Example (lines L19): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs
 
 **Ruby**
   Ruby logger has 5 logger levels: `:debug`, `:info`, `:warn`, `:error`, `:fatal`. 
@@ -16374,7 +16383,7 @@ Logs can be displayed in the console or stored in a file. Different languages ha
 **Java**
 By default all logs are sent to `System.err`. To direct output to a file, you need to add a handler:
 
-Example (lines L37-L38): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java
+Example (lines L39-L40): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java
 
 **Python**
   By default all logs are sent to `sys.stderr`. To direct output somewhere else, you need to add a
@@ -16383,7 +16392,7 @@ Example (lines L9-L10): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/
 
 **CSharp**
 By default all logs are sent to `System.Console.Error` output. To direct output somewhere else, you need to add a handler with a `FileLogHandler`:
-Example (lines L20): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs
+Example (lines L21): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs
 
 **Ruby**
   By default, logs are sent to the console in `stdout`.  
@@ -16407,7 +16416,7 @@ logging.installConsoleHandler()
 Java logging is managed on a per class level, so 
 instead of using the root logger (`Logger.getLogger("")`), set the level you want to use on a per-class
 basis:
-Example (lines L40-L41): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java
+Example (lines L42-L43): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/troubleshooting/LoggingTest.java
 
 **Python**
 Because logging is managed by module, instead of working with just "selenium", you can specify
@@ -16416,7 +16425,7 @@ Example (lines L12-L13): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 
 **CSharp**
 .NET logging is managed on a per class level, set the level you want to use on a per-class basis:
-Example (lines L22-L23): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs
+Example (lines L23-L24): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/dotnet/SeleniumDocs/Troubleshooting/LoggingTest.cs
 
 **Ruby**
 Ruby's logger allows you to opt in ("allow") or opt out ("ignore") of log messages based on their IDs.

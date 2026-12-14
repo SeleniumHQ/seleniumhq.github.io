@@ -156,7 +156,7 @@ await driver.actions().clear()
 **Kotlin**
 
 ```kotlin
-
+(driver as RemoteWebDriver).resetInputState()
 ```
 
 ---

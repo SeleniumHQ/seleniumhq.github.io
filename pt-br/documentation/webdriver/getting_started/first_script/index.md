@@ -381,7 +381,7 @@ pytest path/to/test_script.py
 **CSharp**
 
 ```markdown
-
+dotnet test --filter "FullyQualifiedName=SeleniumDocs.GettingStarted.UsingSeleniumTest.EightComponents"
 ```
 
 **Ruby**

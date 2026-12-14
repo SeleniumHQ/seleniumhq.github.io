@@ -798,7 +798,7 @@ driver = webdriver.Ie(service=service)
 **CSharp**
 
 ```csharp
-if (_tempPath == null || !File.Exists(_tempPath))
+service.LoggingLevel = InternetExplorerDriverLogLevel.Warn;
 ```
 
 **Ruby**
@@ -842,7 +842,7 @@ driver = webdriver.Ie(service=service)
 **CSharp**
 
 ```csharp
-}
+service.LibraryExtractionPath = GetTempDirectory();
 ```
 
 **Ruby**

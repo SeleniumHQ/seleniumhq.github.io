@@ -180,9 +180,9 @@ driver.find_element(name: 'email_input').send_keys 'admin@localhost.dev'
 **Java**
 
 ```java
+// Clear Element
 // Clear field to empty it from any previous data
 emailInput.clear();
-data = emailInput.getAttribute("value");
 ```
 
 **Python**

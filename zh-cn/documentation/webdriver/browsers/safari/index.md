@@ -45,8 +45,8 @@ driver = new SafariDriver(options);
 **Ruby**
 
 ```ruby
-it 'basic options' do
-  options = Selenium::WebDriver::Options.safari
+options = Selenium::WebDriver::Options.safari
+@driver = Selenium::WebDriver.for :safari, options: options
 ```
 
 **JavaScript**
@@ -109,7 +109,7 @@ _Not available in this language._
 _Requires [Selenium v4.8](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.8.0) or later._
 
 ```ruby
-
+service.args << '--diagnose'
 ```
 
 **JavaScript**

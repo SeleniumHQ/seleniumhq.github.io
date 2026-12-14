@@ -34,7 +34,7 @@ _Not available in this language._
 **Ruby**
 
 ```ruby
-log_entries = []
+driver.script.add_console_message_handler { |log| log_entries << log }
 ```
 
 **JavaScript**
@@ -70,7 +70,8 @@ _Not available in this language._
 **Ruby**
 
 ```ruby
-log_entries = []
+id = driver.script.add_console_message_handler { |log| log_entries << log }
+driver.script.remove_console_message_handler(id)
 ```
 
 **JavaScript**
@@ -106,7 +107,7 @@ _Not available in this language._
 **Ruby**
 
 ```ruby
-log_entries = []
+driver.script.add_javascript_error_handler { |error| log_entries << error }
 ```
 
 **JavaScript**
@@ -142,7 +143,8 @@ _Not available in this language._
 **Ruby**
 
 ```ruby
-log_entries = []
+id = driver.script.add_javascript_error_handler { |error| log_entries << error }
+driver.script.remove_javascript_error_handler(id)
 ```
 
 **JavaScript**

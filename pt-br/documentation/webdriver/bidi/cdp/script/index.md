@@ -57,7 +57,7 @@ _No example for this language yet ([add one](https://www.selenium.dev/pt-br/docu
 **Java**
 
 ```java
-@Test
+((HasLogEvents) driver).onLogEvent(domMutation(e -> mutations.add(e.getElement())));
 ```
 
 **Python**

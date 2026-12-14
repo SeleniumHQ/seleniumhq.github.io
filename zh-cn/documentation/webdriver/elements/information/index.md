@@ -21,8 +21,9 @@ URL: https://www.selenium.dev/zh-cn/documentation/webdriver/elements/information
 **Java**
 
 ```java
+// isDisplayed
+// Get boolean value for is element display
 boolean isEmailVisible = driver.findElement(By.name("email_input")).isDisplayed();
-assertTrue(isEmailVisible);
 ```
 
 **Python**
@@ -75,8 +76,9 @@ val flag = driver.findElement(By.name("email_input")).isDisplayed()
 **Java**
 
 ```java
+// isEnabled
+// returns true if element is enabled
 boolean isEnabledButton = driver.findElement(By.name("button_input")).isEnabled();
-assertTrue(isEnabledButton);
 ```
 
 **Python**
@@ -125,8 +127,9 @@ val attr = driver.findElement(By.name("button_input")).isEnabled()
 **Java**
 
 ```java
+// isSelected
+// returns true if element is checked
 boolean isSelectedCheck = driver.findElement(By.name("checkbox_input")).isSelected();
-assertTrue(isSelectedCheck);
 ```
 
 **Python**
@@ -173,8 +176,9 @@ val attr =  driver.findElement(By.name("checkbox_input")).isSelected()
 **Java**
 
 ```java
+// TagName
+// returns TagName of the element
 String tagNameInp = driver.findElement(By.name("email_input")).getTagName();
-assertEquals("input", tagNameInp);
 ```
 
 **Python**

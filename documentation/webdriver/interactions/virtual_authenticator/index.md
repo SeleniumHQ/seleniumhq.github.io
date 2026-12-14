@@ -140,7 +140,7 @@ Removes the previously added virtual authenticator.
 **Java**
 
 ```java
-
+((HasVirtualAuthenticator) driver).removeVirtualAuthenticator(authenticator);
 ```
 
 **CSharp**
@@ -254,9 +254,9 @@ Creates a resident (stateless) credential with the given required credential [pa
 **Java**
 
 ```java
-
 byte[] credentialId = {1, 2, 3, 4};
 Credential nonResidentCredential = Credential.createNonResidentCredential(
+  credentialId, "localhost", ec256PrivateKey, /*signCount=*/0);
 ```
 
 **CSharp**
@@ -373,20 +373,7 @@ Returns the list of credentials owned by the authenticator.
 **Java**
 
 ```java
-public void testGetCredential() {
-  VirtualAuthenticatorOptions options = new VirtualAuthenticatorOptions()
-    .setProtocol(VirtualAuthenticatorOptions.Protocol.CTAP2)
-    .setHasResidentKey(true)
-    .setHasUserVerification(true)
-    .setIsUserVerified(true);
-  VirtualAuthenticator authenticator = ((HasVirtualAuthenticator) driver).addVirtualAuthenticator(options);
-
-  byte[] credentialId = {1, 2, 3, 4};
-  byte[] userHandle = {1};
-  Credential residentCredential = Credential.createResidentCredential(
-    credentialId, "localhost", rsaPrivateKey, userHandle, /*signCount=*/0);
-
-  authenticator.addCredential(residentCredential);
+List<Credential> credentialList = authenticator.getCredentials();
 ```
 
 **CSharp**
@@ -454,15 +441,7 @@ Removes a credential from the authenticator based on the passed credential id.
 **Java**
 
 ```java
-public void testRemoveCredential() {
-  VirtualAuthenticator authenticator =
-    ((HasVirtualAuthenticator) driver).addVirtualAuthenticator(new VirtualAuthenticatorOptions());
-
-  byte[] credentialId = {1, 2, 3, 4};
-  Credential credential = Credential.createNonResidentCredential(
-    credentialId, "localhost", rsaPrivateKey, 0);
-
-  authenticator.addCredential(credential);
+authenticator.removeCredential(credentialId);
 ```
 
 **CSharp**
@@ -505,15 +484,7 @@ Removes all the credentials from the authenticator.
 **Java**
 
 ```java
-public void testRemoveAllCredentials() {
-  VirtualAuthenticator authenticator =
-    ((HasVirtualAuthenticator) driver).addVirtualAuthenticator(new VirtualAuthenticatorOptions());
-
-  byte[] credentialId = {1, 2, 3, 4};
-  Credential residentCredential = Credential.createNonResidentCredential(
-    credentialId, "localhost", rsaPrivateKey, /*signCount=*/0);
-
-  authenticator.addCredential(residentCredential);
+authenticator.removeAllCredentials();
 ```
 
 **CSharp**
@@ -567,8 +538,8 @@ Sets whether the authenticator will simulate success or fail on user verificatio
 **Java**
 
 ```java
-public void testSetUserVerified() {
-  VirtualAuthenticatorOptions options = new VirtualAuthenticatorOptions()
+VirtualAuthenticatorOptions options = new VirtualAuthenticatorOptions()
+  .setIsUserVerified(true);
 ```
 
 **CSharp**

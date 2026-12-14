@@ -84,8 +84,8 @@ select = Selenium::WebDriver::Support::Select.new(select_element)
 **JavaScript**
 
 ```javascript
-
-it('Select an option', async function () {
+const selectElement = await driver.findElement(By.name('selectomatic'))
+const select = new Select(selectElement)
 ```
 
 **Kotlin**
@@ -130,7 +130,7 @@ option_list = select.options
 **JavaScript**
 
 ```javascript
-
+const optionList = await select.getOptions()
 ```
 
 **Kotlin**
@@ -172,7 +172,7 @@ selected_option_list = select.selected_options
 **JavaScript**
 
 ```javascript
-}
+const selectedOptionList = await select.getAllSelectedOptions()
 ```
 
 **Kotlin**
@@ -218,7 +218,7 @@ select.select_by(:text, 'Four')
 **JavaScript**
 
 ```javascript
-const countElement = await driver.findElement(By.css("option[value='still learning how to count, apparently']"))
+await select.selectByVisibleText('Four')
 ```
 
 **Kotlin**
@@ -258,7 +258,7 @@ select.select_by(:value, 'two')
 **JavaScript**
 
 ```javascript
-assert.equal(true, await fourElement.isSelected())
+await select.selectByValue('two')
 ```
 
 **Kotlin**
@@ -298,7 +298,7 @@ select.select_by(:index, 3)
 **JavaScript**
 
 ```javascript
-assert.equal(true, await twoElement.isSelected())
+await select.selectByIndex(3)
 ```
 
 **Kotlin**
@@ -352,10 +352,12 @@ expect {
 **JavaScript**
 
 ```javascript
-const select = await new Select(selectElement)
-
 await assert.rejects(async () => {
   await select.selectByValue("disabled")
+}, {
+  name: 'UnsupportedOperationError',
+  message: 'You may not select a disabled option'
+})
 ```
 
 **Kotlin**
@@ -398,7 +400,7 @@ select.deselect_by(:value, 'eggs')
 **JavaScript**
 
 ```javascript
-assert.equal(true, await gravyElement.isSelected())
+await select.deselectByValue('eggs')
 ```
 
 **Kotlin**

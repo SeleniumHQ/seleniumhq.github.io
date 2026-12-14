@@ -14,13 +14,13 @@ Listen to the `console.log` events and register callbacks to process the event.
 _Requires [Selenium v4.8](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.8.0) or later._
 
 ```java
+CompletableFuture<ConsoleLogEntry> future = new CompletableFuture<>();
+logInspector.onConsoleEntry(future::complete);
 
 driver.get("https://www.selenium.dev/selenium/web/bidi/logEntryAdded.html");
 driver.findElement(By.id("consoleLog")).click();
 
 ConsoleLogEntry logEntry = future.get(5, TimeUnit.SECONDS);
-
-Assertions.assertEquals("Hello, world!", logEntry.getText());
 ```
 
 **Python**
@@ -132,12 +132,12 @@ Listen to all JS logs at all levels and register callbacks to process the log.
 _Requires [Selenium v4.8](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.8.0) or later._
 
 ```java
+logInspector.onJavaScriptLog(future::complete);
+
 driver.get("https://www.selenium.dev/selenium/web/bidi/logEntryAdded.html");
 driver.findElement(By.id("jsException")).click();
 
 JavascriptLogEntry logEntry = future.get(5, TimeUnit.SECONDS);
-
-Assertions.assertEquals("Error: Not working", logEntry.getText());
 ```
 
 **Python**

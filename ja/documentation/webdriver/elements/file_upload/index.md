@@ -43,8 +43,8 @@ driver.find_element(id: 'file-submit').click
 **JavaScript**
 
 ```javascript
-await driver.get('https://the-internet.herokuapp.com/upload');
-// Upload snapshot
+await driver.findElement(By.id("file-upload")).sendKeys(image);
+await driver.findElement(By.id("file-submit")).submit();
 ```
 
 **Kotlin**

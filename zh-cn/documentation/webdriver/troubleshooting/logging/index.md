@@ -21,7 +21,7 @@ Java 日志通常是按类创建的.
 获取根logger:
 
 ```java
-public void logging() throws IOException {
+Logger logger = Logger.getLogger("");
 ```
 
 Java日志并不简单直接,
@@ -141,7 +141,7 @@ logging.basicConfig(level=logging.WARN)
 To change the level of the logger:
 
 ```csharp
-{
+Log.SetLevel(LogEventLevel.Trace);
 ```
 
 **Ruby**
@@ -359,8 +359,8 @@ Logs debugging details at level: `FINER` and `FINEST`
 要将输出定向到文件, 您需要添加一个处理程序:
 
 ```java
-
-Path output = artifactsDir().resolve("selenium.xml");
+Handler handler = new FileHandler(output.toString());
+  logger.addHandler(handler);
 ```
 
 **Python**
@@ -378,7 +378,7 @@ logger.addHandler(handler)
 By default all logs are sent to `System.Console.Error` output. To direct output somewhere else, you need to add a handler with a `FileLogHandler`:
 
 ```csharp
-
+Log.Handlers.Add(new FileLogHandler(filePath));
 ```
 
 **Ruby**
@@ -415,7 +415,8 @@ Java 日志记录是按类级别管理的,
 而是在每个类的基础上设置要使用的级别:
 
 ```java
-logger.addHandler(handler);
+Logger.getLogger(RemoteWebDriver.class.getName()).setLevel(Level.FINEST);
+Logger.getLogger(SeleniumManager.class.getName()).setLevel(Level.SEVERE);
 ```
 
 **Python**
@@ -433,8 +434,8 @@ logging.getLogger('selenium.webdriver.common').setLevel(logging.DEBUG)
 .NET logging is managed on a per class level, set the level you want to use on a per-class basis:
 
 ```csharp
-
 Log.SetLevel(typeof(RemoteWebDriver), LogEventLevel.Debug);
+Log.SetLevel(typeof(SeleniumManager), LogEventLevel.Info);
 ```
 
 **Ruby**

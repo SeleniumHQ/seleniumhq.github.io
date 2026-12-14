@@ -20,7 +20,7 @@ work with all loggers. To filter out specific classes, see [Filtering](/document
 Get the root logger:
 
 ```java
-public void logging() throws IOException {
+Logger logger = Logger.getLogger("");
 ```
 
 Java Logging is not exactly straightforward, and if you are just looking for an easy way
@@ -141,7 +141,7 @@ logging.basicConfig(level=logging.WARN)
 To change the level of the logger:
 
 ```csharp
-{
+Log.SetLevel(LogEventLevel.Trace);
 ```
 
 **Ruby**
@@ -357,8 +357,8 @@ Logs can be displayed in the console or stored in a file. Different languages ha
 By default all logs are sent to `System.err`. To direct output to a file, you need to add a handler:
 
 ```java
-
-Path output = artifactsDir().resolve("selenium.xml");
+Handler handler = new FileHandler(output.toString());
+  logger.addHandler(handler);
 ```
 
 **Python**
@@ -376,7 +376,7 @@ logger.addHandler(handler)
 By default all logs are sent to `System.Console.Error` output. To direct output somewhere else, you need to add a handler with a `FileLogHandler`:
 
 ```csharp
-
+Log.Handlers.Add(new FileLogHandler(filePath));
 ```
 
 **Ruby**
@@ -415,7 +415,8 @@ instead of using the root logger (`Logger.getLogger("")`), set the level you wan
 basis:
 
 ```java
-logger.addHandler(handler);
+Logger.getLogger(RemoteWebDriver.class.getName()).setLevel(Level.FINEST);
+Logger.getLogger(SeleniumManager.class.getName()).setLevel(Level.SEVERE);
 ```
 
 **Python**
@@ -433,8 +434,8 @@ logging.getLogger('selenium.webdriver.common').setLevel(logging.DEBUG)
 .NET logging is managed on a per class level, set the level you want to use on a per-class basis:
 
 ```csharp
-
 Log.SetLevel(typeof(RemoteWebDriver), LogEventLevel.Debug);
+Log.SetLevel(typeof(SeleniumManager), LogEventLevel.Info);
 ```
 
 **Ruby**

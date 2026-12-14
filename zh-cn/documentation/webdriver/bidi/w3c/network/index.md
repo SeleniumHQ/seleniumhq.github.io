@@ -22,9 +22,9 @@ This section contains the APIs related to network commands.
 _Requires [Selenium v4.18](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.18.0) or later._
 
 ```java
-String intercept =
-        network.addIntercept(new AddInterceptParameters(InterceptPhase.BEFORE_REQUEST_SENT));
-Assertions.assertNotNull(intercept);
+try (Network network = new Network(driver)) {
+    String intercept =
+            network.addIntercept(new AddInterceptParameters(InterceptPhase.BEFORE_REQUEST_SENT));
 ```
 
 **Python**
@@ -32,7 +32,6 @@ Assertions.assertNotNull(intercept);
 _Requires [Selenium v4.32](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.32.0) or later._
 
 ```python
-@pytest.mark.driver_type("bidi")
 def test_add_intercept(driver):
     # _add_intercept is currently the available Python API for BiDi network intercepts.
     # This will be updated when a public API is stabilized.
@@ -50,7 +49,7 @@ _No example for this language yet ([add one](https://www.selenium.dev/zh-cn/docu
 _Requires [Selenium v4.18](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.18.0) or later._
 
 ```javascript
-assert.notEqual(intercept, null)
+const intercept = await network.addIntercept(new AddInterceptParameters(InterceptPhase.BEFORE_REQUEST_SENT))
 ```
 
 **Kotlin**
@@ -64,11 +63,11 @@ _No example for this language yet ([add one](https://www.selenium.dev/zh-cn/docu
 _Requires [Selenium v4.18](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.18.0) or later._
 
 ```java
-                network.addIntercept(new AddInterceptParameters(InterceptPhase.BEFORE_REQUEST_SENT));
-        Assertions.assertNotNull(intercept);
-        network.removeIntercept(intercept);
-    }
-}
+try (Network network = new Network(driver)) {
+    String intercept =
+            network.addIntercept(new AddInterceptParameters(InterceptPhase.BEFORE_REQUEST_SENT));
+    Assertions.assertNotNull(intercept);
+    network.removeIntercept(intercept);
 ```
 
 **Python**
@@ -76,7 +75,6 @@ _Requires [Selenium v4.18](https://github.com/SeleniumHQ/selenium/releases/tag/s
 _Requires [Selenium v4.32](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.32.0) or later._
 
 ```python
-@pytest.mark.driver_type("bidi")
 def test_remove_intercept(driver):
     # _add_intercept/_remove_intercept are currently the available Python APIs.
     # These will be updated when a public API is stabilized.
@@ -94,8 +92,8 @@ _No example for this language yet ([add one](https://www.selenium.dev/zh-cn/docu
 _Requires [Selenium v4.18](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.18.0) or later._
 
 ```javascript
+const network = await Network(driver)
 const intercept = await network.addIntercept(new AddInterceptParameters(InterceptPhase.BEFORE_REQUEST_SENT))
-assert.notEqual(intercept, null)
 ```
 
 **Kotlin**
@@ -109,14 +107,14 @@ _No example for this language yet ([add one](https://www.selenium.dev/zh-cn/docu
 _Requires [Selenium v4.18](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.18.0) or later._
 
 ```java
-        responseDetails ->
-                network.continueWithAuth(
-                        responseDetails.getRequest().getRequestId(),
-                        new UsernameAndPassword("admin", "admin")));
-driver.get("https://the-internet.herokuapp.com/basic_auth");
-String successMessage = "Congratulations! You must have the proper credentials.";
-WebElement elementMessage = driver.findElement(By.tagName("p"));
-Assertions.assertEquals(successMessage, elementMessage.getText());
+try (Network network = new Network(driver)) {
+    network.addIntercept(new AddInterceptParameters(InterceptPhase.AUTH_REQUIRED));
+    network.onAuthRequired(
+            responseDetails ->
+                    network.continueWithAuth(
+                            responseDetails.getRequest().getRequestId(),
+                            new UsernameAndPassword("admin", "admin")));
+    driver.get("https://the-internet.herokuapp.com/basic_auth");
 ```
 
 **Python**
@@ -145,11 +143,11 @@ _No example for this language yet ([add one](https://www.selenium.dev/zh-cn/docu
 _Requires [Selenium v4.18](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.18.0) or later._
 
 ```javascript
+await network.addIntercept(new AddInterceptParameters(InterceptPhase.AUTH_REQUIRED))
 
 await network.authRequired(async (event) => {
   await network.continueWithAuth(event.request.request, 'admin','admin')
 })
-await driver.get('https://the-internet.herokuapp.com/basic_auth')
 ```
 
 **Kotlin**
@@ -163,13 +161,13 @@ _No example for this language yet ([add one](https://www.selenium.dev/zh-cn/docu
 _Requires [Selenium v4.18](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.18.0) or later._
 
 ```java
+try (Network network = new Network(driver)) {
+    network.addIntercept(new AddInterceptParameters(InterceptPhase.AUTH_REQUIRED));
+    network.onAuthRequired(
+            responseDetails ->
                     // Does not handle the alert
                     network.continueWithAuthNoCredentials(responseDetails.getRequest().getRequestId()));
     driver.get("https://the-internet.herokuapp.com/basic_auth");
-    Alert alert = wait.until(ExpectedConditions.alertIsPresent());
-    alert.dismiss();
-    Assertions.assertTrue(driver.getPageSource().contains("Not authorized"));
-}
 ```
 
 **Python**
@@ -205,6 +203,7 @@ _No example for this language yet ([add one](https://www.selenium.dev/zh-cn/docu
 _Requires [Selenium v4.18](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.18.0) or later._
 
 ```javascript
+await network.addIntercept(new AddInterceptParameters(InterceptPhase.AUTH_REQUIRED))
 
 await network.authRequired(async (event) => {
   await network.continueWithAuthNoCredentials(event.request.request)
@@ -222,13 +221,13 @@ _No example for this language yet ([add one](https://www.selenium.dev/zh-cn/docu
 _Requires [Selenium v4.18](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.18.0) or later._
 
 ```java
-                        network.cancelAuth(responseDetails.getRequest().getRequestId()));
-        driver.get("https://the-internet.herokuapp.com/basic_auth");
-        Assertions.assertTrue(driver.getPageSource().contains("Not authorized"));
-    }
-}
-
-@Test
+try (Network network = new Network(driver)) {
+    network.addIntercept(new AddInterceptParameters(InterceptPhase.AUTH_REQUIRED));
+    network.onAuthRequired(
+            responseDetails ->
+                    // Does not handle the alert
+                    network.cancelAuth(responseDetails.getRequest().getRequestId()));
+    driver.get("https://the-internet.herokuapp.com/basic_auth");
 ```
 
 **Python**
@@ -259,6 +258,7 @@ _No example for this language yet ([add one](https://www.selenium.dev/zh-cn/docu
 _Requires [Selenium v4.18](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.18.0) or later._
 
 ```javascript
+await network.addIntercept(new AddInterceptParameters(InterceptPhase.AUTH_REQUIRED))
 
 await network.authRequired(async (event) => {
   await network.cancelAuth(event.request.request)
@@ -276,9 +276,11 @@ _No example for this language yet ([add one](https://www.selenium.dev/zh-cn/docu
 _Requires [Selenium v4.18](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.18.0) or later._
 
 ```java
-            }
-    }
-}
+try (Network network = new Network(driver)) {
+    network.addIntercept(new AddInterceptParameters(InterceptPhase.BEFORE_REQUEST_SENT));
+    network.onBeforeRequestSent(
+            responseDetails -> network.failRequest(responseDetails.getRequest().getRequestId()));
+    driver.manage().timeouts().pageLoadTimeout(Duration.of(5, ChronoUnit.SECONDS));
 ```
 
 **Python**

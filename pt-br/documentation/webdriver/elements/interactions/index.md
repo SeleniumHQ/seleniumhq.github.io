@@ -176,9 +176,9 @@ with a`content-editable` attribute. If these conditions are not met,
 **Java**
 
 ```java
+// Clear Element
 // Clear field to empty it from any previous data
 emailInput.clear();
-data = emailInput.getAttribute("value");
 ```
 
 **Python**

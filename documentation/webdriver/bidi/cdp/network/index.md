@@ -326,10 +326,10 @@ await domains.Network.SetCookie(cookieCommandSettings);
 **Ruby**
 
 ```ruby
+driver.devtools.network.set_cookie(name: 'cheese',
+                                   value: 'gouda',
                                    domain: 'www.selenium.dev',
                                    secure: true)
-
-driver.get('https://www.selenium.dev')
 ```
 
 **JavaScript**
@@ -371,13 +371,13 @@ await domains.Browser.SetDownloadBehavior(new SetDownloadBehaviorCommandSettings
 **Ruby**
 
 ```ruby
+driver.devtools.browser.set_download_behavior(behavior: 'allow',
+                                              download_path: '',
                                               events_enabled: true)
 
 driver.devtools.browser.on(:download_progress) do |progress|
   @completed = progress['state'] == 'completed'
 end
-
-driver.find_element(id: 'file-2').click
 ```
 
 **JavaScript**

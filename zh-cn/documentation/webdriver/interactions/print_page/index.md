@@ -348,21 +348,21 @@ _Not available in this language._
 **PrintsPage()**
 
 ```java
-    PrintsPage printer = (PrintsPage) driver;
-    PrintOptions printOptions = new PrintOptions();
-    Pdf printedPage = printer.print(printOptions);
-    Assertions.assertNotNull(printedPage);
-}
+driver.get("https://www.selenium.dev/");
+PrintsPage printer = (PrintsPage) driver;
+PrintOptions printOptions = new PrintOptions();
+Pdf printedPage = printer.print(printOptions);
+Assertions.assertNotNull(printedPage);
 ```
 
 **BrowsingContext()**
 
 ```java
-    driver.get("https://www.selenium.dev/selenium/web/formPage.html");
-    PrintOptions printOptions = new PrintOptions();
-    String printPage = browsingContext.print(printOptions);
-    Assertions.assertTrue(printPage.length() > 0);
-}
+BrowsingContext browsingContext = new BrowsingContext(driver, driver.getWindowHandle());
+driver.get("https://www.selenium.dev/selenium/web/formPage.html");
+PrintOptions printOptions = new PrintOptions();
+String printPage = browsingContext.print(printOptions);
+Assertions.assertTrue(printPage.length() > 0);
 ```
 
 **CSharp**

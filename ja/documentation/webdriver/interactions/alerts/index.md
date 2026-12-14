@@ -18,12 +18,12 @@ WebDriverはポップアップからテキストを取得し、これらのア�
 **Java**
 
 ```java
+driver.findElement(By.id("alert")).click();
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
-
-public class AlertsTest extends BaseTest {
-
-    @BeforeEach
+wait.until(ExpectedConditions.alertIsPresent());
+Alert alert = driver.switchTo().alert();
+Assertions.assertEquals("cheese", alert.getText());
+alert.accept();
 ```
 
 **Python**
@@ -101,13 +101,13 @@ alert.accept()
 **Java**
 
 ```java
-    Assertions.assertEquals("Slow", alert.getText());
+driver.findElement(By.id("confirm")).click();
 
-    alert.accept();
+wait.until(ExpectedConditions.alertIsPresent());
+Alert alert = driver.switchTo().alert();
+Assertions.assertEquals("Are you sure?", alert.getText());
 
-}
-
-@Test
+alert.accept();
 ```
 
 **Python**
@@ -194,11 +194,16 @@ alert.dismiss()
 **Java**
 
 ```java
+driver.findElement(By.id("prompt")).click();
+
 //Wait for the alert to be displayed and store it in a variable
 wait.until(ExpectedConditions.alertIsPresent());
 
 Alert alert = driver.switchTo().alert();
 Assertions.assertEquals("Enter something", alert.getText());
+
+alert.sendKeys("Selenium");
+alert.accept();
 ```
 
 **Python**

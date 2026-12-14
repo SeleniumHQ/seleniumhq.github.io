@@ -271,7 +271,7 @@ pytest
 **CSharp**
 
 ```markdown
-
+dotnet test
 ```
 
 **Ruby**
