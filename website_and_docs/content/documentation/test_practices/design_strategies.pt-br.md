@@ -36,7 +36,7 @@ but the approach used is simple enough to be implemented in any language.
 ### Simple Usage
 
 As an example of a UI that we'd like to model, take a look at 
-the [new issue](https://github.com/SeleniumHQ/selenium/issues/new?assignees=&labels=I-defect%2Cneeds-triaging&projects=&template=bug-report.yml&title=%5B%F0%9F%90%9B+Bug%5D%3A+) page. From 
+the [new issue](https://www.selenium.dev/test-pages/loadable-component/issues/new.html) page. From 
 the point of view of a test author, this offers the service of being able to 
 file a new issue. A basic Page Object -- we'll call this
 simple version `EditIssueBasic`, before turning it into the `EditIssue` LoadableComponent below -- would look like:
@@ -46,7 +46,7 @@ simple version `EditIssueBasic`, before turning it into the `EditIssue` Loadable
 {{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L6-L52" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L14-L76" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L16-L78" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 {{< badge-code >}}
@@ -69,7 +69,7 @@ In order to turn this into a LoadableComponent, all we need to do is to set that
 {{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L55-L70" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L162" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L164" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 {{< badge-code >}}
@@ -95,7 +95,7 @@ By extending this base class, we need to implement two new methods:
 {{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L75-L82" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L188-L201" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L190-L203" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 {{< badge-code >}}
@@ -126,7 +126,7 @@ With a little rework, our PageObject looks like:
 {{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L70-L126" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L162-L247" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L164-L257" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 {{< badge-code >}}
@@ -152,6 +152,9 @@ EditIssue page = new EditIssue(driver).get();
 ```
 
 This call will cause the driver to navigate to the page if that's necessary.
+The new issue page only opens after signing in, so the browser needs to be signed in
+already for this call to work. The next section shows how to make signing in part of
+loading the page.
 
 ### Nested Components
 
@@ -178,7 +181,7 @@ ProjectPage.java:
 {{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L141-L150" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L98-L119" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L100-L121" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 {{< badge-code >}}
@@ -201,7 +204,7 @@ and SecuredPage.java:
 {{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L153-L178" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L121-L160" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L123-L162" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 {{< badge-code >}}
@@ -224,7 +227,7 @@ The "load" method in EditIssue now looks like:
 {{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L75-L79" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L188-L195" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L190-L197" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 {{< badge-code >}}
@@ -247,7 +250,7 @@ This shows that the components are all "nested" within each other. A call to `ge
 {{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L200-L218" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L277-L299" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L287-L315" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 {{< badge-code >}}
@@ -280,7 +283,7 @@ A "bot" is an action-oriented abstraction over the raw Selenium APIs. This means
 {{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L181-L197" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L249-L275" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L259-L285" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 {{< badge-code >}}

@@ -1,15 +1,17 @@
 package dev.selenium.design_strategies;
 
 import org.junit.jupiter.api.Assertions;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
+import java.time.Duration;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
+import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.LoadableComponent;
+import org.openqa.selenium.support.ui.WebDriverWait;
 
 class EditIssueBasic {
 
@@ -85,7 +87,7 @@ class IssueList extends LoadableComponent<IssueList> {
 
   @Override
   protected void load() {
-    driver.get("https://github.com/SeleniumHQ/selenium/issues");
+    driver.get("https://www.selenium.dev/test-pages/loadable-component/issues.html");
   }
 
   @Override
@@ -107,14 +109,14 @@ class ProjectPage extends LoadableComponent<ProjectPage> {
 
   @Override
   protected void load() {
-    driver.get("http://" + projectName + ".googlecode.com/");
+    driver.get("https://www.selenium.dev/test-pages/loadable-component/project.html");
   }
 
   @Override
   protected void isLoaded() throws Error {
-    String url = driver.getCurrentUrl();
+    String title = driver.getTitle();
 
-    Assertions.assertTrue(url.contains(projectName));
+    Assertions.assertTrue(title.contains(projectName), "Not on the project page: " + title);
   }
 }
 
@@ -139,7 +141,7 @@ class SecuredPage extends LoadableComponent<SecuredPage> {
     String originalUrl = driver.getCurrentUrl();
 
     // Sign in
-    driver.get("https://www.google.com/accounts/ServiceLogin?service=code");
+    driver.get("https://www.selenium.dev/test-pages/loadable-component/login.html");
     driver.findElement(By.name("Email")).sendKeys(username);
     WebElement passwordField = driver.findElement(By.name("Passwd"));
     passwordField.sendKeys(password);
@@ -191,13 +193,21 @@ class EditIssue extends LoadableComponent<EditIssue> {
       parent.get();
     }
 
-    driver.get("https://github.com/SeleniumHQ/selenium/issues/new?assignees=&labels=I-defect%2Cneeds-triaging&projects=&template=bug-report.yml&title=%5B%F0%9F%90%9B+Bug%5D%3A+");
+    driver.get("https://www.selenium.dev/test-pages/loadable-component/issues/new.html");
   }
 
   @Override
   protected void isLoaded() throws Error {
     String url = driver.getCurrentUrl();
     Assertions.assertTrue(url.contains("/issues/new"), "Not on the issue entry page: " + url);
+  }
+
+  public void setTitle(String title) {
+    clearAndType(issue_title, title);
+  }
+
+  public void setBody(String body) {
+    clearAndType(this.body, body);
   }
 
   public void setHowToReproduce(String howToReproduce) {
@@ -277,14 +287,15 @@ class ActionBot {
 class NestedComponentsExampleTest {
 
   @Test
-  @Disabled("Illustrative only: exercises live GitHub sign-in and issue-creation pages")
   void demonstrateNestedLoadableComponents() {
     WebDriver driver = new ChromeDriver();
     try {
-      ProjectPage project = new ProjectPage(driver, "selenium");
+      ProjectPage project = new ProjectPage(driver, "Selenium");
       SecuredPage securedPage = new SecuredPage(driver, project, "example", "not-a-real-password");
 
       EditIssue editIssue = new EditIssue(driver, securedPage).get();
+      editIssue.setTitle("Title");
+      editIssue.setBody("Body");
       editIssue.setHowToReproduce("How to Reproduce");
       editIssue.setLogOutput("Log Output");
       editIssue.setOperatingSystem("Operating System");
@@ -292,6 +303,11 @@ class NestedComponentsExampleTest {
       editIssue.setBrowserVersion("Browser Version");
       editIssue.setDriverVersion("Driver Version");
       editIssue.setUsingGrid("I Am Using Grid");
+      IssueList issueList = editIssue.submit();
+
+      new WebDriverWait(driver, Duration.ofSeconds(5)).until(ExpectedConditions.urlContains("issues.html"));
+      issueList.get();
+      Assertions.assertEquals("Title", driver.findElement(By.className("issue")).getText());
     } finally {
       driver.quit();
     }
