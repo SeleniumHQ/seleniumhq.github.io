@@ -146,6 +146,9 @@ EditIssue page = new EditIssue(driver).get();
 ```
 
 This call will cause the driver to navigate to the page if that's necessary.
+The new issue page only opens after signing in, so the browser needs to be signed in
+already for this call to work. The next section shows how to make signing in part of
+loading the page.
 
 ### Nested Components
 
