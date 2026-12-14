@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>New issue</title>
+  <script src="../session.js"></script>
+  <script>requireSignIn();</script>
+</head>
+<body>
+  <header id="session"></header>
+  <h1>New issue</h1>
+  <form id="new-issue-form" action="../issues.html" method="get">
+    <p><label>Title <input type="text" id="issue_title" name="issue_title" required></label></p>
+    <p><label>Description <textarea id="issue_body" name="issue_body"></textarea></label></p>
+    <p><label>How to reproduce <textarea id="issue_form_repro-command" name="repro-command"></textarea></label></p>
+    <p><label>Log output <textarea id="issue_form_logs" name="logs"></textarea></label></p>
+    <p><label>Operating system <input type="text" id="issue_form_operating-system" name="operating-system"></label></p>
+    <p><label>Selenium version <input type="text" id="issue_form_selenium-version" name="selenium-version"></label></p>
+    <p><label>Browser versions <input type="text" id="issue_form_browser-versions" name="browser-versions"></label></p>
+    <p><label>Browser driver versions <input type="text" id="issue_form_browser-driver-versions" name="browser-driver-versions"></label></p>
+    <p><label>Selenium Grid version <input type="text" id="issue_form_selenium-grid-version" name="selenium-grid-version"></label></p>
+    <button type="submit">Submit new issue</button>
+  </form>
+</body>
+</html>

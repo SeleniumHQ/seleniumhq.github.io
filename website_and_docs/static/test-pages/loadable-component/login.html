@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Sign in</title>
+  <script src="session.js"></script>
+</head>
+<body>
+  <header id="session"></header>
+  <h1>Sign in</h1>
+  <p>Any username and password work.</p>
+  <form id="login-form">
+    <label>Username <input type="text" name="Email" required></label>
+    <label>Password <input type="password" name="Passwd" required></label>
+    <button type="submit">Sign in</button>
+  </form>
+  <script>
+    document.getElementById("login-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const form = e.target;
+      if (!form.Email.value || !form.Passwd.value) {
+        return;
+      }
+      signIn(form.Email.value);
+      const target = new URLSearchParams(location.search).get("return");
+      // Only return to pages on this site.
+      const url = target ? new URL(target, location.href) : null;
+      location.href = url && url.origin === location.origin ? url.href : "project.html";
+    });
+  </script>
+</body>
+</html>
