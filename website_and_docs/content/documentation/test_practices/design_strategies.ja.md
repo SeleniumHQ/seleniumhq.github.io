@@ -36,7 +36,7 @@ LoadableComponentは、PageObjectsの作成の負担を軽減することを目�
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L6-L52" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L16-L78" >}}
@@ -59,7 +59,7 @@ LoadableComponentは、PageObjectsの作成の負担を軽減することを目�
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L55-L70" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L164" >}}
@@ -84,7 +84,7 @@ LoadableComponentは、PageObjectsの作成の負担を軽減することを目�
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L75-L82" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L190-L203" >}}
@@ -112,7 +112,7 @@ LoadableComponentは、PageObjectsの作成の負担を軽減することを目�
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L70-L126" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L164-L257" >}}
@@ -167,7 +167,7 @@ ProjectPage.java:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L141-L150" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L100-L121" >}}
@@ -190,7 +190,7 @@ and SecuredPage.java:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L153-L178" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L123-L162" >}}
@@ -213,7 +213,7 @@ EditIssueの "load" メソッドは次のようになります。
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L75-L79" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L190-L197" >}}
@@ -238,7 +238,7 @@ EditIssueで `get()` を呼び出すと、そのすべての依存関係も読�
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L200-L218" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L287-L315" >}}
@@ -272,7 +272,7 @@ PageObjectsは、テストでの重複を減らすための便利な方法です
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L181-L197" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L259-L285" >}}

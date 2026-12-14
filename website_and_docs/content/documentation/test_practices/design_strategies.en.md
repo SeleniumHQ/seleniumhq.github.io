@@ -40,7 +40,7 @@ simple version `EditIssueBasic`, before turning it into the `EditIssue` Loadable
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L6-L52" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L16-L78" >}}
@@ -63,7 +63,7 @@ In order to turn this into a LoadableComponent, all we need to do is to set that
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L55-L70" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L164" >}}
@@ -89,7 +89,7 @@ By extending this base class, we need to implement two new methods:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L75-L82" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L190-L203" >}}
@@ -118,7 +118,7 @@ With a little rework, our PageObject looks like:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L70-L126" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L164-L257" >}}
@@ -172,7 +172,7 @@ ProjectPage.java:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L141-L150" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L100-L121" >}}
@@ -195,7 +195,7 @@ and SecuredPage.java:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L153-L178" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L123-L162" >}}
@@ -218,7 +218,7 @@ The "load" method in EditIssue now looks like:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L75-L79" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L190-L197" >}}
@@ -243,7 +243,7 @@ load too. The example usage:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L200-L218" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L287-L315" >}}
@@ -280,7 +280,7 @@ for your app, it's easy to change them. As an example:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L181-L197" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L259-L285" >}}
