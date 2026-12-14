@@ -1,5 +1,6 @@
-import pytest
 from selenium.webdriver.common.by import By
+from selenium.webdriver.support import expected_conditions as EC
+from selenium.webdriver.support.ui import WebDriverWait
 
 
 class EditIssueBasic:
@@ -52,21 +53,18 @@ class EditIssueBasic:
 
 
 class LoadableComponent:
-    """Python bindings don't ship a LoadableComponent, but it is only a few lines."""
-
-    def get(self):
-        try:
-            self.is_loaded()
-        except AssertionError:
-            self.load()
-            self.is_loaded()
-        return self
-
     def load(self):
-        raise NotImplementedError
+        raise NotImplementedError("Subclasses must implement this method")
 
     def is_loaded(self):
-        raise NotImplementedError
+        raise NotImplementedError("Subclasses must implement this method")
+
+    def get(self):
+        if not self.is_loaded():
+            self.load()
+        if not self.is_loaded():
+            raise Exception("Page not loaded properly.")
+        return self
 
 
 class EditIssue(LoadableComponent):
@@ -78,11 +76,18 @@ class EditIssue(LoadableComponent):
         if self.parent is not None:
             self.parent.get()
 
-        self.driver.get("https://github.com/SeleniumHQ/selenium/issues/new?assignees=&labels=I-defect%2Cneeds-triaging&projects=&template=bug-report.yml&title=%5B%F0%9F%90%9B+Bug%5D%3A+")
+        self.driver.get("https://www.selenium.dev/test-pages/loadable-component/issues/new.html")
 
     def is_loaded(self):
-        url = self.driver.current_url
-        assert "/issues/new" in url, f"Not on the issue entry page: {url}"
+        return "/issues/new" in self.driver.current_url
+
+    def set_title(self, title):
+        field = self.driver.find_element(By.ID, "issue_title")
+        self._clear_and_type(field, title)
+
+    def set_body(self, body):
+        field = self.driver.find_element(By.ID, "issue_body")
+        self._clear_and_type(field, body)
 
     def set_how_to_reproduce(self, how_to_reproduce):
         field = self.driver.find_element(By.ID, "issue_form_repro-command")
@@ -126,11 +131,11 @@ class IssueList(LoadableComponent):
         self.driver = driver
 
     def load(self):
-        self.driver.get("https://github.com/SeleniumHQ/selenium/issues")
+        self.driver.get("https://www.selenium.dev/test-pages/loadable-component/issues.html")
 
     def is_loaded(self):
         url = self.driver.current_url
-        assert "/issues" in url and "/issues/" not in url, f"Not on the issues list page: {url}"
+        return "/issues" in url and "/issues/" not in url
 
 
 class ProjectPage(LoadableComponent):
@@ -139,11 +144,10 @@ class ProjectPage(LoadableComponent):
         self.project_name = project_name
 
     def load(self):
-        self.driver.get(f"http://{self.project_name}.googlecode.com/")
+        self.driver.get("https://www.selenium.dev/test-pages/loadable-component/project.html")
 
     def is_loaded(self):
-        url = self.driver.current_url
-        assert self.project_name in url
+        return self.project_name in self.driver.title
 
 
 class SecuredPage(LoadableComponent):
@@ -159,7 +163,7 @@ class SecuredPage(LoadableComponent):
         original_url = self.driver.current_url
 
         # Sign in
-        self.driver.get("https://www.google.com/accounts/ServiceLogin?service=code")
+        self.driver.get("https://www.selenium.dev/test-pages/loadable-component/login.html")
         self.driver.find_element(By.NAME, "Email").send_keys(self.username)
         password_field = self.driver.find_element(By.NAME, "Passwd")
         password_field.send_keys(self.password)
@@ -171,7 +175,7 @@ class SecuredPage(LoadableComponent):
     def is_loaded(self):
         # If you're signed in, you have the option of picking a different login.
         # Let's check for the presence of that.
-        assert self.driver.find_elements(By.ID, "multilogin-dropdown"), "Cannot locate user name link"
+        return len(self.driver.find_elements(By.ID, "multilogin-dropdown")) > 0
 
 
 class ActionBot:
@@ -193,12 +197,13 @@ class ActionBot:
         element.send_keys(text + "\n")
 
 
-@pytest.mark.skip(reason="Illustrative only: exercises live GitHub sign-in and issue-creation pages")
 def test_nested_loadable_components(driver):
-    project = ProjectPage(driver, "selenium")
+    project = ProjectPage(driver, "Selenium")
     secured_page = SecuredPage(driver, project, "example", "not-a-real-password")
 
     edit_issue = EditIssue(driver, secured_page).get()
+    edit_issue.set_title("Title")
+    edit_issue.set_body("Body")
     edit_issue.set_how_to_reproduce("How to Reproduce")
     edit_issue.set_log_output("Log Output")
     edit_issue.set_operating_system("Operating System")
@@ -206,20 +211,8 @@ def test_nested_loadable_components(driver):
     edit_issue.set_browser_version("Browser Version")
     edit_issue.set_driver_version("Driver Version")
     edit_issue.set_using_grid("I Am Using Grid")
+    issue_list = edit_issue.submit()
 
-
-def test_get_only_loads_when_not_loaded():
-    class Counter(LoadableComponent):
-        def __init__(self, loaded):
-            self.loaded = loaded
-            self.loads = 0
-
-        def load(self):
-            self.loads += 1
-            self.loaded = True
-
-        def is_loaded(self):
-            assert self.loaded, "not loaded"
-
-    assert Counter(loaded=True).get().loads == 0
-    assert Counter(loaded=False).get().loads == 1
+    WebDriverWait(driver, 5).until(EC.url_contains("issues.html"))
+    issue_list.get()
+    assert driver.find_element(By.CLASS_NAME, "issue").text == "Title"

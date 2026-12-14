@@ -36,7 +36,7 @@ LoadableComponentは、PageObjectsの作成の負担を軽減することを目�
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L5-L51" >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L6-L52" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L14-L76" >}}
@@ -59,7 +59,7 @@ LoadableComponentは、PageObjectsの作成の負担を軽減することを目�
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L54-L72" >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L55-L70" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L162" >}}
@@ -84,7 +84,7 @@ LoadableComponentは、PageObjectsの作成の負担を軽減することを目�
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L77-L85" >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L75-L82" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L188-L201" >}}
@@ -112,7 +112,7 @@ LoadableComponentは、PageObjectsの作成の負担を軽減することを目�
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L72-L121" >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L70-L126" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L162-L247" >}}
@@ -164,7 +164,7 @@ ProjectPage.java:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L136-L146" >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L141-L150" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L98-L119" >}}
@@ -187,7 +187,7 @@ and SecuredPage.java:
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L149-L174" >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L153-L178" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L121-L160" >}}
@@ -210,7 +210,7 @@ EditIssueの "load" メソッドは次のようになります。
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L77-L81" >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L75-L79" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L188-L195" >}}
@@ -235,7 +235,7 @@ EditIssueで `get()` を呼び出すと、そのすべての依存関係も読�
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L196-L208" >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L200-L218" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L277-L299" >}}
@@ -269,7 +269,7 @@ PageObjectsは、テストでの重複を減らすための便利な方法です
 
 {{< tabpane text=true >}}
 {{< tab header="Python" >}}
-{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L177-L193" >}}
+{{< gh-codeblock path="/examples/python/tests/design_strategy/test_loadable_component.py#L181-L197" >}}
 {{< /tab >}}
 {{< tab header="Java" >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/design_strategies/BestPractices.java#L249-L275" >}}
