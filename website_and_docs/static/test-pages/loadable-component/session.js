@@ -47,3 +47,9 @@ function renderSessionHeader() {
 }
 
 document.addEventListener("DOMContentLoaded", renderSessionHeader);
+// Pages restored from the back/forward cache show the current session.
+window.addEventListener("pageshow", (e) => {
+  if (e.persisted) {
+    renderSessionHeader();
+  }
+});
