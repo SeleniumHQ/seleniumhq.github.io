@@ -17,6 +17,22 @@ line-by-line history of each binding lives in its changelog on GitHub:
 Releases older than those listed here are covered by their
 [blog posts](/categories/releases/).
 
+## Selenium 4.55
+
+Released 10 December 2026.
+[Announcement](/blog/2026/selenium-4-55-released/) ·
+[GitHub release](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.55.0) ·
+Changelogs: [Java][java-changelog], [Python][python-changelog],
+[.NET][dotnet-changelog], [Ruby][ruby-changelog], [JavaScript][javascript-changelog]
+
+- Java throws typed exceptions for BiDi errors, and JavaScript throws `WebDriverError`.
+- Java and JavaScript reject BiDi map entries that are not a `[key, value]` pair.
+- Java adds BiDi web extension support.
+- Ruby tracks the browsing context tree, handles network authentication, and makes HTTP
+  commands thread safe.
+- Python adds local BiDi event listeners to the low-level modules.
+- Grid no longer sets `activeDeadlineSeconds` on Kubernetes Jobs.
+
 ## Selenium 4.54
 
 Released 23 November 2026.

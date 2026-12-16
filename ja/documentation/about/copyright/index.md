@@ -47,7 +47,7 @@ URL: https://www.selenium.dev/ja/documentation/about/copyright/
 
 | ソフトウェア | バージョン | ライセンス |
 | -------- | ------- | ------- |
-| [Hugo](//gohugo.io/) | v0.172.2 | [Apache 2.0](//gohugo.io/about/license/) |
+| [Hugo](//gohugo.io/) | v0.172.3 | [Apache 2.0](//gohugo.io/about/license/) |
 | [Docsy](//github.com/docsy/docsy/) | --- | [Apache 2.0](//github.com/docsy/docsy/blob/main/LICENSE) |
 
 ## ライセンス
