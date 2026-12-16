@@ -159,11 +159,14 @@ the [release notes](https://github.com/SeleniumHQ/selenium/releases/tag/selenium
     <div class="row justify-content-center">
 {{< gh-user "https://api.github.com/users/alaahong" >}}
 {{< gh-user "https://api.github.com/users/AutomatedTester" >}}
+{{< gh-user "https://api.github.com/users/bonigarcia" "review" >}}
 {{< gh-user "https://api.github.com/users/cgoldberg" >}}
 {{< gh-user "https://api.github.com/users/Delta456" >}}
 {{< gh-user "https://api.github.com/users/diemol" >}}
 {{< gh-user "https://api.github.com/users/iampopovich" >}}
+{{< gh-user "https://api.github.com/users/navin772" "review" >}}
 {{< gh-user "https://api.github.com/users/pujagani" >}}
+{{< gh-user "https://api.github.com/users/rpallavisharma" "review" >}}
 {{< gh-user "https://api.github.com/users/titusfortner" >}}
 {{< gh-user "https://api.github.com/users/VietND96" >}}
     </div>
