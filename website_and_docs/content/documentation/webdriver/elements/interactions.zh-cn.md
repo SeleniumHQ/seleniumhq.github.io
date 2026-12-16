@@ -130,7 +130,7 @@ Selenium将返回一个 [元素点击中断](https://w3c.github.io/webdriver/#df
 
 {{< tabpane langEqualsHeader=true >}}
 {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/InteractionTest.java#L38-L40" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/InteractionTest.java#L37-L39" >}}
 {{< /tab >}}
   {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/elements/test_interaction.py#L34" >}}

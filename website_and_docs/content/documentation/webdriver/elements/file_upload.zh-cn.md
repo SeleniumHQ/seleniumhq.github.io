@@ -25,7 +25,7 @@ send keys 方法发送将要上传文件的完整路径。
 {{< gh-codeblock path="/examples/ruby/spec/elements/file_upload_spec.rb#L12-L14" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" >}}
-{{< gh-codeblock path="/examples/javascript/test/elements/fileUpload.spec.js#L24-L25">}}
+{{< gh-codeblock path="/examples/javascript/test/elements/fileUpload.spec.js#L26-L27">}}
 {{< /tab >}}
 {{< tab header="Kotlin" >}}
 {{< badge-examples >}}

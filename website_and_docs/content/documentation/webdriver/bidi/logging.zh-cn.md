@@ -32,7 +32,7 @@ aliases: [
 {{< badge-implementation >}}
 {{< /tab >}}
 {{< tab header="Ruby" >}}
-{{< gh-codeblock path="/examples/ruby/spec/bidi/logging_spec.rb#L11" >}}
+{{< gh-codeblock path="/examples/ruby/spec/bidi/logging_spec.rb#L13" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" >}}
 {{< badge-implementation >}}
@@ -57,7 +57,7 @@ aliases: [
 {{< badge-implementation >}}
 {{< /tab >}}
 {{< tab header="Ruby" >}}
-{{< gh-codeblock path="/examples/ruby/spec/bidi/logging_spec.rb#L22-L23" >}}
+{{< gh-codeblock path="/examples/ruby/spec/bidi/logging_spec.rb#L24-L25" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" >}}
 {{< badge-implementation >}}
@@ -84,7 +84,7 @@ aliases: [
 {{< badge-implementation >}}
 {{< /tab >}}
 {{< tab header="Ruby" >}}
-{{< gh-codeblock path="/examples/ruby/spec/bidi/logging_spec.rb#L33" >}}
+{{< gh-codeblock path="/examples/ruby/spec/bidi/logging_spec.rb#L35" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" >}}
 {{< badge-implementation >}}
@@ -109,7 +109,7 @@ aliases: [
 {{< badge-implementation >}}
 {{< /tab >}}
 {{< tab header="Ruby" >}}
-{{< gh-codeblock path="/examples/ruby/spec/bidi/logging_spec.rb#L44-L45" >}}
+{{< gh-codeblock path="/examples/ruby/spec/bidi/logging_spec.rb#L46-L47" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" >}}
 {{< badge-implementation >}}

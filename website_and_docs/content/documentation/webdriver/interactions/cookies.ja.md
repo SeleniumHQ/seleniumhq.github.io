@@ -24,7 +24,7 @@ Cookieの追加では、一連の定義済みのシリアル化可能なJSONオ�
 
 {{< tabpane langEqualsHeader=true >}}
  {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/CookiesTest.java#L30-L32" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/CookiesTest.java#L42-L44" >}}
   {{< /tab >}}
 {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_cookies.py#L5-L9" >}}
@@ -36,7 +36,7 @@ Cookieの追加では、一連の定義済みのシリアル化可能なJSONオ�
 {{< gh-codeblock path="/examples/ruby/spec/interactions/cookies_spec.rb#L9-L11" >}}
   {{< /tab >}}
   {{< tab header="JavaScript" text=true >}}
-{{< gh-codeblock path="/examples/javascript/test/interactions/cookies.spec.js#L18">}}
+{{< gh-codeblock path="/examples/javascript/test/interactions/cookies.spec.js#L21">}}
   {{< /tab >}}
 {{< tab header="Kotlin" >}}
 import org.openqa.selenium.Cookie
@@ -62,7 +62,7 @@ fun main() {
 
 {{< tabpane langEqualsHeader=true >}}
    {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/CookiesTest.java#L38-L42" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/CookiesTest.java#L49-L53" >}}
   {{< /tab >}}
  {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_cookies.py#L13-L20" >}}
@@ -74,7 +74,7 @@ fun main() {
 {{< gh-codeblock path="/examples/ruby/spec/interactions/cookies_spec.rb#L17-L21" >}}
   {{< /tab >}}
   {{< tab header="JavaScript" text=true >}}
-{{< gh-codeblock path="/examples/javascript/test/interactions/cookies.spec.js#L35-L38">}}
+{{< gh-codeblock path="/examples/javascript/test/interactions/cookies.spec.js#L38-L41">}}
   {{< /tab >}}
   {{< tab header="Kotlin" >}}
 import org.openqa.selenium.Cookie
@@ -103,7 +103,7 @@ fun main() {
 
 {{< tabpane langEqualsHeader=true >}}
         {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/CookiesTest.java#L52-L66" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/CookiesTest.java#L60-L74" >}}
   {{< /tab >}}
  {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_cookies.py#L24-L32" >}}
@@ -115,7 +115,7 @@ fun main() {
 {{< gh-codeblock path="/examples/ruby/spec/interactions/cookies_spec.rb#L26-L31" >}}
   {{< /tab >}}
   {{< tab header="JavaScript" text=true >}}
-{{< gh-codeblock path="/examples/javascript/test/interactions/cookies.spec.js#L49-L51">}}
+{{< gh-codeblock path="/examples/javascript/test/interactions/cookies.spec.js#L52-L54">}}
   {{< /tab >}}
   {{< tab header="Kotlin" >}}
 import org.openqa.selenium.Cookie
@@ -145,7 +145,7 @@ fun main() {
 
 {{< tabpane langEqualsHeader=true >}}
           {{< tab header="Java" text=true >}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/CookiesTest.java#L74-L77" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/CookiesTest.java#L80-L83" >}}
   {{< /tab >}}
  {{< tab header="Python" text=true >}}
 {{< gh-codeblock path="/examples/python/tests/interactions/test_cookies.py#L35-L43" >}}
@@ -157,7 +157,7 @@ fun main() {
 {{< gh-codeblock path="/examples/ruby/spec/interactions/cookies_spec.rb#L40-L43" >}}
   {{< /tab >}}
   {{< tab header="JavaScript" text=true >}}
-{{< gh-codeblock path="/examples/javascript/test/interactions/cookies.spec.js#L61-L62">}}
+{{< gh-codeblock path="/examples/javascript/test/interactions/cookies.spec.js#L64-L65">}}
   {{< /tab >}}
   {{< tab header="Kotlin" >}}
 import org.openqa.selenium.Cookie
@@ -202,7 +202,7 @@ fun main() {
 {{< gh-codeblock path="/examples/ruby/spec/interactions/cookies_spec.rb#L49-L54" >}}
   {{< /tab >}}
   {{< tab header="JavaScript" text=true >}}
-{{< gh-codeblock path="/examples/javascript/test/interactions/cookies.spec.js#L77-L78">}}
+{{< gh-codeblock path="/examples/javascript/test/interactions/cookies.spec.js#L80-L81">}}
   {{< /tab >}}
   {{< tab header="Kotlin" >}}
 import org.openqa.selenium.Cookie
@@ -297,7 +297,7 @@ ensure
 end
   {{< /tab >}}
   {{< tab header="JavaScript" text=true >}}
-{{< gh-codeblock path="/examples/javascript/test/interactions/cookies.spec.js#L24-L26">}}
+{{< gh-codeblock path="/examples/javascript/test/interactions/cookies.spec.js#L27-L29">}}
   {{< /tab >}}
   {{< tab header="Kotlin" >}}
 import org.openqa.selenium.Cookie
