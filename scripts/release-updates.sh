@@ -100,19 +100,26 @@ else
 fi
 echo
 
-# Only reviewers on the project structure page (committers and TLC) are credited.
-TEAM_ROSTER=$(grep -oE 'api.github.com/users/[A-Za-z0-9_.-]+' website_and_docs/content/project/structure/_index.html | sed 's#api.github.com/users/##')
+# Only reviewers in the Technical Leadership Committee or a "... Committers" section of the
+# project structure page are credited.
+TEAM_ROSTER=$(awk '/<h3/ {keep = /Technical Leadership Committee|Committers/}
+    keep && match($0, /api\.github\.com\/users\/[A-Za-z0-9_.-]+/) {print substr($0, RSTART + 21, RLENGTH - 21)}' \
+    website_and_docs/content/project/structure/_index.html)
+if [ -z "$TEAM_ROSTER" ]; then
+    echo "Could not read the committers and TLC from the project structure page" >&2
+    exit 1
+fi
 
 # Prints the team members who reviewed PRs merged in a repo between two dates, without the
-# PR's own author.
+# PR's own author. latestReviews has one review per reviewer, so 100 covers every reviewer.
 team_reviewers() {
     gh api graphql --paginate -f q="repo:seleniumhq/$1 is:pr is:merged merged:$2..$3" -f query='
       query($q: String!, $endCursor: String) {
         search(query: $q, type: ISSUE, first: 50, after: $endCursor) {
           pageInfo { hasNextPage endCursor }
-          nodes { ... on PullRequest { author { login } reviews(first: 100) { nodes { author { login } } } } }
+          nodes { ... on PullRequest { author { login } latestReviews(first: 100) { nodes { author { login } } } } }
         }
-      }' --jq '.data.search.nodes[] | .author.login as $a | .reviews.nodes[].author.login | select(. != null and . != $a)' \
+      }' --jq '.data.search.nodes[] | .author.login as $a | .latestReviews.nodes[].author.login | select(. != null and . != $a)' \
     | { grep -ixF -f <(echo "$TEAM_ROSTER") || true; }
 }
 
