@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Sign in</title>
+  <script src="session.js"></script>
+</head>
+<body>
+  <header id="session"></header>
+  <h1>Sign in</h1>
+  <p>Any username and password work. Use dummy values, they are not checked.</p>
+  <p id="login-error" hidden></p>
+  <!-- POST keeps the password out of the URL if this script does not run. -->
+  <form id="login-form" method="post">
+    <label>Username <input type="text" name="Email" maxlength="100" required></label>
+    <label>Password <input type="password" name="Passwd" required></label>
+    <button type="submit">Sign in</button>
+  </form>
+  <script>
+    // Only return to pages on this site, and fall back to the project page.
+    function returnUrl() {
+      const target = new URLSearchParams(location.search).get("return");
+      try {
+        const url = new URL(target, location.href);
+        if (target && url.origin === location.origin) {
+          return url.href;
+        }
+      } catch (e) {
+        // Malformed return value, use the fallback.
+      }
+      return "project.html";
+    }
+
+    document.getElementById("login-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const form = e.target;
+      if (!form.Email.value || !form.Passwd.value) {
+        return;
+      }
+      signIn(form.Email.value);
+      if (signedInUser() !== form.Email.value) {
+        const error = document.getElementById("login-error");
+        error.textContent = "Could not sign in. Allow cookies for this site and try again.";
+        error.hidden = false;
+        return;
+      }
+      location.href = returnUrl();
+    });
+  </script>
+</body>
+</html>

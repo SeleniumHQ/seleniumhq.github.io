@@ -81,6 +81,6 @@ it does not get executed with the perform method.
 {{< gh-codeblock path="/examples/javascript/test/actionsApi/actionsTest.spec.js#L42" >}}
 {{< /tab >}}
 {{< tab header="Kotlin" >}}
-{{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/actions_api/ActionsTest.kt#L47" >}}
+{{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/actions_api/ActionsTest.kt#L46" >}}
 {{< /tab >}}
 {{< /tabpane >}}
