@@ -396,6 +396,18 @@ url = "/documentation"
 weight = 30
 
 [[menus.main]]
+identifier = "Guides"
+name = "Guides"
+url = "/documentation/guides"
+weight = 31
+
+[[menus.main]]
+identifier = "AI Agents"
+name = "AI agents"
+url = "/documentation/ai_agents"
+weight = 32
+
+[[menus.main]]
 identifier = "Support"
 name = "Support"
 url = "/support"
