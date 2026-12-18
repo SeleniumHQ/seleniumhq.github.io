@@ -50,10 +50,10 @@ GEM
       lint_roller (~> 1.1)
       rubocop (~> 1.92)
     ruby-progressbar (1.13.0)
-    rubyzip (3.7.0)
-    selenium-devtools (0.158.0)
+    rubyzip (3.7.1)
+    selenium-devtools (0.159.0)
       selenium-webdriver (~> 4.2)
-    selenium-webdriver (4.54.0)
+    selenium-webdriver (4.55.0)
       base64 (~> 0.2)
       logger (~> 1.4)
       rubyzip (>= 1.2.2, < 4.0)
@@ -77,8 +77,8 @@ DEPENDENCIES
   rspec (~> 3.0)
   rubocop (~> 1.35)
   rubocop-rspec (~> 3.0)
-  selenium-devtools (= 0.158.0)
-  selenium-webdriver (= 4.54.0)
+  selenium-devtools (= 0.159.0)
+  selenium-webdriver (= 4.55.0)
 
 BUNDLED WITH
   4.0.23

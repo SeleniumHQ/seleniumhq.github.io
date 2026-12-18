@@ -60,12 +60,12 @@ echo "New blog post: $NEW_BLOG (date: $NEW_BLOG_DATE)"
 echo
 
 to_gh_user() {
-    LC_ALL=C sort -u | sed 's#.*#{{< gh-user "https://api.github.com/users/&" >}}#'
+    { grep . || true; } | LC_ALL=C sort -u | sed 's#.*#{{< gh-user "https://api.github.com/users/&" >}}#'
 }
 
-print_contributors() {
+commit_authors() {
     gh api --paginate --method GET "/repos/seleniumhq/$1/commits" -f since="$SINCE_COMMIT_DATE" -f until="$UNTIL_COMMIT_DATE" -f per_page=100 \
-    --jq '.[].author.login // empty' | to_gh_user
+    --jq '.[].author.login // empty'
 }
 
 # Docker Selenium publishes its own release for each Selenium version, tagged 4.N.x-YYYYMMDD,
@@ -75,36 +75,67 @@ DOCKER_TAGS=$(gh api --paginate repos/seleniumhq/docker-selenium/releases --jq '
 OLD_DOCKER_TAG=$(echo "$DOCKER_TAGS" | grep -E "^4\.$OLD_VERSION\." | tail -1 || true)
 NEW_DOCKER_TAG=$(echo "$DOCKER_TAGS" | grep -E "^4\.$NEW_VERSION\." | head -1 || true)
 
-print_docker_contributors() {
+docker_authors() {
     if [ -n "$OLD_DOCKER_TAG" ] && [ -n "$NEW_DOCKER_TAG" ]; then
         gh api --paginate "repos/seleniumhq/docker-selenium/compare/$OLD_DOCKER_TAG...$NEW_DOCKER_TAG?per_page=100" \
-        --jq '.commits[].author.login // empty' | to_gh_user
+        --jq '.commits[].author.login // empty'
     else
-        print_contributors docker-selenium
+        commit_authors docker-selenium
     fi
+}
+
+commit_date() {
+    gh api "repos/seleniumhq/$1/commits/$2" --jq '.commit.committer.date'
 }
 
 if [ -n "$OLD_DOCKER_TAG" ] && [ -n "$NEW_DOCKER_TAG" ]; then
     echo "Docker Selenium release: $NEW_DOCKER_TAG (previous: $OLD_DOCKER_TAG)"
+    DOCKER_SINCE=$(commit_date docker-selenium "$OLD_DOCKER_TAG")
+    DOCKER_UNTIL=$(commit_date docker-selenium "$NEW_DOCKER_TAG")
 else
     echo "WARNING: no Docker Selenium release found for 4.$NEW_VERSION (or 4.$OLD_VERSION) yet." >&2
     echo "WARNING: Docker contributors below use the Selenium tag dates instead." >&2
+    DOCKER_SINCE=$SINCE_COMMIT_DATE
+    DOCKER_UNTIL=$UNTIL_COMMIT_DATE
 fi
 echo
+
+# Only reviewers in the Technical Leadership Committee or a "... Committers" section of the
+# project structure page are credited.
+TEAM_ROSTER=$(awk '/<h3/ {keep = /Technical Leadership Committee|Committers/}
+    keep && match($0, /api\.github\.com\/users\/[A-Za-z0-9_.-]+/) {print substr($0, RSTART + 21, RLENGTH - 21)}' \
+    website_and_docs/content/project/structure/_index.html)
+if [ -z "$TEAM_ROSTER" ]; then
+    echo "Could not read the committers and TLC from the project structure page" >&2
+    exit 1
+fi
+
+# Prints the team members who reviewed PRs merged in a repo between two dates, without the
+# PR's own author. latestReviews has one review per reviewer, so 100 covers every reviewer.
+team_reviewers() {
+    gh api graphql --paginate -f q="repo:seleniumhq/$1 is:pr is:merged merged:$2..$3" -f query='
+      query($q: String!, $endCursor: String) {
+        search(query: $q, type: ISSUE, first: 50, after: $endCursor) {
+          pageInfo { hasNextPage endCursor }
+          nodes { ... on PullRequest { author { login } latestReviews(first: 100) { nodes { author { login } } } } }
+        }
+      }' --jq '.data.search.nodes[] | .author.login as $a | .latestReviews.nodes[].author.login | select(. != null and . != $a)' \
+    | { grep -ixF -f <(echo "$TEAM_ROSTER") || true; }
+}
 
 CONTRIBUTORS=$(mktemp)
 trap 'rm -f "$CONTRIBUTORS"' EXIT
 {
 echo "Selenium Contributors"
-print_contributors selenium
+{ commit_authors selenium; team_reviewers selenium "$SINCE_COMMIT_DATE" "$UNTIL_COMMIT_DATE"; } | to_gh_user
 
 echo
 echo "Docs Contributors"
-print_contributors seleniumhq.github.io
+{ commit_authors seleniumhq.github.io; team_reviewers seleniumhq.github.io "$SINCE_COMMIT_DATE" "$UNTIL_COMMIT_DATE"; } | to_gh_user
 
 echo
 echo "Docker Contributors"
-print_docker_contributors
+{ docker_authors; team_reviewers docker-selenium "$DOCKER_SINCE" "$DOCKER_UNTIL"; } | to_gh_user
 } | tee "$CONTRIBUTORS"
 
 echo
