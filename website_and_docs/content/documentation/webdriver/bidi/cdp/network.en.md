@@ -152,7 +152,7 @@ Both requests and responses can be recorded or transformed.
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/BiDi/CDP/NetworkTest.cs#L139-L146" >}}
 {{% /tab %}}
 {{% tab header="Ruby" %}}
-{{< gh-codeblock path="/examples/ruby/spec/bidi/cdp/network_spec.rb#L68-L71" >}}
+{{< gh-codeblock path="/examples/ruby/spec/bidi/cdp/network_spec.rb#L66-L69" >}}
 {{% /tab %}}
 {{% tab header="JavaScript" %}}
 {{< badge-implementation >}}
@@ -176,7 +176,7 @@ Both requests and responses can be recorded or transformed.
 {{< gh-codeblock path="/examples/dotnet/SeleniumDocs/BiDi/CDP/NetworkTest.cs#L166-L171" >}}
 {{% /tab %}}
 {{% tab header="Ruby" %}}
-{{< gh-codeblock path="/examples/ruby/spec/bidi/cdp/network_spec.rb#L82-L88" >}}
+{{< gh-codeblock path="/examples/ruby/spec/bidi/cdp/network_spec.rb#L80-L86" >}}
 {{% /tab %}}
 {{% tab header="JavaScript" %}}
 {{< badge-implementation >}}

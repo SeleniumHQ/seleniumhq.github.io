@@ -237,7 +237,7 @@ Seleniumを使用して、それをうまく行うことは高度なトピック
 {{< gh-codeblock path="/examples/python/README.md#L58" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
-{{< gh-codeblock path="/examples/dotnet/README.md#L55" >}}
+{{< gh-codeblock path="/examples/dotnet/README.md#L68" >}}
 {{< /tab >}}
 {{< tab header="Ruby" >}}
 {{< gh-codeblock path="/examples/ruby/README.md#L36" >}}
