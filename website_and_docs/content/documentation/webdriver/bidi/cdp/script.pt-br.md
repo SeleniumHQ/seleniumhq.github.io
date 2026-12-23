@@ -48,7 +48,7 @@ methods will eventually be removed when WebDriver BiDi implemented.
 
 {{< tabpane text=true >}}
 {{% tab header="Java" %}}
-{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/bidi/cdp/NetworkTest.java#L44" >}}
+{{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/bidi/cdp/ScriptTest.java#L44" >}}
 {{% /tab %}}
 {{% tab header="Python" %}}
 {{< gh-codeblock path="/examples/python/tests/bidi/cdp/test_script.py#L10-L11" >}}

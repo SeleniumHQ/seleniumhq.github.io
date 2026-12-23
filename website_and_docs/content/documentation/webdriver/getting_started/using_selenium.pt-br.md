@@ -231,7 +231,7 @@ gradle clean test
 {{< gh-codeblock path="/examples/python/README.md#L44" >}}
 {{% /tab %}}
 {{< tab header="CSharp" >}}
-{{< gh-codeblock path="/examples/dotnet/README.md#L44" >}}
+{{< gh-codeblock path="/examples/dotnet/README.md#L57" >}}
 {{< /tab >}}
 {{% tab header="Ruby" %}}
 {{< gh-codeblock path="/examples/ruby/README.md#L26" >}}

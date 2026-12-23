@@ -37,6 +37,10 @@ This, for version 4.41 (previous = 4.40):
   release for 4.41 yet, the script prints a warning and falls back to the Selenium tag dates.
   In that case, tell the user and suggest waiting for the Docker release before finishing the
   post.
+- Adds reviewers to each of the three lists: people listed under "Technical Leadership
+  Committee" or a "... Committers" section of the structure page (see step 2) who reviewed
+  PRs merged in that repo in the same window. A PR's author reviewing their own PR does
+  not count, and other reviewers are left out.
 - Adds any of those contributors missing from `website_and_docs/data/github_users.yml` (via
   `scripts/github-users.sh`), so their `gh-user` cards show display names. Include that file
   in the release changes.
