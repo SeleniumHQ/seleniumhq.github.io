@@ -327,7 +327,7 @@ The easiest way to customize Waits in Java is to use the `FluentWait` class:
 {{< gh-codeblock path="/examples/ruby/spec/waits/waits_spec.rb#L54-L60" >}}
   {{< /tab >}}
   {{< tab header="JavaScript" >}}
-{{< badge-code >}}
+{{< gh-codeblock path="/examples/javascript/test/waits/waits.spec.js#L70-L88" >}}
   {{< /tab >}}
   {{< tab header="Kotlin" >}}
 {{< gh-codeblock path="/examples/kotlin/src/test/kotlin/dev/selenium/waits/WaitsTest.kt#L51-L60" >}}

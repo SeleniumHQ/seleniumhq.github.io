@@ -1,5 +1,5 @@
 
-const { By, Browser, until, Builder} = require('selenium-webdriver');
+const { By, Browser, until, Builder, error } = require('selenium-webdriver');
 const assert = require("node:assert");
 
 
@@ -65,5 +65,25 @@ describe('Waits', function () {
         await driver.wait(until.elementTextIs(message, "Received!"), 2000);
 
         assert.equal(await message.getText(), "Received!")
+    })
+
+    it('explicit with options', async function () {
+        await driver.get('https://www.selenium.dev/selenium/web/dynamic.html');
+        let revealed = await driver.findElement(By.id("revealed"));
+        await driver.findElement(By.id("reveal")).click();
+
+        await driver.wait(async function () {
+            try {
+                await revealed.sendKeys("Displayed");
+                return true;
+            } catch (e) {
+                if (e instanceof error.ElementNotInteractableError) {
+                    return false;
+                }
+                throw e;
+            }
+        }, 2000, "revealed input to become interactable", 300);
+
+        assert.equal(await revealed.getAttribute("value"), "Displayed")
     })
 });
