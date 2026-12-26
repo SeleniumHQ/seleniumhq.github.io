@@ -50,7 +50,7 @@ def test_remove_js_exception_handler(driver):
     driver.find_element(By.ID, "consoleLog").click()
     assert len(log_entries) == 0
 
-
+	
 @pytest.mark.driver_type("bidi")
 def test_listen_to_all_js_logs(driver):
     driver.get('https://www.selenium.dev/selenium/web/bidi/logEntryAdded.html')
@@ -65,4 +65,4 @@ def test_listen_to_all_js_logs(driver):
 
     texts = [entry.text for entry in log_entries]
     assert "Hello, world!" in texts
-    assert "Error: Not working" in texts	
+    assert "Error: Not working" in texts
