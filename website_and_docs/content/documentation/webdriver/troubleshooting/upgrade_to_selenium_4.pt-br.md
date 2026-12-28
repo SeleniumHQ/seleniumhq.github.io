@@ -220,7 +220,7 @@ Verifique as subseções abaixo para isntalar o Selenium 4 e atualizar as depend
 
 ### Java
 
-O processo de atualização do Selenium depende de  qual ferramenta de compilação está sendo usada. Vamos mostrar as mais comuns para Java, como  [Maven](https://maven.apache.org/) e [Gradle](https://gradle.org/). A versão minínma do Java ainda é 8.
+O processo de atualização do Selenium depende de  qual ferramenta de compilação está sendo usada. Vamos mostrar as mais comuns para Java, como  [Maven](https://maven.apache.org/) e [Gradle](https://gradle.org/). A versão mínima do Java ainda é 8.
 
 #### Maven
 

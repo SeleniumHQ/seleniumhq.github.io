@@ -156,7 +156,7 @@ In your project's `package.json`, adicionar requisito às `dependências`:
 {{< /tab >}}
 {{< /tabpane >}}
 
-### Configuarar e Desconfigurar
+### Configurar e Desconfigurar
 
 {{< tabpane text=true >}}
 {{% tab header="Java" %}}
