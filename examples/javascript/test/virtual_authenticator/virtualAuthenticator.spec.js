@@ -209,7 +209,7 @@ describe('Virtual authenticator', function() {
 
     await driver.addCredential(nonResidentCredential);
 
-    await driver.removeCredential(new Uint8Array([1, 2, 3, 4]));
+    await driver.removeCredential([1, 2, 3, 4]);
 
     let credentialList = await driver.getCredentials();
     assert.equal(0, credentialList.length);
