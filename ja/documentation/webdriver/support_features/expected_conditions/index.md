@@ -22,7 +22,11 @@ These methods can include conditions such as:
 **Java**
 
 [Expected Conditions Documentation](https://www.selenium.dev/selenium/docs/api/java/org/openqa/selenium/support/ui/ExpectedConditions.html)
-_No example for this language yet ([add one](https://www.selenium.dev/ja/documentation/about/contributing/code_examples/index.md#creating-examples))._
+
+```java
+WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(2));
+wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("revealed")));
+```
 
 **Python**
 
@@ -41,7 +45,9 @@ Ruby makes frequent use of blocks, procs and lambdas and does not need Expected 
 
 **JavaScript**
 
-_No example for this language yet ([add one](https://www.selenium.dev/ja/documentation/about/contributing/code_examples/index.md#creating-examples))._
+```javascript
+await driver.wait(until.elementIsVisible(revealed), 2000);
+```
 
 **Kotlin**
 

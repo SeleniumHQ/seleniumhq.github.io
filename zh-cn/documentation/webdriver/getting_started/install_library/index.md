@@ -90,7 +90,7 @@ dotnet add package Selenium.WebDriver
 在 `csproj` 文件里, 具体的依赖 `PackageReference`(包参数) 位于 `ItemGroup` (项目组)中:
 
 ```xml
-<PackageReference Include="Selenium.WebDriver" Version="4.54.0" />
+<PackageReference Include="Selenium.WebDriver" Version="4.55.0" />
 ```
 <h3 id="其他附加思虑事项">其他附加思虑事项</h3>
 

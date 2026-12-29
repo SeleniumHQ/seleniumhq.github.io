@@ -90,7 +90,7 @@ dotnet add package Selenium.WebDriver
 プロジェクトの `csproj`ファイルで、`ItemGroup` の `PackageReference`として依存関係を指定します。:
 
 ```xml
-<PackageReference Include="Selenium.WebDriver" Version="4.54.0" />
+<PackageReference Include="Selenium.WebDriver" Version="4.55.0" />
 ```
 <h3 id="その他の考慮事項">その他の考慮事項</h3>
 

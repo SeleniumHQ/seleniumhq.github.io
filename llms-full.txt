@@ -8739,6 +8739,7 @@ for each language.
 
 **Java**
 [Expected Conditions Documentation](https://www.selenium.dev/selenium/docs/api/java/org/openqa/selenium/support/ui/ExpectedConditions.html)
+Example (lines L21-L22): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/support/ExpectedConditionsTest.java
 
 **Python**
 Example (lines L14-L15): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/support/test_expected_conditions.py
@@ -8750,6 +8751,7 @@ Example (lines L14-L15): https://github.com/SeleniumHQ/seleniumhq.github.io/blob
 Ruby makes frequent use of blocks, procs and lambdas and does not need Expected Conditions classes
 
 **JavaScript**
+Example (lines L20): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/javascript/test/support/expectedConditions.spec.js
 
 **Kotlin**
 
@@ -8764,8 +8766,12 @@ URL: https://www.selenium.dev/documentation/webdriver/support_features/listeners
 These allow you to execute custom actions in every time specific Selenium commands are sent
 
 **Java**
+Example (lines L16-L29): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/support/ListenersTest.java
+Example (lines L33-L37): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/java/src/test/java/dev/selenium/support/ListenersTest.java
 
 **Python**
+Example (lines L5-L13): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/support/test_listener.py
+Example (lines L17-L21): https://github.com/SeleniumHQ/seleniumhq.github.io/blob/trunk/examples/python/tests/support/test_listener.py
 
 **CSharp**
 
@@ -18247,7 +18253,7 @@ to the use of the information contained herein.
 
 | Software | Version | License |
 | -------- | ------- | ------- |
-| [Hugo](//gohugo.io/) | v0.172.3 | [Apache 2.0](//gohugo.io/about/license/) |
+| [Hugo](//gohugo.io/) | v0.173.2 | [Apache 2.0](//gohugo.io/about/license/) |
 | [Docsy](//github.com/docsy/docsy/) | --- | [Apache 2.0](//github.com/docsy/docsy/blob/main/LICENSE) |
 
 ## License
@@ -18960,7 +18966,7 @@ and check out your copy locally.
 We use [Hugo](https://gohugo.io/) and the [Docsy theme](https://www.docsy.dev/)
 to build and render the site. You will need the “extended” 
 Sass/SCSS version of the Hugo binary to work on this site. We recommend
-to use Hugo 0.172.3 .
+to use Hugo 0.173.2 .
 
 Please follow the [Install Hugo](https://www.docsy.dev/docs/getting-started/#install-hugo) 
 instructions from Docsy.

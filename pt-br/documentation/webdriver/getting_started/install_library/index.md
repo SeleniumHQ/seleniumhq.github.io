@@ -90,7 +90,7 @@ dotnet add package Selenium.WebDriver
 No arquivo `csproj` do seu projeto, especifique a dependência como `PackageReference` no `ItemGroup`:
 
 ```xml
-<PackageReference Include="Selenium.WebDriver" Version="4.54.0" />
+<PackageReference Include="Selenium.WebDriver" Version="4.55.0" />
 ```
 <h3 id="considerações-adicionais">Considerações adicionais</h3>
 
