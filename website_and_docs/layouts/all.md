@@ -15,7 +15,7 @@
 > {{ replace . "\n" "\n> " }}
 {{ end }}
 URL: {{ .Permalink }}
-{{- with (partialCached "td/root-page.html" site).OutputFormats.Get "LLMS" }}
+{{- with site.Home.OutputFormats.Get "LLMS" }}
 Site index: {{ .Permalink }}
 {{- end }}
 {{ with .RenderShortcodes | replaceRE `(?m)^[ \t]+$` "" | replaceRE `\n{3,}` "\n\n" | strings.TrimSpace | partial "markdown/doc-links.html" }}

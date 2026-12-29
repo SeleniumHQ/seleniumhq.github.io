@@ -204,6 +204,7 @@ Remove a credencial do autenticador baseado na id da credencial passado.
 {{< gh-codeblock path="/examples/python/tests/interactions/test_virtual_authenticator.py#L209" >}}
 {{< /tab >}}
 {{< tab header="JavaScript" >}}
+{{< gh-codeblock path="/examples/javascript/test/virtual_authenticator/virtualAuthenticator.spec.js#L202-L212" >}}
 {{< /tab >}}
 {{< tab header="Kotlin" >}}
 {{< badge-code >}}
