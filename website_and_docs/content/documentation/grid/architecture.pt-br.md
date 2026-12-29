@@ -96,7 +96,7 @@ em qualquer ordem, conceptualmente é esperado que a ordem de início seja:
    regista na Grid. Uma vez que o registo esteja concluído, a Grid estará 
    pronta a receber pedidos.
 
-Nesta tabela pode ser visualizada a dependencia ente os vários componentes.
+Nesta tabela pode ser visualizada a dependência entre os vários componentes.
 Um "✅" indica que a dependência é síncrona.
 
 

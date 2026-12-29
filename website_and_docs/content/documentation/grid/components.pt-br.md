@@ -71,7 +71,7 @@ Assim que existam capacidades pedidas capazes de serem servidas por um dos **Nod
 o **Distributor** tenta obter o slot disponível. Caso todos os slots estejam ocupados, o **Distributor**
 envia o pedido de volta para a queue. Se o pedido tiver timeout ao ser readicionado à queue, será rejeitado.
 
-Após um id de sessão ser criado, o **Distributor** envia a informação se sessão para **New Session Queue**,
+Após um id de sessão ser criado, o **Distributor** envia a informação de sessão para **New Session Queue**,
 que por sua vez irá enviar para o **Router** que finalmente entrega ao cliente.
 
 ## Node

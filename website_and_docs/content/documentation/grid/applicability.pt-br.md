@@ -23,7 +23,7 @@ A Grid consegue executar testes (em paralelo) contra multiplos e diferentes nave
 é capaz de executar contra várias instâncias do mesmo navegador. Como exemplo, vamos imaginar
 uma Grid com seis Nodes. A primeira máquina tem a versão mais recente do Firefox, a segunda tem
 a versão "mais recente -1", a terceira tem o Chrome mais recente e as restantes máquinas são Mac
-Mini, que permitem três testes em paralelo com a versão mais recente to Safari.
+Mini, que permitem três testes em paralelo com a versão mais recente do Safari.
 
 O tempo de execução pode ser expresso como uma fórmula simples:
 

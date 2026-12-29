@@ -9,7 +9,7 @@ aliases: [
 ]
 ---
 
-Ao invés dos drivers para Chromium e Firefox, o safaridriver faz parte to sistema Operativo.
+Ao invés dos drivers para Chromium e Firefox, o safaridriver faz parte do sistema Operativo.
 Para activar a automação no Safari, execute o seguinte comando no terminal:
 
 ```shell
