@@ -104,7 +104,7 @@ A estrutura do esquema de grade é a seguinte:
 
 ## Consultando GraphQL
 
-O melhor jeito de consultar GraphQL é utilizando requisições `curl`. GraphQL permite que você busque apenas os dados que você quer, nada mais, anda menos.
+O melhor jeito de consultar GraphQL é utilizando requisições `curl`. GraphQL permite que você busque apenas os dados que você quer, nada mais, nada menos.
 
 Alguns exemplos de buscas em GraphQL estão abaixo. Você pode montar as queries como quiser.
 

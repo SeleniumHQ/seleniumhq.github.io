@@ -156,7 +156,7 @@ e esteja à vontade para nos enviar um pull request com alterações a esta pág
 
 | Opção | Tipo | Valor/Exemplo | Descrição |
 |---|---|---|---|
-| `--healthcheck-interval` | int | `120` | Tempo em segundos em que se verifica o estado dos Nodes. Isto garante que o servidor consecontactar cada um dos Nodes com sucesso. |
+| `--healthcheck-interval` | int | `120` | Tempo em segundos em que se verifica o estado dos Nodes. Isto garante que o servidor consegue contactar cada um dos Nodes com sucesso. |
 | ``--distributor`` | uri | `http://localhost:5553` | Url do Distributor. |
 | `--distributor-host` | string | `localhost` | Host onde o Distributor está à escuta. |
 | `--distributor-implementation` | string | `org.openqa.selenium.grid.distributor.local.LocalDistributor` | Nome completo da class para uma implementação não padrão  do Distributor. |

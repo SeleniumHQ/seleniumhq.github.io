@@ -19,7 +19,7 @@ Os seguintes passos podem ser seguidos para isso:
     * `Node` é do tipo `org.openqa.selenium.grid.node.Node`
     * `Config` é do tipo `org.openqa.selenium.grid.config.Config`
 * Dentro deste método de fábrica, inclua a lógica para criar sua nova classe..
-* TPara incorporar esta nova lógica personalizada no hub, inicie o nó e passe o nome da classe totalmente qualificado da classe acima como argumento. `--node-implementation`
+* Para incorporar esta nova lógica personalizada no hub, inicie o nó e passe o nome da classe totalmente qualificado da classe acima como argumento. `--node-implementation`
 
 Vamos ver um exemplo de tudo isso:
 

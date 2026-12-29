@@ -6,7 +6,7 @@ description: >
   Pretende executar testes em paralelo em várias máquinas? Então a Grid é para si.
 ---
 
-Selenium Grid permite a execucão de scripts WebDriver em máquinas remotas, 
+Selenium Grid permite a execução de scripts WebDriver em máquinas remotas, 
 passando os comandos recebidos pelo cliente para a instância remotas do navegador.
 
 O objectivo da Grid é:
@@ -15,5 +15,5 @@ O objectivo da Grid é:
 * Permitir testes em versões diferentes de navegadores
 * Permitir testes em várias plataformas
 
-Está interessado? Enão siga lendo as próximas secções para entender como a Grid funciona
+Está interessado? Então siga lendo as próximas secções para entender como a Grid funciona
 e também como montar a sua.

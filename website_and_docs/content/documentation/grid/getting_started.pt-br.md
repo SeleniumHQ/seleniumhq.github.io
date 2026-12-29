@@ -189,7 +189,7 @@ Metadata pode ser adicionada como uma capacidade com o prefixo `se:`. Eis um peq
 
 ## Questionando a Selenium Grid
 
-Após iniciar a Gris, existem duas formas de saber o seu estado, através da Grid UI ou
+Após iniciar a Grid, existem duas formas de saber o seu estado, através da Grid UI ou
 por chamada API.
 
 A Grid UI pode ser acedida pelo seu navegador preferido em [http://localhost:4444](http://localhost:4444). 
@@ -256,7 +256,7 @@ tem 32 pequenos **Nodes** para isolar melhor os processos. Com isso, se um **Nod
 falhar, será de forma isolada. Docker é uma boa ferramenta para alcançar essa abordagem.
 
 Note que os valores 1CPU/1GB RAM por navegador são uma recomendação e podem não ser os mais indicados
-para o seu contexto. Recomenda-se que use estea valores como referência, mas meça o desempenho 
+para o seu contexto. Recomenda-se que use estes valores como referência, mas meça o desempenho 
 continuamente para ajudar a determinar os valores ideais para o seu ambiente.
 
 Os tamanhos da Grid são relativos à quantidade de sessões simultâneas suportadas e à quantidade de
