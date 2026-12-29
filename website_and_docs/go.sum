@@ -1,2 +1,4 @@
 github.com/docsy/docsy/theme v0.18.1 h1:EziwqSluJlVYtV84+l9hrdpIwkNopBxjJ8dhpidjcfo=
 github.com/docsy/docsy/theme v0.18.1/go.mod h1:9SfRupN4s/a/PKbXmDHXYo9L+CQI+sokXbXuOxUR91E=
+github.com/docsy/docsy/theme v0.19.0 h1:5plnK2aDiO27+tm82CpBRpknDmNq2UNCxN2wbc4NWrE=
+github.com/docsy/docsy/theme v0.19.0/go.mod h1:9SfRupN4s/a/PKbXmDHXYo9L+CQI+sokXbXuOxUR91E=
