@@ -76,7 +76,7 @@ class NetworkCommandsTest extends BaseTest {
             driver.get("https://the-internet.herokuapp.com/basic_auth");
             Alert alert = wait.until(ExpectedConditions.alertIsPresent());
             alert.dismiss();
-            Assertions.assertTrue(driver.getPageSource().contains("Not authorized"));
+            Assertions.assertTrue(wait.until(ExpectedConditions.textToBePresentInElementLocated(By.tagName("body"), "Not authorized")));
         }
     }
 
