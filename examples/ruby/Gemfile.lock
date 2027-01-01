@@ -16,7 +16,7 @@ GEM
     racc (1.8.1)
     rainbow (3.1.1)
     rake (13.4.2)
-    regexp_parser (2.13.4)
+    regexp_parser (2.14.2)
     rspec (3.13.2)
       rspec-core (~> 3.13.0)
       rspec-expectations (~> 3.13.0)
@@ -46,7 +46,7 @@ GEM
       parser (>= 3.3.7.2)
       prism (>= 1.7)
       racc
-    rubocop-rspec (3.11.0)
+    rubocop-rspec (3.12.0)
       lint_roller (~> 1.1)
       rubocop (~> 1.92)
     ruby-progressbar (1.13.0)
