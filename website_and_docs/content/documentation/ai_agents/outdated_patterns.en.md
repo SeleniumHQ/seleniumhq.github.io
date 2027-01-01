@@ -176,7 +176,7 @@ Current form, with a stable locator:
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/LocatorTest.java#L48" >}}
 {{< /tab >}}
 {{< tab header="Python" >}}
-{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L28" >}}
+{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L29" >}}
 {{< /tab >}}
 {{< /tabpane >}}
 
@@ -232,7 +232,7 @@ Current form:
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/elements/LocatorTest.java#L48" >}}
 {{< /tab >}}
 {{< tab header="Python" >}}
-{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L28" >}}
+{{< gh-codeblock path="/examples/python/tests/elements/test_locators.py#L29" >}}
 {{< /tab >}}
 {{< /tabpane >}}
 
