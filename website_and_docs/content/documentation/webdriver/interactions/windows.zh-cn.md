@@ -358,15 +358,8 @@ with webdriver.Firefox() as driver:
 {{< tab header="Java" text=true >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L55-L62" >}}
 {{< /tab >}}
-{{< tab header="Python" >}}
-    # 分别获取每个尺寸
-width = driver.get_window_size().get("width")
-height = driver.get_window_size().get("height")
-
-    # 或者存储尺寸并在以后查询它们
-size = driver.get_window_size()
-width1 = size.get("width")
-height1 = size.get("height")
+{{< tab header="Python" text=true >}}
+{{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L61-L68" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 // 分别获取每个尺寸
@@ -414,7 +407,9 @@ val height1 = size.height
 {{< tab header="Java" text=true >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L66" >}}
 {{< /tab >}}
-{{< tab header="Python" >}}driver.set_window_size(1024, 768){{< /tab >}}
+{{< tab header="Python" text=true >}}
+{{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L73-L73" >}}
+{{< /tab >}}
 {{< tab header="CSharp" >}}driver.Manage().Window.Size = new Size(1024, 768);{{< /tab >}}
 {{< tab header="Ruby" >}}driver.manage.window.resize_to(1024,768){{< /tab >}}
 {{< tab header="JavaScript" >}}await driver.manage().window().setRect({width: 1024, height: 768});{{< /tab >}}
@@ -429,15 +424,8 @@ val height1 = size.height
 {{< tab header="Java" text=true >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L69-L76" >}}
 {{< /tab >}}
-{{< tab header="Python" >}}
-    # 分别获取每个尺寸
-x = driver.get_window_position().get('x')
-y = driver.get_window_position().get('y')
-
-    # 或者存储尺寸并在以后查询它们
-position = driver.get_window_position()
-x1 = position.get('x')
-y1 = position.get('y')
+{{< tab header="Python" text=true >}}
+{{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L79-L86" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 // 分别获取每个尺寸
@@ -487,9 +475,8 @@ val y1 = position.y
 {{< tab header="Java" text=true >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L80-L81" >}}
 {{< /tab >}}
-{{< tab header="Python" >}}
-    # 将窗口移动到主显示器的左上角
-driver.set_window_position(0, 0)
+{{< tab header="Python" text=true >}}
+{{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L91-L92" >}}
 {{< /tab >}}
 {{< tab header="CSharp" >}}
 // 将窗口移动到主显示器的左上角
@@ -516,7 +503,9 @@ driver.manage().window().position = Point(0,0)
 {{< tab header="Java" text=true >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L94" >}}
 {{< /tab >}}
-{{< tab header="Python" >}}driver.maximize_window(){{< /tab >}}
+{{< tab header="Python" text=true >}}
+{{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L102-L102" >}}
+{{< /tab >}}
 {{< tab header="CSharp" >}}driver.Manage().Window.Maximize();{{< /tab >}}
 {{< tab header="Ruby" >}}driver.manage.window.maximize{{< /tab >}}
 {{< tab header="JavaScript" >}}await driver.manage().window().maximize();{{< /tab >}}
@@ -535,7 +524,9 @@ __注意: 此功能适用于Selenium 4以及更高版本.__
 {{< tab header="Java" text=true >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L106" >}}
 {{< /tab >}}
-{{< tab header="Python" >}}driver.minimize_window(){{< /tab >}}
+{{< tab header="Python" text=true >}}
+{{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L110-L110" >}}
+{{< /tab >}}
 {{< tab header="CSharp" >}}driver.Manage().Window.Minimize();{{< /tab >}}
 {{< tab header="Ruby" >}}driver.manage.window.minimize{{< /tab >}}
 {{< tab header="JavaScript" >}}await driver.manage().window().minimize();{{< /tab >}}
@@ -550,7 +541,9 @@ __注意: 此功能适用于Selenium 4以及更高版本.__
 {{< tab header="Java" text=true >}}
 {{< gh-codeblock path="/examples/java/src/test/java/dev/selenium/interactions/WindowsTest.java#L117" >}}
 {{< /tab >}}
-{{< tab header="Python" >}}driver.fullscreen_window(){{< /tab >}}
+{{< tab header="Python" text=true >}}
+{{< gh-codeblock path="/examples/python/tests/interactions/test_windows.py#L119-L119" >}}
+{{< /tab >}}
 {{< tab header="CSharp" >}}driver.Manage().Window.FullScreen();{{< /tab >}}
 {{< tab header="Ruby" >}}driver.manage.window.full_screen{{< /tab >}}
 {{< tab header="JavaScript" >}}await driver.manage().window().fullscreen();{{< /tab >}}
